@@ -1,6 +1,6 @@
 # Two-sided 2×2 floor hatch
 
-**The Deck design closes four smooth stone panels and covers the strips immediately to their left and right.** Its two sticky pistons, supports, wiring, lever and payloads fit a 6×2×3 operating box. The 28 occupied cells include 14 blocks per layer. The remaining eight cells count toward volume. Opening restores a clear vertical shaft and the complete mechanism. This study describes simulation. Independent Minecraft captures, physical reach and restart tests are separate checks.
+**The Deck design closes four smooth stone panels and covers the strips immediately to their left and right.** Its two sticky pistons, supports, wiring, lever and payloads fit a 6×2×3 operating box. The 28 occupied cells include 14 blocks per layer. The remaining eight cells count toward volume. Opening restores a clear vertical shaft and the complete mechanism. The [Minecraft captures](#minecraft-java-263-validation) cover all three profiles. Physical reach and restart tests remain open.
 
 ## Three different contracts
 
@@ -47,3 +47,15 @@ done
 ```
 
 The reference run used TickWright targeting Java 26.3, one CPU worker on Intel macOS, and origins (0, 100, 0) and (15, 100, −1). The command writes a summary, each profile's complete screen, matrix rejections, trial scores, material list, layout and protocols. It also writes and round-trips Sponge, Litematic and structure files. The data records generated designs separately from any outside reference.
+
+## Minecraft Java 26.3 validation
+
+Each selected design passed placement, operation and complete reset over 32 matrix trials, two origins, eight transformations, two lever intervals and 384 cycles. The paired event streams matched in order in all 96 trials. This tests only the stated profiles and free surroundings.
+
+| Build and exports | 8-tick capture | 12-tick capture | Combined checks per engine | Matching ordered events |
+|---|---|---|---:|---:|
+| [Compact](../discoveries/trapdoors/compact/) | [ZIP](../evidence/hatch-compact-8.zip) | [ZIP](../evidence/hatch-compact-12.zip) | 43,968 | 1,103,840 |
+| [Deck](../discoveries/trapdoors/deck/) | [ZIP](../evidence/hatch-deck-8.zip) | [ZIP](../evidence/hatch-deck-12.zip) | 47,040 | 1,258,400 |
+| [Ring](../discoveries/trapdoors/ring/) | [ZIP](../evidence/hatch-ring-8.zip) | [ZIP](../evidence/hatch-ring-12.zip) | 91,392 | 1,112,992 |
+
+The compact matrices ran concurrently in isolated worlds using [parallel verification](PERFORMANCE.md). The combined elapsed time was 106.48 seconds during other heavy local work. No controlled serial baseline was recorded for those matrices.

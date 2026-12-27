@@ -1,0 +1,43 @@
+{
+  "screen_sha256": "625e1ac73b3956a6789bf7f9989c32765a550b9624671b0bd4facec604507996",
+  "seeds": [
+    1,
+    256
+  ],
+  "budget": 32,
+  "stages": {
+    "tick 480": 120,
+    "tick 459": 256,
+    "pass": 8
+  },
+  "methods": {
+    "random": {
+      "success": 122,
+      "first_by_16": 78,
+      "mean_queries_through_hit_or_budget": 23.53125,
+      "total_hits": 160,
+      "duplicates": 0
+    },
+    "local": {
+      "success": 190,
+      "first_by_16": 121,
+      "mean_queries_through_hit_or_budget": 19.09375,
+      "total_hits": 731,
+      "duplicates": 27203
+    },
+    "mutation": {
+      "success": 158,
+      "first_by_16": 71,
+      "mean_queries_through_hit_or_budget": 22.99609375,
+      "total_hits": 295,
+      "duplicates": 1177
+    },
+    "crossover": {
+      "success": 147,
+      "first_by_16": 60,
+      "mean_queries_through_hit_or_budget": 24.14453125,
+      "total_hits": 259,
+      "duplicates": 3087
+    }
+  }
+}

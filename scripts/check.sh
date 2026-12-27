@@ -9,6 +9,9 @@ cargo build --release --locked -j 1
 REDLAB_BIN="${CARGO_TARGET_DIR:-$PWD/target}/release/redlab" python3 -B -m unittest discover -s records
 REDLAB_BIN="${CARGO_TARGET_DIR:-$PWD/target}/release/redlab" python3 -B -m unittest discover -s scripts
 python3 -B -m unittest discover -s research/three -p test_recover.py
+python3 -B -m unittest discover -s research/three/assembly
+python3 -B -m unittest discover -s research/column
+python3 -B -m unittest discover -s scripts -p spatial_tests.py
 python3 records/catalog.py check
 mkdir -p .runs
 run=$(mktemp -d .runs/check.XXXXXXXX)
