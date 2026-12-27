@@ -1,0 +1,23 @@
+{
+  "replayed": {
+    "valid": true,
+    "flips_passed": 16,
+    "open_ticks": 1,
+    "close_ticks": 3,
+    "reset_ticks": 3,
+    "dims": [
+      6,
+      5,
+      1
+    ],
+    "volume": 30,
+    "block_count": 25,
+    "warnings": []
+  },
+  "robustness": {
+    "passed": 11,
+    "of": 11,
+    "failed": [],
+    "failed_offsets": []
+  }
+}
