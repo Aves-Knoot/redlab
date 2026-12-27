@@ -8,6 +8,8 @@ cargo clippy --release --locked --all-targets -- -D warnings
 cargo build --release --locked --bins --examples -j 1
 python3 -B -m unittest discover -s research/planar
 python3 -B -m unittest discover -s research/drives
+cargo test --release --locked --example pulse_timing
+python3 -B -m unittest discover -s research/pulses
 REDLAB_BIN="${CARGO_TARGET_DIR:-$PWD/target}/release/redlab" python3 -B -m unittest discover -s records
 REDLAB_BIN="${CARGO_TARGET_DIR:-$PWD/target}/release/redlab" python3 -B -m unittest discover -s scripts
 python3 -B -m unittest discover -s research/three -p test_recover.py
