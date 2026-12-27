@@ -1,0 +1,79 @@
+{
+  "name": "column",
+  "ticks": 1,
+  "palette": {
+    "A": "lever[face=floor,facing=north,powered=false]",
+    "B": "observer[facing=north,powered=false]",
+    "C": "obsidian",
+    "D": "redstone_lamp[lit=false]",
+    "E": "redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "F": "redstone_wire[east=none,north=none,power=0,south=side,west=up]",
+    "G": "redstone_wire[east=none,north=side,power=0,south=side,west=none]",
+    "H": "redstone_wire[east=none,north=up,power=0,south=none,west=side]",
+    "I": "redstone_wire[east=none,north=up,power=0,south=side,west=none]",
+    "J": "redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "K": "redstone_wire[east=up,north=none,power=0,south=none,west=side]",
+    "L": "repeater[delay=2,facing=north,locked=false,powered=false]",
+    "M": "slime_block",
+    "N": "sticky_piston[extended=false,facing=down]",
+    "O": "sticky_piston[extended=false,facing=up]",
+    "P": "stone"
+  },
+  "layers": [
+    [
+      "...",
+      "...",
+      "...",
+      "OP."
+    ],
+    [
+      "...",
+      "...",
+      "...",
+      "PKP"
+    ],
+    [
+      "...",
+      "...",
+      "..P",
+      "..H"
+    ],
+    [
+      "...",
+      "..P",
+      "..I",
+      "..."
+    ],
+    [
+      "..P",
+      "..I",
+      "...",
+      "..."
+    ],
+    [
+      ".PF",
+      ".P.",
+      "MC.",
+      "P.."
+    ],
+    [
+      ".J.",
+      ".G.",
+      "MG.",
+      "P.."
+    ],
+    [
+      "DP.",
+      "BP.",
+      "NP.",
+      "..."
+    ],
+    [
+      "JE.",
+      "LG.",
+      "NA.",
+      "..."
+    ]
+  ],
+  "stimuli": []
+}

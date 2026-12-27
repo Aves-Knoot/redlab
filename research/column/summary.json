@@ -1,0 +1,39 @@
+{
+  "layouts": 200,
+  "outcomes": {
+    "close": 100,
+    "reset": 55,
+    "screened": 45
+  },
+  "rejected": [],
+  "winner": {
+    "gene": [
+      2,
+      0,
+      0,
+      "obsidian"
+    ],
+    "status": "screened",
+    "close": 6,
+    "reset": 10
+  },
+  "occupied": 34,
+  "size": [
+    3,
+    9,
+    4
+  ],
+  "output": "promote-0",
+  "matrices": [
+    {
+      "interval": 20,
+      "passed": 16,
+      "checks": 78528
+    },
+    {
+      "interval": 28,
+      "passed": 16,
+      "checks": 78528
+    }
+  ]
+}
