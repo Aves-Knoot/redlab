@@ -129,3 +129,7 @@ The [gold plate experiment](docs/PLATE.md) establishes automatic stepped output 
 ## 2026-12-27 UTC · Opposing floor pistons
 
 The [7×7×1 rig](docs/SHUTTLE.md) moves three floor stones sideways with ordinary pistons. An obsidian stop keeps the lower lever in place. The [Java trials](evidence/exchange-shuttle.zip) cleared all nine cells and returned to the initial grid in 12 cycles with 75,720 matching events. None of the 46 same-lever pair deletions passed simulation. Two ceiling controls can share timing in simulation. Physical routing, external vibration rejection and one-action operation remain open. The rig requires five levers.
+
+## 2026-12-27 UTC · Eight panels on one lever and a separate center transfer
+
+The [perimeter tests](docs/PERIMETER.md) show that the two lower pulse paths can share their first edge and stagger their next edges. A lamp and dropper pair operates eight panels and restores the full grid from two clicks per cycle. The passage remains blocked by the center stone. Java and Tickwright agreed on 181,212 events across 20 fixtures. A separate breadth-first search found a sliding floor piston that reaches the center. Its upper lever drives five panels and six external levers complete the sequence. Twelve Java cycles matched every stage, including 12 walkable openings and 12 exact resets. The full rig measures 7×8×3.

@@ -923,3 +923,95 @@ class Passive(unittest.TestCase):
         self.assertTrue(all(row["checked"] == 6 for row in report["replays"]))
         with self.assertRaisesRegex(ValueError, "coincident"):
             s.linked("BE", [33, 92, 97], cl)
+
+    def test_perimeter_java(self):
+        import perimeter as p
+
+        report = v.c.read(v.HERE / "perimeter.json")
+        self.assertEqual(len(report), 20)
+        for i in range(20):
+            f, frames, tr = self.load("perimeter", i)
+            row = p.grade(f, frames, tr)
+            self.assertEqual(row, report[f["name"]])
+            self.assertFalse(any(tr["probe"]["walkable"]))
+            negative = "_equal_" in f["name"]
+            remote = "_remote_" in f["name"]
+            self.assertEqual(len(row["samples"]), 6)
+            for j, sample in enumerate(row["samples"]):
+                self.assertEqual(sample["reset"], bool(j % 2))
+                self.assertEqual(sample["clear"], 0 if j % 2 else 7 if negative else 8)
+                self.assertEqual(
+                    sample["frame"], 4 if j % 2 else 11 if negative else 12
+                )
+                self.assertEqual(
+                    sample["last"], 17 if negative else 24 if remote else 23
+                )
+                self.assertEqual(sample["repeater"], [2] if remote else [])
+                self.assertEqual(
+                    sample["floor"],
+                    [9, 14] if negative else [10, 15, 20] if remote else [9, 14, 19],
+                )
+
+    def test_perimeter_rejects_center_and_extra_click(self):
+        import perimeter as p
+
+        f, frames, tr = self.load("perimeter")
+        e = next(
+            e
+            for e in tr["entries"]
+            if e["kind"] == "set" and e["state"] == "minecraft:air"
+        )
+        e["pos"] = [3, 3, 0]
+        with self.assertRaisesRegex(ValueError, "center"):
+            p.grade(f, frames, tr)
+        f["stimuli"].append(dict(tick=2, pos=[3, 7, 0], action="use"))
+        with self.assertRaisesRegex(ValueError, "single input"):
+            p.grade(f, frames, tr)
+
+    def test_perimeter_receiver_pairs(self):
+        import perimeter_search as s
+
+        rows = v.c.read(v.HERE / "perimeter_search.json")
+        self.assertEqual(len(rows), 50)
+        self.assertEqual(sum(r["matched"] for r in rows), 12)
+        jobs = [s.trial(r["west"], r["east"], r["delay"]) for r in rows]
+        for r, result in zip(rows, s.batch(jobs), strict=True):
+            self.assertEqual(r["matched"], result.get("checked") == 6)
+            self.assertEqual(
+                r["differences"], [p[:2] for p, _, _ in result.get("diff", [])]
+            )
+            if r["matched"]:
+                self.assertEqual([r["west"], r["east"]].count("lamp"), 1)
+
+    def test_pocket_search(self):
+        import pocket as p
+
+        count, opened, path = p.search()
+        self.assertEqual((count, opened, len(path)), (4056, 15, 28))
+        self.assertEqual(p.search(False), (161, None, ()))
+        s = p.start()
+        for i, move in enumerate(path, 1):
+            s = p.step(s, move)
+            self.assertIsNotNone(s)
+            if i == opened:
+                self.assertTrue(p.clear(s))
+        self.assertEqual(s, p.start())
+
+    def test_pocket_java(self):
+        import pocket as p
+
+        report = v.c.read(v.HERE / "pocket.json")
+        for i in range(4):
+            f, frames, tr = self.load("pocket", i)
+            row = p.grade(f, frames, tr)
+            self.assertEqual(row, report[f["name"]])
+            self.assertEqual(f["size"], [7, 8, 3])
+            self.assertEqual(row["uses"], 114)
+            self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 7)
+            self.assertEqual(row["stages"], 90)
+            self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+            self.assertFalse(any(tr["probe"]["walkable"][t] for t in row["resets"]))
+            frames[15][2][3, 3, 2] = v.STONE
+            with self.assertRaisesRegex(ValueError, "differs"):
+                p.grade(f, frames, tr)

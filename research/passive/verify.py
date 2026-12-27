@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "pocket":
+        import pocket
+
+        yield from pocket.cases(lever)
+        return
+    if mode == "perimeter":
+        import perimeter
+
+        yield from perimeter.cases(lever)
+        return
     if mode == "shuttle":
         import shuttle
 
@@ -252,6 +262,8 @@ def observe(mode):
     if mode == "opposed":
         return opposed.observe()
     s = monitor()
+    if mode == "pocket":
+        return s
     if mode == "extract":
         require(s.count("} while (!idle());") == 1, "setup monitor")
         s = s.replace(
@@ -390,6 +402,14 @@ def score(f, frames, tr):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
+    if mode == "perimeter":
+        import perimeter
+
+        grade = perimeter.grade
+    if mode == "pocket":
+        import pocket
+
+        grade = pocket.grade
     report = {}
     for f, frames in cases(mode):
         name = f["id"] + ".json"
@@ -451,6 +471,18 @@ def analyze(root, mode):
         )
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
+        if mode == "perimeter":
+            require(
+                not any(probe["walkable"])
+                and len(probe["walkable"]) == f["ticks"] + 1
+                and all(
+                    t in probe["flips"]
+                    for t in range(f["ticks"] // 6, f["ticks"] + 1, f["ticks"] // 6)
+                ),
+                "expected blocked passage and settled deadlines",
+            )
+            report[f["name"]] = row
+            continue
         require(
             all(t in probe["flips"] or t in row.get("late", []) for t, _, _ in frames)
             and all(probe["walkable"][t] for t in row["opens"]),
@@ -524,6 +556,8 @@ def main():
             "corner",
             "cornerfast",
             "shuttle",
+            "perimeter",
+            "pocket",
             "handoff",
             "six",
             "trim",

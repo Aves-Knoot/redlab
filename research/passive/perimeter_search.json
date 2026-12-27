@@ -1,0 +1,858 @@
+[
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "lamp",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "lamp",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "empty"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "dropper"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "dropper"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "dropper"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "note"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "note"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "note"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "lamp"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "lamp"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "dropper",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "dropper",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "note",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "note",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "lamp",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "lamp"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "lamp",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "lamp"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "bulb",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "bulb",
+    "failure": null,
+    "matched": true,
+    "west": "lamp"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "empty",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "dropper",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "note",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 32,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "bulb"
+  },
+  {
+    "delay": 61,
+    "differences": [],
+    "east": "lamp",
+    "failure": null,
+    "matched": true,
+    "west": "bulb"
+  },
+  {
+    "delay": 32,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      1
+    ],
+    "matched": false,
+    "west": "bulb"
+  },
+  {
+    "delay": 61,
+    "differences": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "east": "bulb",
+    "failure": [
+      1,
+      2
+    ],
+    "matched": false,
+    "west": "bulb"
+  }
+]
