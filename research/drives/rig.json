@@ -1,0 +1,144 @@
+{
+  "exchange_0_4_1": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      68,
+      156,
+      244
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_0_4_2": {
+    "events": 11211,
+    "late": [
+      8,
+      24,
+      40,
+      72,
+      76,
+      80,
+      96,
+      112,
+      128,
+      160,
+      164,
+      168,
+      184,
+      200,
+      216,
+      248,
+      252,
+      256
+    ],
+    "open_at": [
+      68,
+      156,
+      244
+    ],
+    "stages": 66,
+    "status": "late",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_0_6_1": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      102,
+      234,
+      366
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_0_6_2": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      102,
+      234,
+      366
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_1_4_1": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      68,
+      156,
+      244
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_1_4_2": {
+    "events": 11211,
+    "late": [
+      8,
+      24,
+      40,
+      72,
+      76,
+      80,
+      96,
+      112,
+      128,
+      160,
+      164,
+      168,
+      184,
+      200,
+      216,
+      248,
+      252,
+      256
+    ],
+    "open_at": [
+      68,
+      156,
+      244
+    ],
+    "stages": 66,
+    "status": "late",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_1_6_1": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      102,
+      234,
+      366
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  },
+  "exchange_1_6_2": {
+    "events": 11211,
+    "late": [],
+    "open_at": [
+      102,
+      234,
+      366
+    ],
+    "stages": 66,
+    "status": "matched",
+    "uses": 114,
+    "writes": 669
+  }
+}
