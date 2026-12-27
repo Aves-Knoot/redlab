@@ -65,18 +65,31 @@ def prepare(run, limit, variants):
             require(all(sum(abs(a-b) for a,b in zip(note,p)) > 1 for note in notes for p in walls),
                     "neighbor shape recalculation required")
             for variant in variants:
+                cap = variant in CAP_VARIANTS
+                if cap and label != "56":
+                    continue
                 name = f["name"].replace("ctrl", variant)
                 stem = name+"@r0"
                 material = QUARTZ if variant.startswith("quartz") else ports["door_state"]
                 states = [[x, y, z, material if (x,y,z) in payload else b] for x,y,z,b in f["blocks"]]
                 blocks = states + [[*p, WALL] for p in walls]
                 lever = ports["lever"]
-                if variant.endswith("rep"):
-                    # Use the same input block. The support's north face is clear.
+                if cap:
+                    require(lever == [3, 8, 0], "upper input moved")
                     for block in blocks:
                         if block[:3] == lever:
-                            block[3] = block[3].replace("powered=true", "powered=false")
-                    x, y = (3, 7) if label == "56" else (6, 8)
+                            block[3] = "minecraft:stone"
+                    if not variant.endswith("rep"):
+                        lever = [3, 8, -1]
+                        blocks.append([*lever, "minecraft:lever[face=wall,facing=north,powered=true]"])
+                if variant.endswith("rep"):
+                    if cap:
+                        x, y = 3, 8
+                    else:
+                        for block in blocks:
+                            if block[:3] == lever:
+                                block[3] = block[3].replace("powered=true", "powered=false")
+                        x, y = (3, 7) if label == "56" else (6, 8)
                     lever = [x, y, -2]
                     if (x, y-1, -1) not in walls:
                         blocks.append([x, y-1, -1, WALL])
@@ -121,9 +134,14 @@ def measure(trace, timed, ports, primary):
     actual = tuple(ports["lever"])
     counted = {tuple(b[:3]) for b in primary["blocks"]}
     device = tuple(primary["lever"])
-    via = actual != device
-    repeater = (actual[0], actual[1], -1) if via else None
-    instrument = set(blockmap(timed["blocks"])) - counted - surround_cells
+    supplied = blockmap(timed["blocks"])
+    cap = supplied[device] == "minecraft:stone"
+    contact = (actual[0], actual[1], -1)
+    via = supplied.get(contact, "").startswith("minecraft:repeater[")
+    if cap:
+        require(contact == (3, 8, -1) and actual[2] == (-2 if via else -1), "wrong input face")
+    repeater = contact if via else None
+    instrument = set(supplied) - counted - surround_cells
     clicks = [s["tick"] for s in timed["stimuli"]]
     require(len(clicks) == 6 and clicks[0] == 1 and clicks == sorted(set(clicks))
             and all(0 < b-a <= 400 for a, b in zip(clicks, clicks[1:]+[trace["ticks"]+1])),
@@ -210,9 +228,11 @@ def measure(trace, timed, ports, primary):
                   inputs=all(e["toggle"] and (not via or e["output_tick"]) for e in events),
                   functional=all(e["endpoint"] for e in events),
                   reset=all(e["reset"] for e in events[1::2]))
+    counted_box = mechanism if cap else mechanism-{device}
+    with_device = mechanism | {contact} if cap else mechanism
     return dict(checks=checks, edges=events, face_visibility=occlusion,
-                resting_occupied=len(base), external_cells=len(surround_cells),
-                counted_baseline=c.dims(mechanism-{device}), device_included=c.dims(mechanism),
+                resting_occupied=len(base)+int(cap), external_cells=len(surround_cells),
+                counted_baseline=c.dims(counted_box), device_included=c.dims(with_device),
                 input_rig_included=c.dims(mechanism | actual_input), full_test=c.dims(seen),
                 occupied_with_shell=len(rest), floor_matches=floor,
                 native_agreement=air_agreement if probe else None)
@@ -290,6 +310,7 @@ def analyze(run, cases):
 
 
 VARIANTS = ("hall", "quartz", "rep", "quartzrep")
+CAP_VARIANTS = ("cap", "quartzcap", "caprep", "quartzcaprep")
 
 
 def diagnostics(run, report):
@@ -370,7 +391,7 @@ def main():
     parser.add_argument("--archive", type=Path, help="write a compact capture package")
     parser.add_argument("--engine", type=Path, default=ROOT / "target/release/examples/control_trace")
     parser.add_argument("--limit", type=int, default=32, choices=range(1, 33))
-    parser.add_argument("--variants", nargs="+", choices=VARIANTS, default=VARIANTS)
+    parser.add_argument("--variants", nargs="+", choices=VARIANTS + CAP_VARIANTS, default=VARIANTS)
     args = parser.parse_args()
     run = args.directory.resolve()
     require(not run.exists(), "select a new destination")

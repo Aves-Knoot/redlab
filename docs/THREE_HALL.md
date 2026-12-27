@@ -1,6 +1,6 @@
 # Both imported 3×3 doors work in the hallway
 
-**The 56-volume mechanism failed the repeater test, but passed with its own lever.** With the original panels and lever, adding 72 smooth-stone blocks changed none of the 1,099,485 ordered Java events across the two designs and 32 offsets. There was no first differing write, notification, piston power sample or collision sample. The compact door's first measured failure instead occurs during initialization with the lever switched off and a repeater driving its support.
+**The 56-volume mechanism passed with its top lever and failed with a repeater aimed at the central piston from the side.** A [63-volume derivative](#powering-the-upper-row-through-one-face) passed with both inputs. With the original panels and lever, adding 72 smooth-stone blocks changed none of the 1,099,485 ordered Java events across the two designs and 32 offsets. There was no first differing write, notification, piston power sample or collision sample. The compact door's first measured failure occurs during initialization with the lever switched off and a repeater driving its support.
 
 These are [imported Redstonepedia designs](REDSTONEPEDIA.md) and controlled derivatives, with the [original attribution and MIT license](../records/redstonepedia/manifest.json). They do not count as discoveries.
 
@@ -43,6 +43,16 @@ The [§4.2 comparison](THREE_RECORDS.md) below is provisional. Remove only the o
 
 These runs use pasted snapshots and a single repeater orientation. They leave player placement, alternative input sites, footstep disturbance, full angle visibility and restart stability in the enclosure untested. None of the results certifies a record.
 
+## Powering the upper row through one face
+
+The [additional Java 26.3 captures](../evidence/three-cap.zip) passed all **384 cycles** across 32 offsets, two materials and two input methods. Tickwright agreed on 1,916,544 ordered events and 231,808 piston power samples. Each trial restored its entire starting grid three times. Stable opening and closing took 36 and 19 game ticks from the electrical signal. From the external lever driving the repeater, the times were 37 and 20. The brief obstruction on opening persists.
+
+The earlier repeater test fed the north face of a piston that normally has a lever on top. In the revised e78k variant a stone occupies that old lever position at (3,8,0). Either a wall lever or a delay-one repeater at (3,8,−1) powers the north face of that stone. The repeater test uses an external lever at (3,8,−2) and two smooth-stone supports. The piston assembly below the stone is unchanged.
+
+The extra stone counts as wiring. It raises the provisional comparison from **56 to 63** (7×9×1). Including the wall lever gives 7×9×2. Including the remote test apparatus instead gives 7×9×3. Each test with its surrounding hallway spans 7×9×7. This experiment does not establish that a 56-volume design accepts repeater input.
+
+The upper piston power masks at rest become 4096, 514 and 2048 with either input. The outer pair regain quasi-connectivity. The middle piston receives an extra power path compared with the original lever. The [regression test](../scripts/three_hall_test.py) compares every ordered block write below the new stone in the mechanism plane against the corresponding original lever run. Each transition is aligned to the input signal, allowing one extra game tick for the repeater. This comparison excludes notifications and power samples, which are checked separately between Java and the simulator for each fixture.
+
 ## Replay
 
 The [script](../scripts/three_hall.py) regenerates fixtures from the existing [air archive](../evidence/controls.zip), checks each original Java trace hash and reruns the simulator. It stores differences and separate scores in `results.json`. The 64 expected negative cases must fail the setup and functional tests. A successful regression run does not promote them. In failed rows, a timing summary of −1 means the target was never reached.
@@ -50,6 +60,7 @@ The [script](../scripts/three_hall.py) regenerates fixtures from the existing [a
 ```sh
 python3 -B scripts/three_hall_test.py
 python3 -B scripts/three_hall.py .runs/replay-three-hall --replay evidence/three-hall.zip
+python3 -B scripts/three_hall.py .runs/replay-three-cap --variants cap quartzcap caprep quartzcaprep --replay evidence/three-cap.zip
 ```
 
 Use the [project toolchain](../THIRD_PARTY.md), prebuilt `target/release/examples/control_trace` and fresh output directories. For new Java captures, replace `--replay evidence/three-hall.zip` with `--archive .runs/new-three-hall.zip`. Use `--limit 1` for an initial live check of just the first location.

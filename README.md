@@ -38,7 +38,9 @@ The [6×9×1 test rig](docs/COUPLED.md) moves all nine panels and returns to its
 
 A [separate one-input layout](docs/FORKED.md) cleared seven spaces and reset with a lever or repeater. It cannot reach two middle stones in the serialized model, and an unrelated lever can trigger the bottom row. A [7×7 mechanism](docs/CORNER.md) with one test lever in an extra row uses 26 clicks across five levers. Its full 7×8×1 box has the same volume as the [earlier exchange](docs/SINGLE.md). The [separate one-lever door](docs/RELAY.md) passed 128 Java cycles in a stone hallway plus eight cycles across two restarts at 9×11×6. No qualifying record has been found.
 
-See the [two imported controls in a hallway](docs/THREE_HALL.md), [automatic minecart return and simulator discrepancy](docs/CART_RETURN.md), [single-layer two-cart relay](docs/PLATE_LAYER.md), [category review](docs/THREE_RECORDS.md) and [earlier 7×7 vanilla test with external controls](docs/PLANAR_DRIVES.md).
+The [imported 56-volume control](docs/THREE_HALL.md) lost power to two pistons when driven from the side. Moving the input to a stone above the center piston restored direct and repeater operation across 384 Java cycles. Counting that stone raises the volume to 63.
+
+See also the [automatic minecart return and simulator discrepancy](docs/CART_RETURN.md), [single-layer two-cart relay](docs/PLATE_LAYER.md), [category review](docs/THREE_RECORDS.md) and [earlier 7×7 vanilla test with external controls](docs/PLANAR_DRIVES.md).
 
 The [one-lever 3×3 prototype](docs/PLAIN_AUDIT.md) completed 384 cycles on Java 26.3. Its 7×9×4 box and exposed adhesive backing leave the compact, seamless challenge open. Read [how the search narrows candidates](docs/THREE_GENERATOR.md#which-selection-method-finds-a-working-timing).
 
