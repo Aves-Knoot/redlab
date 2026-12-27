@@ -1,0 +1,141 @@
+{
+  "name": "relay_hall",
+  "description": "",
+  "ticks": 1,
+  "levels": [
+    "state",
+    "phase",
+    "order"
+  ],
+  "transforms": null,
+  "origin": null,
+  "tags": [],
+  "palette": {
+    "#": "stone",
+    "A": "redstone_wire[east=side,north=none,power=0,south=none,west=up]",
+    "B": "redstone_wire[east=up,north=none,power=0,south=none,west=side]",
+    "C": "redstone_wire[east=side,north=none,power=0,south=none,west=side]",
+    "D": "sticky_piston[extended=false,facing=up]",
+    "E": "sticky_piston[extended=false,facing=east]",
+    "F": "sticky_piston[extended=false,facing=west]",
+    "G": "repeater[delay=1,facing=south,locked=false,powered=false]",
+    "H": "redstone_wire[east=none,north=side,power=0,south=side,west=none]",
+    "I": "redstone_wire[east=none,north=side,power=0,south=up,west=none]",
+    "J": "redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "K": "redstone_lamp[lit=false]",
+    "L": "observer[facing=west,powered=false]",
+    "M": "redstone_wire[east=up,north=side,power=0,south=none,west=none]",
+    "N": "sticky_piston[extended=false,facing=down]",
+    "O": "repeater[delay=1,facing=east,locked=false,powered=false]",
+    "P": "redstone_wire[east=side,north=none,power=0,south=side,west=side]",
+    "Q": "redstone_wire[east=none,north=side,power=0,south=none,west=side]",
+    "R": "repeater[delay=1,facing=north,locked=false,powered=false]",
+    "S": "note_block[instrument=harp,note=0,powered=false]",
+    "T": "redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "U": "redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "V": "repeater[delay=2,facing=south,locked=false,powered=false]",
+    "W": "repeater[delay=4,facing=west,locked=false,powered=false]",
+    "X": "redstone_wire[east=side,north=side,power=0,south=none,west=side]",
+    "Y": "repeater[delay=4,facing=south,locked=false,powered=false]",
+    "Z": "lever[face=floor,facing=north,powered=false]",
+    "a": "repeater[delay=2,facing=west,locked=false,powered=false]"
+  },
+  "layers": [
+    [
+      "....##...",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      "..##AB#..",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      ".#ACD.B#.",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      "#A.###.B#",
+      "...###...",
+      "...###...",
+      "...###...",
+      "...###...",
+      "...###..."
+    ],
+    [
+      "CE#...#FC",
+      "#.#...#..",
+      "#.#...#..",
+      "#.#...#..",
+      "..#...#..",
+      "..#...#.."
+    ],
+    [
+      "#E#...#F.",
+      "G.#...#..",
+      "H.#...#..",
+      "I.#...#..",
+      "#.#...#..",
+      "..#...#.."
+    ],
+    [
+      "JE#...#F#",
+      "#.#...#..",
+      "#.#...#..",
+      "..#...#..",
+      "I.#...#..",
+      "#.#...#.."
+    ],
+    [
+      "KLE#####A",
+      "G..###.#.",
+      "M#######.",
+      ".#.###...",
+      ".#.###...",
+      "M#.###..."
+    ],
+    [
+      "....NOCP.",
+      ".......G.",
+      ".PCCCPCQ.",
+      ".H...I...",
+      ".R...#...",
+      ".Q......."
+    ],
+    [
+      "....NSL#.",
+      "....##...",
+      "######...",
+      "##.......",
+      "##...I...",
+      "######..."
+    ],
+    [
+      "....TU...",
+      "....GV...",
+      "#KLWXQ...",
+      "GY.......",
+      "HY.......",
+      "ZXWWaQ..."
+    ]
+  ],
+  "stimuli": [],
+  "containers": [],
+  "comparators": [],
+  "lecterns": [],
+  "experiments": [],
+  "day_time": null,
+  "max_chained_updates": null,
+  "entities": false
+}

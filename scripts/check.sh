@@ -7,6 +7,10 @@ cargo test --release --locked -j 2
 cargo clippy --release --locked --all-targets -- -D warnings
 cargo build --release --locked --bins --examples -j 1
 python3 -B -m unittest discover -s research/planar
+python3 -B -m unittest discover -s research/planar2
+python3 -B -m unittest discover -s research/planar3
+python3 -B scripts/three_hall_test.py
+python3 -B research/cart/test_cart.py
 python3 -B -m unittest discover -s research/drives
 cargo test --release --locked --example pulse_timing
 python3 -B -m unittest discover -s research/pulses

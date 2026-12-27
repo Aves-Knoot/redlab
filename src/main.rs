@@ -4,6 +4,7 @@ mod extenders;
 mod folded;
 mod logic;
 mod protocol;
+mod relay;
 mod search;
 mod synthesis;
 mod three;
@@ -46,6 +47,8 @@ enum Cmd {
     ThreeStudy { out: PathBuf },
     /// Compare narrower and shallower wiring for the upright 3×3
     FoldedStudy { out: PathBuf },
+    /// Screen one-lever pulse controllers with a complete stone hallway
+    RelayStudy { out: PathBuf },
     /// Generate opposed 2×2 floor hatches
     TrapdoorStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
@@ -105,6 +108,7 @@ fn main() -> Result<()> {
         Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::ExtenderStudy { out } => extenders::run(&out)?,
         Cmd::FoldedStudy { out } => folded::run(&out)?,
+        Cmd::RelayStudy { out } => relay::run(&out)?,
         Cmd::ThreeStudy { out } => three::run(&out)?,
         Cmd::TrapdoorStudy { out } => trapdoors::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,

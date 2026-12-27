@@ -1,0 +1,2562 @@
+[
+  {
+    "delays": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      1,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      1,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      2,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      2,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      2,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      3,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      3,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      3,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      3,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      4,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      4,
+      1
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      4,
+      1
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      1,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      1,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      1,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      2,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      2,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      3,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      3,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      4,
+      2
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      4,
+      2
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "detail": null,
+    "status": "screened"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      1,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      1,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "detail": null,
+    "status": "screened"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      2,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      2,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      3,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      4,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      4,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      4,
+      3
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      4,
+      3
+    ],
+    "detail": "tick 958, [4, 6, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      1,
+      4
+    ],
+    "detail": null,
+    "status": "screened"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      1,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      1,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      1,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      1,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "detail": null,
+    "status": "screened"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      2,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      2,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      2,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      2,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      2,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      3,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      3,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      3,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      3,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      3,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      1,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      1,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      1,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      1,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      2,
+      4,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      2,
+      4,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      2,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      3,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      3,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      3,
+      4,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      3,
+      4,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      1,
+      4,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      2,
+      4,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      3,
+      4,
+      4,
+      4
+    ],
+    "detail": "tick 958, [4, 7, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  },
+  {
+    "delays": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "detail": "tick 1020, [3, 8, 0]: expected minecraft:stone, got minecraft:air",
+    "status": "invalid"
+  }
+]

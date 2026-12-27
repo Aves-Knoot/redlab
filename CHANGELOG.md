@@ -23,3 +23,6 @@
 - Added a single-lever column, generated stone 3×3 assemblies, three hatch profiles, the enclosed hallway comparison and transformed control trials.
 - Added parallel verification and an eight-worker campaign preset. Matching event streams now avoid repeated per-tick scans.
 - Removed implicit sourcing of sibling tools, isolated the pinned Python grader and validated promotion IDs before use as directory names.
+- Added the one-lever relay sweep, enclosed Java matrices, event replay and settled restart checks.
+- Shared the two conflicting 7×7 power positions and tested supported levers with explicit moving stages.
+- Compared both imported 3×3 designs in a hallway and measured the one-cart relay's failure to reset.

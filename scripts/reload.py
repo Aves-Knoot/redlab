@@ -68,6 +68,8 @@ def source(name):
 
 
 def protocols(name):
+    if name == "relay":
+        return ("interval-60.json", "interval-72.json")
     if name == "three":
         return ("interval-20.json", "interval-28.json")
     if name in ("paired-2x3","candidate"):
@@ -75,12 +77,13 @@ def protocols(name):
     return ("protocol.json",)
 
 
-def validate_stacks(fixture, protocol, imported):
+def validate_stacks(fixture, protocol, imported, name="three"):
     """Audit the generated item plan without permitting direct block writes or arbitrary cleanup."""
     warmup = protocol["warmup"]
-    require(protocol.get("scaffold") and protocol["interval"] in (20, 28)
-            and protocol["cycles"] == 12 and len(protocol["inputs"]) == 1,
-            "Expected scaffold construction and one lever for twelve cycles")
+    intervals, cycles = ((60, 72), 4) if name == "relay" else ((20, 28), 12)
+    require(protocol.get("scaffold") and protocol["interval"] in intervals
+            and protocol["cycles"] == cycles and len(protocol["inputs"]) == 1,
+            "Expected scaffold construction and one lever at the specified cadence")
     width, height, depth = fixture["size"]
     floor = {(x, 0, z) for x in range(width) for z in range(depth)}
     require(sorted(fixture["blocks"]) == sorted([*p, "minecraft:stone"] for p in floor),
@@ -166,9 +169,9 @@ def simulations(tmp, binary):
                         for z in range(fixture["size"][2])} if protocol.get("scaffold") else set()
             imported = json.loads(subprocess.check_output(
                 [binary, "import", src / "build.schem"], cwd=ROOT))["fixture"]
-            if name == "three":
-                require(protocol["interval"] == (28 if extra else 20), "Cadence differs from filename")
-                validate_stacks(fixture, protocol, imported)
+            if name in ("three", "relay"):
+                require(names[-1 if extra else 0] == f"interval-{protocol['interval']}.json", "Cadence differs from filename")
+                validate_stacks(fixture, protocol, imported, name)
             else:
                 require(len(cleanup) == len(supports) and
                         all(s["action"] == "destroy" and s["tick"] <= protocol["warmup"] for s in cleanup)
@@ -308,7 +311,7 @@ def check(plans, out):
         x, _, z = fixture["origin"]
         region = f"dimensions/minecraft/overworld/region/r.{x // 512}.{z // 512}.mca"
         require("level.dat" in saved_files and region in saved_files, "Missing region evidence")
-        if name == "three":
+        if name in ("three", "relay"):
             width, _, depth = fixture["size"]
             regions = {f"dimensions/minecraft/overworld/region/r.{a // 512}.{b // 512}.mca"
                        for a in (x, x+width-1) for b in (z, z+depth-1)}
@@ -347,7 +350,7 @@ def check(plans, out):
                "event_count": len(observed["entries"]),
                "observed_sha256": digest(out / stage / "vanilla" / (key + ".json")),
                "engine": scores[0], "vanilla": scores[1]}
-        if name == "three":
+        if name in ("three", "relay"):
             actions = fixture["stimuli"]
             warmup = 0 if begin else protocol["warmup"]
             row["lever_uses"] = sum(s["action"] == "use" and s["tick"] > warmup for s in actions)
@@ -405,7 +408,7 @@ def replay(plans, out, saved):
             hashes = json.loads(bundle.read("sha256.json"))
             require(set(hashes) == expected_files, "Incomplete digest manifest")
             expected_files.add("sha256.json")
-        require("three" not in CASES or hashes is not None, "Missing 3×3 digest manifest")
+        require(not {"three", "relay"}.intersection(CASES) or hashes is not None, "Missing 3×3 digest manifest")
         require(set(names) == expected_files, "Unexpected archive files")
 
         def checked(name):
@@ -436,7 +439,13 @@ def main():
     parser.add_argument("--candidate", type=Path, help="Promoted paired campaign build directory")
     parser.add_argument("--solid", type=Path, help="Single-protocol solid door directory")
     parser.add_argument("--three", type=Path, help="3×3 directory with build.schem and interval-20/28 protocols")
+    parser.add_argument("--relay", type=Path, help="3×3 relay directory with build.schem and interval-60/72 protocols")
     args = parser.parse_args()
+    if args.relay:
+        require(not args.three and not args.paired and not args.candidate and not args.solid, "Select one door")
+        CASES.pop("door-2x2")
+        CASES["relay"] = 1
+        SOURCES["relay"] = args.relay.resolve()
     if args.three:
         require(not args.paired and not args.candidate and not args.solid, "Select one door")
         CASES.pop("door-2x2")

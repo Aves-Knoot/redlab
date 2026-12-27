@@ -97,7 +97,7 @@ def setup(f, name, origin, transform, interval):
     return base
 
 
-def trace(data, source, f, base):
+def trace(data, source, f, base, warm=WARM):
     """Read bounded batches of compact JSON events and retain only the block writes."""
     tag = b',"entries":'
     split = data.index(tag)
@@ -127,7 +127,7 @@ def trace(data, source, f, base):
                 p = tuple(e["pos"])
                 check(len(p) == 3 and all(0 <= x < n for x, n in zip(p, f["size"])),
                       f"Out-of-box write at {t}, {p}")
-                check(t <= WARM or p[1] > 0, "Temporary foundation reused")
+                check(t <= warm or p[1] > 0, "Temporary foundation reused")
                 writes.append((t, p, e["state"], e["phase"]))
         index = stop + 1
     return count, sha256(memoryview(data)[start:end]).hexdigest(), writes

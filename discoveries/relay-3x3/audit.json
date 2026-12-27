@@ -1,0 +1,54 @@
+[
+  {
+    "interval": 60,
+    "build_sha256": "588daf81bba5623ae9b32ab852da6fec22cb6efae65da1be48c2f10d9d64f0fb",
+    "timing": {
+      "aperture": {
+        "48": 64
+      },
+      "closure": {
+        "29": 64
+      },
+      "frame": {
+        "50": 64
+      },
+      "reset": {
+        "50": 64
+      }
+    },
+    "open": 188,
+    "closed": 196,
+    "swept": 197,
+    "cases": 16,
+    "cycles": 64,
+    "events": 1553304,
+    "writes": 47360,
+    "checks": 70336
+  },
+  {
+    "interval": 72,
+    "build_sha256": "588daf81bba5623ae9b32ab852da6fec22cb6efae65da1be48c2f10d9d64f0fb",
+    "timing": {
+      "aperture": {
+        "48": 64
+      },
+      "closure": {
+        "29": 64
+      },
+      "frame": {
+        "50": 64
+      },
+      "reset": {
+        "50": 64
+      }
+    },
+    "open": 188,
+    "closed": 196,
+    "swept": 197,
+    "cases": 16,
+    "cycles": 64,
+    "events": 1553304,
+    "writes": 47360,
+    "checks": 70336
+  }
+]

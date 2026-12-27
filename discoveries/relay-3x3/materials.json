@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "item": "minecraft:stone",
+      "count": 121,
+      "from_blocks": 121,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 2,
+      "shulker_boxes": 0,
+      "stacks": 1,
+      "extra": 57
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 36,
+      "from_blocks": 36,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 36
+    },
+    {
+      "item": "minecraft:repeater",
+      "count": 14,
+      "from_blocks": 14,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 14
+    },
+    {
+      "item": "minecraft:sticky_piston",
+      "count": 10,
+      "from_blocks": 10,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 10
+    },
+    {
+      "item": "minecraft:observer",
+      "count": 3,
+      "from_blocks": 3,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 3
+    },
+    {
+      "item": "minecraft:redstone_lamp",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:lever",
+      "count": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 1
+    },
+    {
+      "item": "minecraft:note_block",
+      "count": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 1
+    }
+  ],
+  "slots": 9,
+  "shulker_boxes": 1,
+  "unknown_blocks": []
+}

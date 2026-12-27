@@ -45,3 +45,7 @@ The [folded route study](docs/EXTENDERS.md) generated 440 layouts and tested two
 ### Worker scaling and independent 3×3 search
 
 [Six timed batches](docs/PERFORMANCE.md) evaluated the same 1,536 imported-control edits with one, four and eight workers. Eight workers achieved 4.26 times the aggregate single-worker rate with identical results. The [separate placed 3×3 study](docs/THREE_GENERATOR.md) evaluated 384 mechanism and timing combinations in 9.11 seconds under concurrent load. These are different simulation workloads.
+
+### Single-input relay and planar timing
+
+Four workers tested 256 [relay settings](docs/RELAY.md) in 3.86 seconds, including export of the reference. Four passed two constructed cycles in simulation. No cases were unsupported. The two 16-case Java matrices for the enclosed build took 252.9 seconds combined with one JVM at a time, a 2 GiB heap limit and two active processors. The [separate planar sweep](docs/PLANAR3.md) screened 5,376 programmed timing choices. Its 72 passes use forced signals and have no complete-build success rate.

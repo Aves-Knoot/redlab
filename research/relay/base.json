@@ -1,0 +1,125 @@
+{
+  "name": "relay",
+  "palette": {
+    "A": "minecraft:lever[face=floor,facing=north,powered=false]",
+    "B": "minecraft:note_block[instrument=harp,note=0,powered=false]",
+    "C": "minecraft:observer[facing=west,powered=false]",
+    "D": "minecraft:redstone_lamp[lit=false]",
+    "E": "minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "F": "minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]",
+    "G": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]",
+    "H": "minecraft:redstone_wire[east=none,north=side,power=0,south=up,west=none]",
+    "I": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]",
+    "J": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=up]",
+    "K": "minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "L": "minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=side]",
+    "M": "minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=side]",
+    "N": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "O": "minecraft:redstone_wire[east=up,north=none,power=0,south=none,west=side]",
+    "P": "minecraft:redstone_wire[east=up,north=side,power=0,south=none,west=none]",
+    "Q": "minecraft:repeater[delay=1,facing=east,locked=false,powered=false]",
+    "R": "minecraft:repeater[delay=1,facing=north,locked=false,powered=false]",
+    "S": "minecraft:repeater[delay=1,facing=south,locked=false,powered=false]",
+    "T": "minecraft:repeater[delay=2,facing=south,locked=false,powered=false]",
+    "U": "minecraft:repeater[delay=2,facing=west,locked=false,powered=false]",
+    "V": "minecraft:repeater[delay=4,facing=south,locked=false,powered=false]",
+    "W": "minecraft:repeater[delay=4,facing=west,locked=false,powered=false]",
+    "X": "minecraft:sticky_piston[extended=false,facing=down]",
+    "Y": "minecraft:sticky_piston[extended=false,facing=east]",
+    "Z": "minecraft:sticky_piston[extended=false,facing=up]",
+    "a": "minecraft:sticky_piston[extended=false,facing=west]",
+    "b": "minecraft:stone"
+  },
+  "ticks": 1,
+  "stimuli": [],
+  "layers": [
+    [
+      "....bb...",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      "..bbJOb..",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      ".bJIZ.Ob.",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      "bJ.bbb.Ob",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      "IYb...baI",
+      "b........",
+      "b........",
+      "b........",
+      ".........",
+      "........."
+    ],
+    [
+      "bYb...ba.",
+      "S........",
+      "G........",
+      "H........",
+      "b........",
+      "........."
+    ],
+    [
+      "NYb...bab",
+      "b........",
+      "b........",
+      ".........",
+      "H........",
+      "b........"
+    ],
+    [
+      "DCYbbbbbJ",
+      "S......b.",
+      "Pbbbbbbb.",
+      ".b...b...",
+      ".b...b...",
+      "Pb......."
+    ],
+    [
+      "....XQIL.",
+      ".......S.",
+      ".LIIILIF.",
+      ".G...H...",
+      ".R...b...",
+      ".F......."
+    ],
+    [
+      "....XBCb.",
+      "....bb...",
+      "bbbbbb...",
+      "bb.......",
+      "bb...H...",
+      "bbbbbb..."
+    ],
+    [
+      "....KE...",
+      "....ST...",
+      "bDCWMF...",
+      "SV.......",
+      "GV.......",
+      "AMWWUF..."
+    ]
+  ]
+}

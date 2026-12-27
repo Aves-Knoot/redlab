@@ -75,3 +75,9 @@ The [planar mechanics](docs/PLANAR.md) and [timed drive experiments](docs/PLANAR
 ## 27 December 2026 · Regular pulse train for the three-lever rig
 
 The [single-layer diagnostics](research/folded/README.md) passed 64 Java cycles apiece. The [timing search](research/pulses/README.md) found six successful schedules with matching two-tick short pulses and a shared delay. The shortest passed 256 Java cycles at two command intervals. The command generator uses Boolean equations in software. Next test whether a physical observer reading the rear pulse produces both short front pulses at the intended times. Test the falling edge in particular. The three timed switches are still present, so the controller volume and the automatic-door comparison are unresolved.
+
+## 27 December 2026 · One physical switch and a shared planar input
+
+The regular rear pulse can drive both short front pulses through a note block, observer and repeater. The [physical assembly](docs/RELAY.md) folded from ten layers to six and accepted a full stone passage. All 128 enclosed cycles and eight additional restart cycles passed Java. The box costs 594 volume. The [one-plane study](docs/PLANAR3.md) separately removed the eleventh source beyond the 7×7 limit. All ten remaining sources fit, but four still require artificial state changes and the six levers are operated independently. Next test passive triggers for the bottom pusher and a common source for the four synchronized bank levers.
+
+The [imported hallway tests](docs/THREE_HALL.md) isolated a failure at the 56-volume door's repeater input. Both historical controls worked in the hallway with their levers. The [cart](docs/CART.md) triggered a second piston reliably but never reset unaided. The two record categories remain open.

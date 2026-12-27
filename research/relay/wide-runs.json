@@ -1,0 +1,758 @@
+[
+  {
+    "interval": 64,
+    "hashes": {
+      "build.schem": "7fa8f4f0b88f61a27604aa56f85b9d3f32535a9de31848b0dc444d7b97df29f5",
+      "protocol.json": "bff75b7bbc51d49ac481303a89696c3ffc180f43010bce3fed91fbd7b72ff2ac",
+      "results.json": "fe5194a86d262f3ac447926f022f690289652a7492cb2c4de833f15322da7cc7",
+      "fixtures/relay_64_0@r0.json": "c8c75a0f6b973dc15c1e0fc4d03aa48dd834708ede15bad874256df4141722d4",
+      "engine/relay_64_0@r0.json": "452cb2e07e38423c6d40411b1b6e93e223c43db0c46c9f7fa9f8e544b83d7db6",
+      "vanilla/relay_64_0@r0.json": "48494c937b0138938e6ec651913be7433c469f15f9fe699417280522f9fe58a5",
+      "fixtures/relay_64_0@r90.json": "240491b69808c2de05f981e81c31188cbbb909645fce894b188f574eedd75154",
+      "engine/relay_64_0@r90.json": "0e79af90964932d097057a259e6823345b8d5140bb4d99ef3dca0b18b88ff3bd",
+      "vanilla/relay_64_0@r90.json": "32d686d883684c568137d23c3e2dbf14180944a5f236a644560834a48a291aa5",
+      "fixtures/relay_64_0@r180.json": "6e87eee94fa3b1798c0df06b8467e3429b440cfe4b274db46cc09a0907d80bb3",
+      "engine/relay_64_0@r180.json": "7141b1a2c09c2b8df80cedc1a6d08c345a34b734f917891934493bd79f94c43c",
+      "vanilla/relay_64_0@r180.json": "e333f2e994695ca9e981e6e6377fc67c0b9dc055e0043ac5147ae221e2d3fec4",
+      "fixtures/relay_64_0@r270.json": "1c4504fd1d3c2130e3fc9e63554294a15606a87349763a8be51741f723dd1e4a",
+      "engine/relay_64_0@r270.json": "c634587cf88cead19b3657ab9beab04ec810ba6649e8ce066cfb76a4bd6a6a8c",
+      "vanilla/relay_64_0@r270.json": "441b2ef2840ef9a6a9f95ca298310fae99c6a663c8a89fe80fe2f74513e59c1c",
+      "fixtures/relay_64_0@mr0.json": "aff19c6c2e4dc40deb90a3b3b963682aee5310ce5ad5f710d8a5f46705cf4c7f",
+      "engine/relay_64_0@mr0.json": "a3ddd53528a9dd39490b38569f1778f578ca9e75758d8429263e190b6069f9e3",
+      "vanilla/relay_64_0@mr0.json": "2d700eb526c2b501a15db74241b84bc3d263d3d35275b04986ad9f83bdf093c7",
+      "fixtures/relay_64_0@mr90.json": "964c0647e3ca67fc34da5ec7eddbae84a96f93aff4fbcdba121330b8139b21e9",
+      "engine/relay_64_0@mr90.json": "68b7c74987a78de19cbc0059237aafb19eaec65546f3d6fc26194f5ee62237f9",
+      "vanilla/relay_64_0@mr90.json": "b43954a6a529afdc3fe8041f84906fb9e6e970ba1c3d22ae4cf4c87c6f98b6e6",
+      "fixtures/relay_64_0@mr180.json": "a51b0799c3c6dc08e395b8f4cd677193ff70aeeea847e4d46c5dc53160da2507",
+      "engine/relay_64_0@mr180.json": "fe1329f77712cd015d4e9d8ae9550e44cbf50d9e904956fdc7cd5b86c93c70f7",
+      "vanilla/relay_64_0@mr180.json": "1624ffa18b9c8569503e36839d495f539efe6c1058765e293094ad82c512ab96",
+      "fixtures/relay_64_0@mr270.json": "12c9b7e30006de744391d2e58071ebc18c71c4d0390ac25de7a6998c106d49d9",
+      "engine/relay_64_0@mr270.json": "9dd73b854964e715786e0e83e825e6856d46f88406aff03e04ae5e20b8f76541",
+      "vanilla/relay_64_0@mr270.json": "3b82a18e3af01b6aff9ccd97401f50adad99017e9a581801f2f0ef100520b7be",
+      "fixtures/relay_64_1@r0.json": "5a80e9959dab672bc83bbf88c0a7ce74fa4a8cd6d818ab449a80694e2d945b1a",
+      "engine/relay_64_1@r0.json": "71af8161ba10912772ede6527f79e492e650d6197c57871116caef26f555ad17",
+      "vanilla/relay_64_1@r0.json": "af1a850d61cdaf9d71900c9a870cef2a1d94aa8625b1af39c32fa49fb7c6a8c1",
+      "fixtures/relay_64_1@r90.json": "095bffa9ddd1da66365fe8d43481fb36051023e1d5cfb42061c2a069563464c9",
+      "engine/relay_64_1@r90.json": "288a5e3e3bebebde40b12d3957f1381e84308b03fd0832d948e46d55df287d09",
+      "vanilla/relay_64_1@r90.json": "f33c44c29435b75b780b60e3336979b130b63b5cc296c87117fbc18bbeabd767",
+      "fixtures/relay_64_1@r180.json": "238b44bab673832c1835b5d36caec782f9106786c8a0b212d9e4ec652a5dcda6",
+      "engine/relay_64_1@r180.json": "7a02d9556fce9a6fc7f8eb047836f1412d1f60747f5a47aa0a3e3305baf5d117",
+      "vanilla/relay_64_1@r180.json": "bdd8687d86ca146bf403d7e4a827aa32e384ef018dd622fd5b29dba946af780e",
+      "fixtures/relay_64_1@r270.json": "2af997c839679494d0501f40ffab39bbf188538044042d324b502defa8db5cce",
+      "engine/relay_64_1@r270.json": "a415cbcbb2f0ad5aa7ee13113a5fd12f324a7af8e537359a7f80df8bc119c8a8",
+      "vanilla/relay_64_1@r270.json": "dd7ac277fccaf984aee212884b9308cddec0318ded0d53f4632f8831bb1b5c6f",
+      "fixtures/relay_64_1@mr0.json": "f2cd455c68fff1437834676a762c4744748f93be70bba3a9868199cb1a601384",
+      "engine/relay_64_1@mr0.json": "a43c9c25a9d8022f31375f4df92537afb7bb6274a253f6305a0c0715922328e5",
+      "vanilla/relay_64_1@mr0.json": "457e69076fd55a9088d9914639da5562007357939e791f2fb5a6af86da385e71",
+      "fixtures/relay_64_1@mr90.json": "b6d207304c7e651a1a9f89d9ef0b491b4c348df8dcb0271fd9e8b5ef7a1bc707",
+      "engine/relay_64_1@mr90.json": "92b8242fdebc1d117985ecb75bbf9c80200da6db308feb01dc923a896b6c52de",
+      "vanilla/relay_64_1@mr90.json": "811bc2b78029f8cf711c09c60701e746ec71d8751581c232035dad2783b19582",
+      "fixtures/relay_64_1@mr180.json": "e74268fa6a5bd48dcd9920447f1b4e710d7562a30963f284b346d961e4cacf6e",
+      "engine/relay_64_1@mr180.json": "593d5cdc5497ecd633806f22489f58ba6fe4be898dde4be5913bffca63850137",
+      "vanilla/relay_64_1@mr180.json": "eaa2766ab2fd47d19fa47c9579ac8c7659578078b6db24e894ee08d1d7c1cab0",
+      "fixtures/relay_64_1@mr270.json": "3e76d21b23a3a479d23fe47fe67a9e486cd495a873442000a888dd8f3dda0da1",
+      "engine/relay_64_1@mr270.json": "e1357e81cf0a9e9c1fe1a973c82d898d985a1828e63e8a35bd26b4bdf26b352b",
+      "vanilla/relay_64_1@mr270.json": "3c0094f2971b4aebf28acb065ca155477dd6b0ede7ce4ab97b48247416f7e5b0"
+    },
+    "results": [
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@r0",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@r90",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@r180",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@r270",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@mr0",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@mr90",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@mr180",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_0@mr270",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@r0",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@r90",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@r180",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@r270",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@mr0",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@mr90",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@mr180",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_64_1@mr270",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      }
+    ]
+  },
+  {
+    "interval": 76,
+    "hashes": {
+      "build.schem": "7fa8f4f0b88f61a27604aa56f85b9d3f32535a9de31848b0dc444d7b97df29f5",
+      "protocol.json": "d0fe8a8b60bc0afab9e776a0fd29edd2dc03229045a4d3f544f4b1e721bc13e5",
+      "results.json": "d6813d7d4b9d336e13f80cdd53193fb43cebe4b8daf69791b34567dd422c7372",
+      "fixtures/relay_76_0@r0.json": "1947fb7732e6aabee77fb621991aaae0d27c76f3e250a83c8c2513dbb9f28217",
+      "engine/relay_76_0@r0.json": "587aa11c3218f1f15b6702e7242f299d18306c38e6da8dd44d00e42a7158e0b8",
+      "vanilla/relay_76_0@r0.json": "f94c0e7ac0ec2a4c1cbfb2dda12b07d6168c2c027a0859fe3adfc27bade05fc9",
+      "fixtures/relay_76_0@r90.json": "aa212f66d40bb6786a29fc1f47475962e91d43d46fdd69c10426560c2365780b",
+      "engine/relay_76_0@r90.json": "438a945d72b5188ab0da97bb456bf076d627aeebbf3765e93889e0f2bd0d20c2",
+      "vanilla/relay_76_0@r90.json": "fd3920f031b99bc9e236daad95c17f65549f9ce1cce5d4df27ce05315879d6f1",
+      "fixtures/relay_76_0@r180.json": "7c1a10859218a1922cf4efbb65b4b5c05a4148691188f225235f9411485a79cd",
+      "engine/relay_76_0@r180.json": "f2ed4a3f8783c1571166dd04032e39ed72ce9738140dc86104e0bbf2b5802f53",
+      "vanilla/relay_76_0@r180.json": "59ab1876894fbd05d9dd53802b417c95ef90c995aa3f92be8e23cab031cbbb91",
+      "fixtures/relay_76_0@r270.json": "e4189553607c006dda0dcf366e23c4b32c094d37521a4ddec3ebd829ceb7337d",
+      "engine/relay_76_0@r270.json": "e963c512beefcf7d8924487e2828c34e2beebe03978b4650055139cd633ff452",
+      "vanilla/relay_76_0@r270.json": "6a1606ca0fe556f7bcd5e66edde239c46d3177dc6fd6197f980583dc6aa5f5dc",
+      "fixtures/relay_76_0@mr0.json": "3901ef8cc0e01980a0de6cf5d2831e4a60a9032d6ea9aeae4885581616b1a575",
+      "engine/relay_76_0@mr0.json": "6817597d88e1faa6bedce26ac0628a8e9493ef8185647572a91ace4057d547c8",
+      "vanilla/relay_76_0@mr0.json": "1fc2fc507f42c276bf0d23b67215e6bb76ba5f6974cc924bb0e7ceeffa1e2af0",
+      "fixtures/relay_76_0@mr90.json": "b7dcdc225685e9c4b3e077bb1d174efcb182832f3e5c484654df13badda94dde",
+      "engine/relay_76_0@mr90.json": "1702c206b52b96b4916403c9b2106ef581daa2691796c9fef17402c70cfb0f8d",
+      "vanilla/relay_76_0@mr90.json": "1ae94010a1f1647654f85746d89f087aa099e32b3cf5cc698f12060075f36f57",
+      "fixtures/relay_76_0@mr180.json": "f5659c14e1298ac7d8a645a96725fe6f9816da02dbb62f746308c5f97fbfbbc2",
+      "engine/relay_76_0@mr180.json": "ea54e127974eb1c78e5730278b66d3b09f37457a437e12139e4d4e466f9ffb22",
+      "vanilla/relay_76_0@mr180.json": "1ab9cff5057b918ce58cca4f36fa37e987f555deb5ec94f51f1fb4d3434b35df",
+      "fixtures/relay_76_0@mr270.json": "ac1df7b3e34b50898f5c27adb211d83f1dd6d58a1f01c85455ba0f6b43aa8eab",
+      "engine/relay_76_0@mr270.json": "35c78dd1ff5787494f72cb25d0b0a84bba7722ea37726407f5d97f2537711823",
+      "vanilla/relay_76_0@mr270.json": "25502c5cc39239ebc675757f35e3f55e561b526b6f5aa18481ed90932c542cf5",
+      "fixtures/relay_76_1@r0.json": "21df51dfb65187a039900fc5948ec1f638c204fa8ed32965b80d665837f158ab",
+      "engine/relay_76_1@r0.json": "0cb7e08d8c2aadc60a10132f4be9204051cc109b4a99fe82e02fcc3b197d0672",
+      "vanilla/relay_76_1@r0.json": "14d231d0d20d095156d4f14b35a5a8128821e72bbde965d99d4d7ce942a44129",
+      "fixtures/relay_76_1@r90.json": "4402547242e8ccd5c744815ecffc768d04e7d09e81390882233f72142409d286",
+      "engine/relay_76_1@r90.json": "b9bd21739da419e4d64a8016ae8414b44183a813943ae20e18616a7b54f98eb4",
+      "vanilla/relay_76_1@r90.json": "ad69abecd417bceeeb8f494577c45ecfc618920b019a8acb905ef08044f99c6b",
+      "fixtures/relay_76_1@r180.json": "e56781ef01e0583a92e184da38d07b52f74155e57f723695d3405c895a5632f2",
+      "engine/relay_76_1@r180.json": "9de65db96469b83896841c916ac0f033299456b8444f7087292a635d800be255",
+      "vanilla/relay_76_1@r180.json": "d108b3ef8fc2446fcf09a067c092a899e55a04d0e2ba10f8d1ad2ba65fbb7634",
+      "fixtures/relay_76_1@r270.json": "005acb9fe90c7fc7f3fc9a05674eadae22765429d21ab7803383b5f04d62d2d8",
+      "engine/relay_76_1@r270.json": "8da9b6850a7f72022ab3216615fce151f1b424d8694246f66efa3cba3e9d1414",
+      "vanilla/relay_76_1@r270.json": "a223f1d724da5cfa089fa088709d08d81a922f10076e3ed931f1bd7043ea4d4d",
+      "fixtures/relay_76_1@mr0.json": "e18d036c60515b7b1a7b0bfec2b0db57bacf9ab2b0ab0ed74a33d1b76d687808",
+      "engine/relay_76_1@mr0.json": "7b2829802f4f8c9d0be363f19ec0733cea589b84b8c6d5106f1c6e5fb87aa076",
+      "vanilla/relay_76_1@mr0.json": "5ab6d55f64884d13028321dd13de8a047e3f98a85e1d8ab249ee16118beac0ea",
+      "fixtures/relay_76_1@mr90.json": "6bf15094d6fc13e17e5c777753b24ee7202384d442c4de35135a1098c84b64cc",
+      "engine/relay_76_1@mr90.json": "833ddb0af3b7131ce52cd458f7d8096da02c13d451ffc23acc88bc8f574ca8a6",
+      "vanilla/relay_76_1@mr90.json": "5febf537c3ebb28ad5910967e00155852251811cc00d93186f5580c34f519a11",
+      "fixtures/relay_76_1@mr180.json": "7453eee050d8f30b91b4f1b9253cc9156f20f164ef0c9d5504f260516631df08",
+      "engine/relay_76_1@mr180.json": "28e4d927e8a1f7895dcdbc6b1ed3a131f335b4a9460e43fb3c5484ed6c30a4d2",
+      "vanilla/relay_76_1@mr180.json": "7fb9f2d3a469106742b09546fdf90391dd087c2abc82164f90325f01875e0075",
+      "fixtures/relay_76_1@mr270.json": "70095e11c56d942d83fdeb4022d27a49468c54a23b739cec0ca2f3e66f857058",
+      "engine/relay_76_1@mr270.json": "439aa8c0fe6645eb11c4645413f412f17d6c3a33ad0a98208e244b11dc22ea66",
+      "vanilla/relay_76_1@mr270.json": "2b392d7839039e9d5e4d64cae39357052195ff22913ee5954d3f5555bd07d682"
+    },
+    "results": [
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@r0",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@r90",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@r180",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@r270",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@mr0",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@mr90",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@mr180",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_0@mr270",
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@r0",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@r90",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@r180",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@r270",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@mr0",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@mr90",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@mr180",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      },
+      {
+        "divergence": null,
+        "engine": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        },
+        "fixture": "relay_76_1@mr270",
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "status": "valid_for_test",
+        "vanilla": {
+          "first_failure": null,
+          "matched": 7188,
+          "total": 7188
+        }
+      }
+    ]
+  }
+]
