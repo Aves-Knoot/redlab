@@ -2,6 +2,8 @@
 
 A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working goal](REDSTONE_GOAL.md) includes [research updates](GOAL_UPDATES.md) alongside the [original brief](originals/REDSTONE_GOAL.md). [Architecture](ARCHITECTURE.md) describes the milestone gates.
 
+The [downward double piston extender](docs/EXTENDERS.md) returned its payload in 384 Minecraft cycles. The [solid 2×2 comparison](docs/SOLID.md) matched a published 24-volume design and measured the cost of a permanent floor.
+
 ## Run a campaign
 
 The [campaign guide](docs/CAMPAIGNS.md) explains limits, recovery, live verification and the comparison between guided and randomized search. A [22-block 2×3 variant](discoveries/paired-2x3/air/README.md) passed the server matrix and separate reloads with empty space below. No new record has been established.

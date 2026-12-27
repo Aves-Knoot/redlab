@@ -1,0 +1,43 @@
+{
+  "comparators": [],
+  "containers": [],
+  "day_time": null,
+  "description": "",
+  "entities": false,
+  "experiments": [],
+  "layers": [
+    [
+      "#A..AB"
+    ],
+    [
+      "#A..AB"
+    ],
+    [
+      "CCCCCC"
+    ],
+    [
+      "EEEEED"
+    ]
+  ],
+  "lecterns": [],
+  "levels": [
+    "state",
+    "phase",
+    "order"
+  ],
+  "max_chained_updates": null,
+  "name": "classic6_retracted",
+  "origin": null,
+  "palette": {
+    "#": "sticky_piston[extended=false,facing=east]",
+    "A": "stone",
+    "B": "sticky_piston[extended=false,facing=west]",
+    "C": "stone",
+    "D": "lever[face=floor,facing=east,powered=false]",
+    "E": "redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+  },
+  "stimuli": [],
+  "tags": [],
+  "ticks": 1,
+  "transforms": null
+}

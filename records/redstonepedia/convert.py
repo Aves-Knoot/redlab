@@ -1,4 +1,4 @@
-"""Normalize the two pinned flat Redstonepedia door controls, offline."""
+"""Normalize the pinned flat Redstonepedia door controls, offline."""
 
 from hashlib import sha256
 import json
@@ -20,9 +20,10 @@ def xyz(value):
 
 
 def convert(text):
-    """Accept the flat one-row-per-layer subset in these two source files."""
+    """Accept the flat one-row-per-layer subset in the pinned source files."""
     meta, rows, palette = {}, {}, {}
     mode = None
+    side = 3
     for line in text.splitlines():
         if not line.strip() or line.startswith("#"):
             continue
@@ -36,7 +37,10 @@ def convert(text):
                 rows[mode] = line[2:].replace(" ", ".")
             continue
         key, value = line.split(":", 1)
-        if key == "palette" and not value.strip():
+        if key == "door-size":
+            side = int(value)
+            require(side in (2, 3), "unknown aperture size")
+        elif key == "palette" and not value.strip():
             mode = key
         elif re.fullmatch(r"layer -?\d+", key) and not value.strip():
             mode = int(key.split()[1])
@@ -56,7 +60,7 @@ def convert(text):
     lever = blocks[tuple(ports["lever"])]
     require(lever.startswith("minecraft:lever[") and "powered=true" in lever, "lever polarity")
     x, y, z = ports["door"]
-    panels = {blocks[(x + dx, y + dy, z)] for dx in range(3) for dy in range(3)}
+    panels = {blocks[(x + dx, y + dy, z)] for dx in range(side) for dy in range(side)}
     require(len(panels) == 1, "inconsistent closed aperture")
     ports.update(
         source_origin=base,

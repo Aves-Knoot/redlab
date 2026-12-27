@@ -38,3 +38,19 @@ The stacked repeaters failed placement at tick 120. The lower repeater could not
 Player item actions place components, change repeater settings and remove temporary supports. Test the entire resting box at tick 120. At each of the last three ticks of each powered phase require the on-state lever, both extended bases, two fully formed sticky heads and the payload in the bottom cell. At the last three ticks of each unpowered phase require every cell to return to its initial state, including empty cells. Reject observed nonair writes outside the operating box. For the matrix, freeze the actual settled wire connections and repeat placement against that stricter target.
 
 The first pass uses two cycles at 20 game ticks per input change. The finalist runs for 12 cycles at intervals of 20 and 28 game ticks, eight transforms and origins (0, 100, 0) and (15, 100, −1). All 32 simulator trials passed, with 42,624 of 42,624 checks matched. The last write in the moving column was game tick 6 on extension and 10 on retraction in all trials, counting the input tick as 1. This local timing measure covers the piston column only. The complete state checks continue through each endpoint. Finite tests leave other locations, neighboring blocks, save and reload behavior, and physical player reach open.
+
+## Independent check on the official server
+
+Both [20-tick](../evidence/down-double-20.zip) and [28-tick](../evidence/down-double-28.zip) tests passed on Java 26.3. In each set of 16 trials, Minecraft and Tickwright agreed on 394,728 ordered events. Across both sets, 384 cycles matched all 42,624 checks. The [offline replay](../scripts/down_evidence.py) reads every block change from the server capture. It found the single payload in its extended position continuously from tick 6 to release and the entire original block grid restored continuously from tick 10 to the next click. This confirms the end-of-tick observations for the tested intervals. The minimum safe input timing remains unknown.
+
+[Build](../discoveries/down-double/best/build.schem) · [Litematic](../discoveries/down-double/best/build.litematic) · [Structure](../discoveries/down-double/best/build.nbt) · [Materials](../discoveries/down-double/best/materials.json) · [Search scores](../discoveries/down-double/screen.json)
+
+The [generator summary](../discoveries/down-double/summary.json) covers simulation alone. The checks below consume the exported schematic separately.
+
+```sh
+d=discoveries/down-double/best
+for h in 20 28; do
+    ./redlab verify "$d/build.schem" "$d/interval-$h.json" ".runs/down-$h" --matrix
+done
+python3 scripts/down_evidence.py
+```

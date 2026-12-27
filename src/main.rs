@@ -1,5 +1,6 @@
 mod construction;
 mod door;
+mod extenders;
 mod logic;
 mod protocol;
 mod search;
@@ -36,6 +37,8 @@ enum Cmd {
     LogicStudy { out: PathBuf },
     /// Compare optimizers on the Nucleation-derived two-by-two door
     DoorStudy { out: PathBuf },
+    /// Synthesize and test downward double piston extenders
+    ExtenderStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
     Search { config: PathBuf, out: PathBuf },
     /// Continue from the last complete batch, with a fresh per-run budget
@@ -91,6 +94,7 @@ fn main() -> Result<()> {
         Cmd::PairedComparison { out } => synthesis::compare(&out)?,
         Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,
+        Cmd::ExtenderStudy { out } => extenders::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,
         Cmd::Search { config, out } => search::run(Some(&config), &out)?,
         Cmd::Resume { out } => search::run(None, &out)?,

@@ -1,0 +1,578 @@
+[
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@r0"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@r90"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@r180"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@r270"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@mr0"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@mr90"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@mr180"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_0@mr270"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@r0"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@r90"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@r180"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@r270"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@mr0"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@mr90"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@mr180"
+  },
+  {
+    "interval": 20,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_20_1@mr270"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@r0"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@r90"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@r180"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@r270"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@mr0"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@mr90"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@mr180"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_0@mr270"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@r0"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@r90"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@r180"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@r270"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@mr0"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@mr90"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@mr180"
+  },
+  {
+    "interval": 28,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1332,
+      "total": 1332
+    },
+    "ticks": [
+      6,
+      10
+    ],
+    "trial": "down_double_28_1@mr270"
+  }
+]

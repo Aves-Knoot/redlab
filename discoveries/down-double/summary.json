@@ -1,0 +1,35 @@
+{
+  "best": {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "screen_ticks": [
+      6,
+      10
+    ],
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  "generated": 440,
+  "intervals": [
+    20,
+    28
+  ],
+  "matrix_pass": true,
+  "matrix_rejected": 0,
+  "minecraft": "26.3",
+  "passed": 22,
+  "screen_seconds": 1.301519999,
+  "status": "simulation_only",
+  "unsupported": 0
+}

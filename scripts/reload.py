@@ -328,7 +328,13 @@ def main():
     parser.add_argument("--replay", type=Path, help="Check a reload.zip offline against fresh simulations")
     parser.add_argument("--paired", action="store_true", help="Test the 2×3 door alongside the extender")
     parser.add_argument("--candidate", type=Path, help="Promoted paired campaign build directory")
+    parser.add_argument("--solid", type=Path, help="Single-protocol solid door directory")
     args = parser.parse_args()
+    if args.solid:
+        require(not args.paired and not args.candidate, "Select one door")
+        CASES.pop("door-2x2")
+        CASES["solid"] = 1
+        SOURCES["solid"] = args.solid.resolve()
     if args.candidate:
         require(not args.paired, "Select one door")
         CASES.pop("door-2x2")

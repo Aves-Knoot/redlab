@@ -1,0 +1,9770 @@
+[
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      10
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 258,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 0,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 264,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      12
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      14
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      12
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      14
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      14
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 1,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      14
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      16
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      14
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      16
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      16
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 2,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      16
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      16
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 324,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 298,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 3,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=1,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 1,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 252,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "ticks": [
+      6,
+      18
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=2,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 2,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 3, 3]: expected minecraft:smooth_stone, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 316,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 294,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 285,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=3,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 3,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": true,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 240,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 14,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 16,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 227,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 13,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 15,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 0,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 1, 2]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 234,
+      "total": 252
+    },
+    "size": [
+      2,
+      5,
+      3
+    ],
+    "volume": 30
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:moving_piston[facing=down,type=normal]",
+      "matched": 306,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 1,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 296,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 2,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 289,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 3,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 297,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 19,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 21,
+    "route": {
+      "edge": false,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 120, [0, 5, 1]: expected minecraft:repeater[delay=4,facing=north,locked=false,powered=false], got minecraft:air",
+      "matched": 299,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 18,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": false
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  },
+  {
+    "occupied": 20,
+    "route": {
+      "edge": true,
+      "feed": 4,
+      "hold": 4,
+      "passive": false,
+      "pickup": 4,
+      "release": true
+    },
+    "score": {
+      "first_failure": "tick 158, [0, 2, 3]: expected minecraft:air, got minecraft:smooth_stone",
+      "matched": 312,
+      "total": 324
+    },
+    "size": [
+      2,
+      5,
+      4
+    ],
+    "volume": 40
+  }
+]

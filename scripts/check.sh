@@ -36,6 +36,11 @@ PY
 for f in build.schem interval-8.json interval-12.json provenance.json; do
     cmp "$run/paired/best/$f" "discoveries/paired-2x3/$f"
 done
+./redlab extender-study "$run/down"
+for f in build.schem interval-20.json interval-28.json matrix.json; do
+    cmp "$run/down/best/$f" "discoveries/down-double/best/$f"
+done
+python3 -B scripts/down_evidence.py
 if [[ ${1:-} == --live ]]; then
     ./redlab verify fixtures/nucleation/piston_switch.schem fixtures/switch.json "$run/import"
     ./redlab verify fixtures/switch_cross.json fixtures/switch_build.json "$run/placement" --matrix

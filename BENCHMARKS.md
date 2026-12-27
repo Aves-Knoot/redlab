@@ -37,3 +37,7 @@ The [2×3 search](discoveries/paired-2x3/summary.json) enumerated 121 arm pairs,
 The [campaign comparison](docs/CAMPAIGNS.md) on the Intel Mac used release builds and included candidate generation, structural rejection, screening, interprocess communication and SQLite checkpoints. Guided evaluated 16,000 distinct proposals in 22.03 seconds (726/s) and randomized took 25.09 seconds (638/s). Structural rejections alone accounted for 7,489 and 6,828 proposals. These rates mix targets and cheap failures. The single-worker 3×3 edit sweep averaged 485 distinct screens/s for 76,555 candidates. Each screen can fail during setup. No sustained thermal stability claim follows.
 
 The separate 256-query promotion run spent 81 seconds including two live Java matrices. Its periodic CPU and memory fields cover only the controller and evaluator processes. Server costs are excluded from those fields. Concurrent development, restart tests and server work varied across runs.
+
+### Downward double piston extender
+
+The [folded route study](docs/EXTENDERS.md) generated 440 layouts and tested two cycles each in 1.302 seconds in the release build on the Intel Mac. This includes 200 layouts with failed placements. Of the 240 remaining layouts, 22 passed. Timing excludes the finalist matrix and server startup. The [raw run](discoveries/down-double/summary.json) records the selection criteria and elapsed time. A separate replay of both Java archives validated 789,456 ordered events.

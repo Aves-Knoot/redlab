@@ -55,7 +55,7 @@ def prepare(inputs, out, limit):
     return cases
 
 
-def patched_driver(tmp):
+def patched_driver(tmp, probe=None):
     agent, cp = vanilla.prepare(vanilla.CACHE)
     host = subprocess.check_output(["rustc", "-vV"], text=True).split("host: ")[1].split()[0]
     meta = json.loads(subprocess.check_output(
@@ -80,16 +80,16 @@ def patched_driver(tmp):
         require(text.count(old) == 1, f"Driver anchor mismatch: {old}")
         text = text.replace(old, new)
     source = tmp / "Capture.java"
-    source.write_text(text.rstrip()[:-1] + (HERE / "ControlProbe.java.in").read_text() + "}\n")
+    source.write_text(text.rstrip()[:-1] + (probe or (HERE / "ControlProbe.java.in").read_text()) + "}\n")
     subprocess.run(["javac", "-J-XX:ActiveProcessorCount=2", "-nowarn", "-cp", cp,
                     "-d", tmp, source], cwd=tmp, check=True)
     return agent, os.pathsep.join([str(tmp), cp])
 
 
-def capture(run):
+def capture(run, probe=None):
     with TemporaryDirectory(dir=run) as scratch, (run / "capture.log").open("w") as log:
         tmp = Path(scratch)
-        agent, cp = patched_driver(tmp)
+        agent, cp = patched_driver(tmp, probe)
         result = subprocess.run(["java", "-Xmx1400m", "-XX:ActiveProcessorCount=2",
                                  "-XX:TieredStopAtLevel=1", "-Djava.awt.headless=true",
                                  f"-javaagent:{agent}", "-cp", cp, "tickwright.harness.Capture",
@@ -116,11 +116,16 @@ def timed(run, output):
         dump(output / path.name, f)
 
 
-# Both source controls have this aperture in normalized coordinates.
-DOOR = {(x, y, 0) for x in range(2, 5) for y in range(3, 6)}
-RAYS = {(x, y, z) for x, y, _ in DOOR for z in (-3, -2, -1, 1, 2, 3)}
-FRAME = {(x, y, 0) for x in range(1, 6) for y in range(2, 7)
-         if (x in (1, 5)) ^ (y in (2, 6))}
+def geometry(ports):
+    x, y, z = ports["door"]
+    side = ports.get("side", 3)
+    door = {(x+i, y+j, z) for i in range(side) for j in range(side)}
+    rays = {(i, j, z+k) for i, j, _ in door for k in (-3, -2, -1, 1, 2, 3)}
+    frame = {(i+dx, j+dy, z) for i, j, _ in door
+             for dx, dy in ((0, 1), (0, -1), (1, 0), (-1, 0))} - door
+    return door, rays, frame
+
+
 AIR = "minecraft:air"
 
 
@@ -130,6 +135,7 @@ def dims(points):
 
 def measure(trace, fixture, ports):
     """Score the trace itself. Only Java exposes native collision and survival checks."""
+    door, rays, frame = geometry(ports)
     rest = {tuple(b[:3]): b[3] for b in trace["initial"]}
     lever = tuple(ports["lever"])
     material = ports["door_state"]
@@ -140,16 +146,16 @@ def measure(trace, fixture, ports):
             all(0 < b-a <= 400 for a, b in zip(clicks, clicks[1:] + [ticks+1])),
             "Invalid edge schedule")
     require(1 <= fixture["settle"] <= 400, "Invalid setup interval")
-    require(material in {"minecraft:stone", "minecraft:oak_log[axis=y]"}, "Unknown payload")
+    require(material in {"minecraft:stone", "minecraft:oak_log[axis=y]", "minecraft:smooth_stone"}, "Unknown payload")
     if probe:
         require(len(probe["walkable"]) == ticks + 1 and len(probe["entities"]) == 7,
                 "Incomplete GameTest observations")
 
     def frame_count(world):
-        return sum(world.get(p) == material for p in FRAME)
+        return sum(world.get(p) == material for p in frame)
 
     def closed(world):
-        return all(world.get(p) == material for p in DOOR)
+        return all(world.get(p) == material for p in door)
 
     def on(world, expected):
         state = world.get(lever, "")
@@ -165,8 +171,11 @@ def measure(trace, fixture, ports):
                 lever_writes.append(e["tick"])
 
     setup_unchanged = sorted(trace["initial"]) == fixture["blocks"]
-    base_checks = (setup_unchanged and closed(rest) and on(rest, True)
-                   and RAYS.isdisjoint(rest) and lever_writes == clicks)
+    # The archived classic6 wires have zero power despite the powered lever.
+    # Require the exact reachable grid after settling, including the five wire levels.
+    setup_ok = sorted(trace["initial"]) == ports.get("expected_rest", fixture["blocks"])
+    base_checks = (setup_ok and closed(rest) and on(rest, True)
+                   and rays.isdisjoint(rest) and lever_writes == clicks)
     swept = set(rest)
     world = rest.copy()
     seen = [rest]
@@ -184,19 +193,19 @@ def measure(trace, fixture, ports):
                 else:
                     world[pos] = state
             swept.update(world)
-            air = (DOOR | RAYS).isdisjoint(world)
+            air = (door | rays).isdisjoint(world)
             if probe:
                 all_air &= air == probe["walkable"][t]
             now = (probe["walkable"][t] if probe else air) if opening else closed(world)
             if now != good:
                 transitions.append(t - start + 1)
                 good = now
-        endpoint = good and on(world, not opening) and RAYS.isdisjoint(world)
+        endpoint = good and on(world, not opening) and rays.isdisjoint(world)
         edge = dict(opening=opening, duration=stop-start, endpoint=endpoint,
                     changes=transitions, bounce=len(transitions) > 1,
                     stable_gt=transitions[-1] if good else None, frame=frame_count(world))
         if opening:
-            edge["exact_air"] = DOOR.isdisjoint(world)
+            edge["exact_air"] = door.isdisjoint(world)
         else:
             edge["reset"] = world == rest
             periodic |= world in seen
@@ -210,7 +219,7 @@ def measure(trace, fixture, ports):
                 dimensions=shape, volume=shape[0]*shape[1]*shape[2], with_lever=dims(swept),
                 rest_frame=frame_count(rest), edges=edges, periodic=periodic, exact_reset=exact,
                 endpoints_ok=mechanics, axial_frame_checks=exact and all(
-                    e["exact_air"] and e["frame"] == 12 for e in edges[::2]),
+                    e["exact_air"] and e["frame"] == len(frame) for e in edges[::2]),
                 no_open_bounce=not any(e["bounce"] for e in edges[::2]),
                 native_air_equivalent=all_air if probe else None)
 
@@ -249,7 +258,7 @@ def compact(value):
     return json.dumps(value, separators=(",", ":")).encode() + b"\n"
 
 
-def analyze(run, cases):
+def analyze(run, cases, labels=("56", "63")):
     rows = {}
     for key, (label, expected, ports, reported) in cases.items():
         file = key + ".json"
@@ -269,7 +278,7 @@ def analyze(run, cases):
                    power_sha256=sha256(compact(java["probe"]["powers"])).hexdigest())
         rows[key] = row
     summary = {}
-    for label in ("56", "63"):
+    for label in labels:
         group = [v for v in rows.values() if v.get("label") == label]
         origin = f"ctrl{label}_00@r0"
         if "java" not in rows[origin]:

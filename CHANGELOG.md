@@ -18,3 +18,5 @@
 - Added checkpointed mixed-target searches, verified promotions, deterministic crash recovery tests and portable candidate union.
 - Checked imported 3×3 controls, alternate repeater completions and the slime assembly failure against official Java 26.3.
 - Added vertical observer and piston placement with temporary support columns.
+- Synthesized a downward double extender, then checked its 384 full cycles against Minecraft and replayed its block states from the saved events.
+- Replayed classic6, a scaffold build and a permanent-floor 2×2 variant at 32 positions each. Checked both free-air doors across powered and unpowered restarts.
