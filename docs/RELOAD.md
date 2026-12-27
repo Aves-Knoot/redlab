@@ -11,15 +11,9 @@ The door spans the x=16 chunk boundary. The restored counts include piston heads
 
 ## Repeat locally
 
-Run these Bash commands at the repository root. The live test uses Java 25, Python 3.12+, Rust and the pinned server described in [third-party terms](../THIRD_PARTY.md). Skip the local toolchain setup if these are already on your PATH.
+Run these Bash commands at the repository root. The live test uses Java 25, Python 3.12+, Rust and the pinned server described in [third-party terms](../THIRD_PARTY.md). Use a trusted toolchain on your PATH.
 
 ```bash
-if [[ -f ../work/env.sh ]]; then
-  source ../work/env.sh
-  export JAVA_HOME="$PWD/../work/java/Contents/Home"
-  export PATH="$JAVA_HOME/bin:$PATH"
-  export REDLAB_CACHE="$PWD/../work/minecraft-cache"
-fi
 ./redlab --help
 python3 scripts/reload.py .runs/restart
 ```

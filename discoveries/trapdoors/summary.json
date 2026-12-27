@@ -1,0 +1,121 @@
+{
+  "minecraft": "26.3",
+  "profiles": [
+    {
+      "best": {
+        "key": {
+          "isolated": true,
+          "leaves": [
+            {
+              "bridge": false,
+              "driver": 1,
+              "honey": false
+            },
+            {
+              "bridge": false,
+              "driver": 1,
+              "honey": true
+            }
+          ],
+          "lever": 0,
+          "profile": "Compact"
+        },
+        "occupied": 22,
+        "screen_ticks": [
+          3,
+          1
+        ]
+      },
+      "generated": 192,
+      "matrix_pass": true,
+      "matrix_rejected": 0,
+      "passed": 48,
+      "profile": "Compact",
+      "size": [
+        6,
+        2,
+        3
+      ],
+      "unsupported": 0,
+      "volume": 36
+    },
+    {
+      "best": {
+        "key": {
+          "isolated": true,
+          "leaves": [
+            {
+              "bridge": true,
+              "driver": 1,
+              "honey": false
+            },
+            {
+              "bridge": true,
+              "driver": 1,
+              "honey": true
+            }
+          ],
+          "lever": 0,
+          "profile": "Deck"
+        },
+        "occupied": 28,
+        "screen_ticks": [
+          3,
+          1
+        ]
+      },
+      "generated": 192,
+      "matrix_pass": true,
+      "matrix_rejected": 0,
+      "passed": 12,
+      "profile": "Deck",
+      "size": [
+        6,
+        2,
+        3
+      ],
+      "unsupported": 0,
+      "volume": 36
+    },
+    {
+      "best": {
+        "key": {
+          "isolated": true,
+          "leaves": [
+            {
+              "bridge": false,
+              "driver": 1,
+              "honey": false
+            },
+            {
+              "bridge": false,
+              "driver": 1,
+              "honey": true
+            }
+          ],
+          "lever": 0,
+          "profile": "Ring"
+        },
+        "occupied": 34,
+        "screen_ticks": [
+          3,
+          1
+        ]
+      },
+      "generated": 192,
+      "matrix_pass": true,
+      "matrix_rejected": 0,
+      "passed": 48,
+      "profile": "Ring",
+      "size": [
+        6,
+        3,
+        4
+      ],
+      "unsupported": 0,
+      "volume": 72
+    }
+  ],
+  "seconds": 8.379694961,
+  "status": "simulation_only"
+}

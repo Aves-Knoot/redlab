@@ -4,18 +4,26 @@ use tickwright_schematic::Schematic;
 use tickwright_trace::{Action, BlockState, Stimulus, fixture::PlaceInput};
 
 pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
+    place_with_stacks(s, warmup, false)
+}
+
+fn place_with_stacks(
+    s: &Schematic,
+    warmup: u32,
+    scaffold: bool,
+) -> Result<(Schematic, Vec<Stimulus>)> {
     let mut base = s.clone();
     let mut clicks = vec![];
-    // Vertical builds may need scaffolding in the payload's travel path.
-    // Restrict this placement policy to that grammar so the established
-    // horizontal screen retains exactly the same setup history.
-    let vertical = s.blocks.iter().any(|(_, b)| {
-        matches!(b.get("facing"), Some("up" | "down"))
-            && matches!(
-                b.id.as_str(),
-                "minecraft:piston" | "minecraft:sticky_piston" | "minecraft:observer"
-            )
-    });
+    // Raised hatch panels and vertical mechanisms need temporary pillars.
+    // Preserve the original one-layer horizontal campaign placement policy.
+    let allow_stacks = (scaffold && s.size[2] > 1)
+        || s.blocks.iter().any(|(_, b)| {
+            matches!(b.get("facing"), Some("up" | "down"))
+                && matches!(
+                    b.id.as_str(),
+                    "minecraft:piston" | "minecraft:sticky_piston" | "minecraft:observer"
+                )
+        });
     let mut temporary = vec![];
     let mut placed = std::collections::BTreeSet::new();
     let mut order: Vec<_> = s.blocks.iter().collect();
@@ -71,7 +79,7 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             ([x - 1, *y, *z], "east")
         } else if matches!(item, "stone" | "smooth_stone") && placed.contains(&[x + 1, *y, *z]) {
             ([x + 1, *y, *z], "west")
-        } else if vertical {
+        } else if allow_stacks {
             let top = (0..*y)
                 .rev()
                 .find(|&h| placed.contains(&[*x, h, *z]))
@@ -181,7 +189,7 @@ pub fn on_scaffold(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulu
         blocks.push(([*x, y + 1, *z], b.clone()));
     }
     let elevated = Schematic::from_blocks([width, height + 1, depth], blocks);
-    let (base, mut clicks) = place(&elevated, warmup)?;
+    let (base, mut clicks) = place_with_stacks(&elevated, warmup, true)?;
     for pos in under {
         clicks.push(interaction(clicks.len(), Action::Destroy, pos));
     }

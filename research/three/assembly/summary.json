@@ -1,0 +1,32 @@
+{
+  "best": {
+    "occupied": 93,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  "generated": 384,
+  "minecraft": "26.3",
+  "passed": 8,
+  "screen_seconds": 9.112393731,
+  "size": [
+    7,
+    9,
+    4
+  ],
+  "status": "simulation_only",
+  "unsupported": 0,
+  "volume": 252,
+  "workers": 8
+}

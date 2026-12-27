@@ -30,6 +30,16 @@ class Campaign(unittest.TestCase):
         log.__enter__()
         self.addCleanup(log.__exit__, None, None, None)
 
+    def test_corrupt_candidate_cannot_be_promoted(self):
+        with contextlib.closing(sqlite3.connect(":memory:")) as db:
+            c.schema(db)
+            db.execute("INSERT INTO candidates(id,target,gene,metrics,seq,discovered) VALUES(?,?,?,?,?,?)",
+                       ("unexpected", "2x2", "{}", "{}", 1, 0))
+            state = {"targets": {"2x2": {"front": ["unexpected"], "attempts": 0}}}
+            with self.assertRaisesRegex(ValueError, "Corrupt candidate ID"):
+                c.promote(db, state, self.d, None, self.cfg)
+            self.assertFalse((self.d/"promotions").exists())
+
     def test_restart_and_worker_determinism(self):
         a, b = self.d / "a", self.d / "b"
         partial = c.run_campaign(self.cfg, a, 2)

@@ -1,0 +1,4850 @@
+[
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 274,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 198,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 226,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [1, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 282,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": null,
+      "matched": 290,
+      "total": 290
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 194,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 103, [4, 2, 1]: expected minecraft:smooth_stone, got minecraft:air",
+      "matched": 214,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 190,
+      "total": 290
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": true,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Deck"
+    },
+    "occupied": 28,
+    "score": {
+      "first_failure": "tick 111, [0, 1, 2]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 218,
+      "total": 290
+    }
+  }
+]

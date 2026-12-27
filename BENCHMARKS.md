@@ -41,3 +41,7 @@ The separate 256-query promotion run spent 81 seconds including two live Java ma
 ### Downward double piston extender
 
 The [folded route study](docs/EXTENDERS.md) generated 440 layouts and tested two cycles each in 1.302 seconds in the release build on the Intel Mac. This includes 200 layouts with failed placements. Of the 240 remaining layouts, 22 passed. Timing excludes the finalist matrix and server startup. The [raw run](discoveries/down-double/summary.json) records the selection criteria and elapsed time. A separate replay of both Java archives validated 789,456 ordered events.
+
+### Worker scaling and independent 3×3 search
+
+[Six timed batches](docs/PERFORMANCE.md) evaluated the same 1,536 imported-control edits with one, four and eight workers. Eight workers achieved 4.26 times the aggregate single-worker rate with identical results. The [separate placed 3×3 study](docs/THREE_GENERATOR.md) evaluated 384 mechanism and timing combinations in 9.11 seconds under concurrent load. These are different simulation workloads.

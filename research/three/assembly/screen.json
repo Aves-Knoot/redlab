@@ -1,0 +1,7322 @@
+[
+  {
+    "events": 28764,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28764,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24835,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28764,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28764,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24835,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29175,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29469,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24858,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29175,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29469,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24858,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28615,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28470,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28615,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28470,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28357,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29174,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24854,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28357,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29174,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24854,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28879,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28879,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28430,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29250,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28430,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29250,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28467,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28612,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24873,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28467,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28612,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24873,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29315,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29315,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24892,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24892,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29248,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29542,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29248,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29542,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 1,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29175,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29469,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24858,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29175,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29469,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24858,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28102,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27811,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24873,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28102,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27811,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24873,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28135,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27844,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28135,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27844,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28150,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27859,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28150,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27859,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 29877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": null,
+      "matched": 822,
+      "total": 822
+    },
+    "ticks": [
+      7,
+      8
+    ]
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28804,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28220,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24892,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28804,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28220,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24892,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28253,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28253,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28852,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28268,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28852,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28268,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29315,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29315,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27804,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27658,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24911,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27804,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27658,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24911,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27691,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27691,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27852,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27706,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27852,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27706,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29248,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29542,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29248,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29542,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 804,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28175,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27884,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24930,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28175,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27884,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24930,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28208,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27917,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28208,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27917,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28223,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27932,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28223,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27932,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 2,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28615,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28470,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28615,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28470,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24877,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28135,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27844,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28135,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27844,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28314,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28023,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24911,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28314,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28023,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24911,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28333,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28042,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28333,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28042,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28879,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28879,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28253,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28253,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29016,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28432,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24930,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29016,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28432,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24930,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29035,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28451,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29035,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28451,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28317,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 5, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27837,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27691,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27837,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27691,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28016,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27870,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24949,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28016,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27870,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24949,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28035,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27889,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28035,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27889,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [3, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [4, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28208,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27917,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28208,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27917,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28387,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28096,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24968,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28387,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28096,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24968,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28406,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28115,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24991,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28406,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28115,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24991,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 3,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28840,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24896,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28150,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27859,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28150,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27859,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28333,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28042,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28333,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28042,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28968,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28969,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24949,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28968,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28969,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24949,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 1
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28430,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29250,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28430,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29250,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24915,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28852,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28268,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28852,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28268,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29035,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28451,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29035,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 818,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28451,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 814,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28558,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29379,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24968,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28558,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 800,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29379,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24968,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 2
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28543,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28688,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24934,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27852,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27706,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27852,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27706,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28035,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27889,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28035,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 802,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27889,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 806,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28671,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28817,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24987,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28671,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 788,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28817,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 780,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24987,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 3
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28913,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24953,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 1,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28223,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27932,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28223,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 27932,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24972,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 2,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28406,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28115,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24991,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28406,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 784,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 28115,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 796,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 24991,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 3,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29041,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29042,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 25006,
+    "route": {
+      "carrier": [
+        "honey_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29041,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "honey_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 29042,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "honey_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 480, [2, 4, 2]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 770,
+      "total": 822
+    },
+    "ticks": null
+  },
+  {
+    "events": 25006,
+    "route": {
+      "carrier": [
+        "slime_block",
+        "slime_block",
+        "slime_block"
+      ],
+      "feed": 4,
+      "left": 4,
+      "right": 4
+    },
+    "score": {
+      "first_failure": "tick 459, [2, 4, 3]: expected minecraft:stone, got minecraft:air",
+      "matched": 798,
+      "total": 822
+    },
+    "ticks": null
+  }
+]

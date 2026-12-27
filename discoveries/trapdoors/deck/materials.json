@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "item": "minecraft:smooth_stone",
+      "count": 6,
+      "from_blocks": 6,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 6
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 5,
+      "from_blocks": 5,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 5
+    },
+    {
+      "item": "minecraft:honey_block",
+      "count": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 4
+    },
+    {
+      "item": "minecraft:obsidian",
+      "count": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 4
+    },
+    {
+      "item": "minecraft:slime_block",
+      "count": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 4
+    },
+    {
+      "item": "minecraft:sticky_piston",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:stone",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:lever",
+      "count": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 1
+    }
+  ],
+  "slots": 8,
+  "shulker_boxes": 1,
+  "unknown_blocks": []
+}

@@ -2,9 +2,6 @@
 # Local checks. Pass --live to include a new official Minecraft server capture.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-if [[ -x ../work/cargo/bin/cargo ]]; then
-    source ../work/env.sh
-fi
 cargo fmt --check
 cargo test --release --locked -j 2
 cargo clippy --release --locked --all-targets -- -D warnings

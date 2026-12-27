@@ -6,6 +6,8 @@ The [downward double piston extender](docs/EXTENDERS.md) returned its payload in
 
 ## Run a campaign
 
+Use the [eight-worker configuration and parallel verification guide](docs/PERFORMANCE.md) for a four-core Intel Mac with eight hardware threads. Review [security and trusted inputs](SECURITY.md) before loading external files.
+
 The [campaign guide](docs/CAMPAIGNS.md) explains limits, recovery, live verification and the comparison between guided and randomized search. A [22-block 2×3 variant](discoveries/paired-2x3/air/README.md) passed the server matrix and separate reloads with empty space below. No new record has been established.
 
 ```sh
@@ -27,6 +29,9 @@ python3 scripts/paired_evidence.py
 
 ## Current experiments
 
+- [Full stone 3×3 generator](docs/THREE_GENERATOR.md) and [one-lever column](docs/COLUMN.md)
+- [Floor hatches](docs/TRAPDOORS.md), [enclosed hallway test](docs/HALLWAY.md) and [transformed 3×3 controls](docs/SPATIAL.md)
+
 - [Vertical placements and failed retraction](fixtures/vertical/README.md)
 - [Reproduced 3×3 controls](docs/CONTROLS.md) and [wiring recovery](docs/THREE.md#independent-java-replay)
 - [Six paired search strategies](docs/PAIRED_COMPARISON.md) and [128 GameTest assembly trials](docs/COMPOSITION.md)
@@ -39,7 +44,7 @@ python3 scripts/paired_evidence.py
 
 ## Getting started on Intel macOS
 
-Run commands in this directory. The launcher uses the private Rust and Java installations under the adjacent work directory if present. For a fresh checkout install the Xcode command line tools, stable Rust with Cargo (tested on 1.101.0), Python 3.12 or later, curl and a Java 25 JDK. Put java, javac and jar on PATH. The first build downloads pinned dependencies. Check [third-party terms](THIRD_PARTY.md) before running GameTest. The server jar is fetched from Mojang into a local cache (work/minecraft-cache in this workspace, otherwise .cache by default). No Minecraft client or network listener is needed.
+Run commands in this directory. The launcher uses the toolchain on your PATH. Install the Xcode command line tools, stable Rust with Cargo (tested on 1.101.0), Python 3.12 or later, curl and a Java 25 JDK. Put java, javac and jar on PATH. The first build downloads pinned dependencies. Check [third-party terms](THIRD_PARTY.md) before running GameTest. The server jar is fetched from Mojang into a local cache (`.cache` by default, configurable via `REDLAB_CACHE`). No Minecraft client or network listener is needed.
 
 ```sh
 ./redlab --help
@@ -61,7 +66,7 @@ See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices
 
 - [Research log](RESEARCH_LOG.md), [benchmarks](BENCHMARKS.md), [record evidence](docs/RECORDS.md), [solver experiments](docs/SOLVERS.md) and [search dependencies](docs/SEARCH.md).
 - Run `python3 records/catalog.py check` and `python3 -B -m unittest discover -s records` to check the editable benchmark database.
-- Run `cargo test --locked --release`, `cargo fmt --check` and `cargo clippy --locked --release --all-targets -- -D warnings` with Rust on PATH. To use the adjacent private toolchain in Bash, run `source ../work/env.sh`.
+- Run `cargo test --locked --release`, `cargo fmt --check` and `cargo clippy --locked --release --all-targets -- -D warnings` with Rust on PATH.
 - Run `./redlab verify fixtures/switch_cross.json fixtures/switch_build.json .runs/rebuild --matrix` for construction. This uses item placements on the supplied stone base, tests each initial cell against all supplied properties, then performs normal lever clicks. The optional metadata chest is present throughout. A genuine survival build and world reload remain separate tests.
 - Use `python3 scripts/archive.py .runs/rebuild .runs/rebuild.zip` to package successful verification logs, build, protocol, resolved fixtures, both traces and checksums. The archive script packages local evidence and assumes trusted input. It does not authenticate a record.
 

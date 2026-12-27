@@ -68,12 +68,20 @@ def compile_driver(cache, jar, harness):
 
 
 
+def limits():
+    cpu = int(os.environ.get("REDLAB_JAVA_CPUS", "4"))
+    heap = int(os.environ.get("REDLAB_JAVA_HEAP_MIB", "2048"))
+    if not (1 <= cpu <= 64 and 1024 <= heap <= 32768):
+        raise ValueError("Use 1 to 64 processors and 1024 to 32768 MiB per JVM")
+    return [f"-Xmx{heap}m", f"-XX:ActiveProcessorCount={cpu}", "-XX:TieredStopAtLevel=1"]
+
+
 def capture(run):
     agent, cp = prepare(CACHE)
     out = run / "vanilla"
     out.mkdir()
     with tempfile.TemporaryDirectory() as tmp, (run / "capture.log").open("w") as log:
-        subprocess.run(["java", "-Xmx1400m", "-XX:ActiveProcessorCount=3", "-Djava.awt.headless=true",
+        subprocess.run(["java", *limits(), "-Djava.awt.headless=true",
                         f"-javaagent:{agent}", "-cp", cp, "tickwright.harness.Capture",
                         "--fixtures", run / "fixtures", "--out", out, "--universe", Path(tmp) / "world"],
                        cwd=tmp, stdout=log, stderr=subprocess.STDOUT, check=True, timeout=600)

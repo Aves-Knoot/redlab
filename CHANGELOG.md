@@ -20,3 +20,6 @@
 - Added vertical observer and piston placement with temporary support columns.
 - Synthesized a downward double extender, then checked its 384 full cycles against Minecraft and replayed its block states from the saved events.
 - Replayed classic6, a scaffold build and a permanent-floor 2×2 variant at 32 positions each. Checked both free-air doors across powered and unpowered restarts.
+- Added a single-lever column, generated stone 3×3 assemblies, three hatch profiles, the enclosed hallway comparison and transformed control trials.
+- Added parallel verification and an eight-worker campaign preset. Matching event streams now avoid repeated per-tick scans.
+- Removed implicit sourcing of sibling tools, isolated the pinned Python grader and validated promotion IDs before use as directory names.

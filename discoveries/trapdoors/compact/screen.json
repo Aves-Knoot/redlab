@@ -1,0 +1,4994 @@
+[
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [1, 1, 1]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [1, 1, 1]: expected minecraft:slime_block, got minecraft:air",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:slime_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 22,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [-1, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": false
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": null,
+      "matched": 274,
+      "total": 274
+    },
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [1, 1, 1]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 1,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 24,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 174,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 0,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 1,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [1, 1, 1]: expected minecraft:honey_block, got minecraft:air",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 2,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 3,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 4,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": false,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 97, [6, 1, 0]: block outside operating box",
+      "matched": 170,
+      "total": 274
+    }
+  },
+  {
+    "key": {
+      "isolated": true,
+      "leaves": [
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        },
+        {
+          "bridge": false,
+          "driver": 2,
+          "honey": true
+        }
+      ],
+      "lever": 5,
+      "profile": "Compact"
+    },
+    "occupied": 26,
+    "score": {
+      "first_failure": "tick 111, [2, 1, 1]: expected minecraft:air, got minecraft:honey_block",
+      "matched": 242,
+      "total": 274
+    }
+  }
+]

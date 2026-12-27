@@ -53,7 +53,7 @@ cmp .runs/column/screen.jsonl research/column/screen.jsonl
 python3 -B research/column/audit.py .runs/column/promote-0/matrix-{20,28}
 ```
 
-The results above cover simulation. For separate server tests with the project's Minecraft Java 26.3 harness, use the exported schematic and fresh output directories. The replay also accepts the project's hashed evidence ZIP format and checks the two traces for ordered equality.
+The [20-tick](../evidence/column-20.zip) and [28-tick](../evidence/column-28.zip) Java archives also passed the independent replay. It matched all 2,165,296 ordered events, confirmed 384 cycles and found the same 6/8/10-tick timings. Use `python3 research/column/audit.py evidence/column-20.zip evidence/column-28.zip` to check them offline. To rerun the official server in fresh worlds, use the exported schematic.
 
 ```sh
 d=research/column/best

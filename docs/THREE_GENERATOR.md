@@ -27,3 +27,9 @@ for h in 20 28; do
     ./redlab validate "$d/build.schem" "$d/interval-$h.json" ".runs/three-matrix-$h" --matrix
 done
 ```
+
+## Measured search
+
+An [eight-worker run](../research/three/assembly/summary.json) took 9.11 seconds. [All 384 trials](../research/three/assembly/screen.json) returned scores, eight passed and none reported unsupported components. The first ranked survivor uses two honey columns and one slime column. The [independently assembled prototype](../discoveries/plain-3x3/layout.json) uses one honey column and two slime columns. Both use delays 1, 2 and 2 for the left, right and side repeaters. Keep their evidence separate.
+
+An earlier 8×9×5 prototype used 111 blocks and ran separate lines to the left controller. Sharing the upper wire path and folding the descending path reduced this to 7×9×4 with 93 blocks. A single uniform adhesive assembly did not solve retraction. The lower bank drives the floor stones directly. Slime and honey remain visible behind the closed face, so even a successful full cycle leaves the seamless requirement unresolved.

@@ -1,0 +1,578 @@
+[
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@r0"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@r90"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@r180"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@r270"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@mr0"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@mr90"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@mr180"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_0@mr270"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@r0"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@r90"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@r180"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@r270"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@mr0"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@mr90"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@mr180"
+  },
+  {
+    "interval": 8,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_8_1@mr270"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@r0"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@r90"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@r180"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@r270"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@mr0"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@mr90"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@mr180"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_0@mr270"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@r0"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@r90"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@r180"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@r270"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@mr0"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@mr90"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@mr180"
+  },
+  {
+    "interval": 12,
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "score": {
+      "first_failure": null,
+      "matched": 1374,
+      "total": 1374
+    },
+    "ticks": [
+      3,
+      1
+    ],
+    "trial": "hatch_compact_12_1@mr270"
+  }
+]

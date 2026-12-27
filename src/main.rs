@@ -5,6 +5,8 @@ mod logic;
 mod protocol;
 mod search;
 mod synthesis;
+mod three;
+mod trapdoors;
 use anyhow::{Context, Result, ensure};
 use clap::{Parser, Subcommand};
 use protocol::{Protocol, Trial};
@@ -39,6 +41,10 @@ enum Cmd {
     DoorStudy { out: PathBuf },
     /// Synthesize and test downward double piston extenders
     ExtenderStudy { out: PathBuf },
+    /// Generate a three-row stone door and search timing and carrier splits
+    ThreeStudy { out: PathBuf },
+    /// Generate opposed 2×2 floor hatches
+    TrapdoorStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
     Search { config: PathBuf, out: PathBuf },
     /// Continue from the last complete batch, with a fresh per-run budget
@@ -95,6 +101,8 @@ fn main() -> Result<()> {
         Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::ExtenderStudy { out } => extenders::run(&out)?,
+        Cmd::ThreeStudy { out } => three::run(&out)?,
+        Cmd::TrapdoorStudy { out } => trapdoors::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,
         Cmd::Search { config, out } => search::run(Some(&config), &out)?,
         Cmd::Resume { out } => search::run(None, &out)?,
@@ -157,6 +165,36 @@ fn main() -> Result<()> {
     }
     Ok(())
 }
+// Equal ordered observations imply equal projections at every tick. The
+// initial snapshot may be enumerated in a different order by each engine.
+fn trace_difference(expected: &Trace, actual: &Trace) -> Option<String> {
+    if expected.origin != actual.origin
+        || expected.fixture != actual.fixture
+        || expected.ticks != actual.ticks
+        || expected.mc_version != actual.mc_version
+        || expected.format != actual.format
+        || expected.unsupported != actual.unsupported
+    {
+        return Some("inconsistent trace metadata".into());
+    }
+    let mut a = expected.initial.iter().collect::<Vec<_>>();
+    let mut b = actual.initial.iter().collect::<Vec<_>>();
+    a.sort_unstable();
+    b.sort_unstable();
+    if a == b
+        && a.windows(2)
+            .all(|w| (w[0].0, w[0].1, w[0].2) != (w[1].0, w[1].1, w[1].2))
+        && expected.entries == actual.entries
+        && expected.entities == actual.entities
+        && expected.rng == actual.rng
+    {
+        return None;
+    }
+    compare(expected, actual, Level::Order)
+        .err()
+        .map(|d| d.to_string())
+}
+
 fn evaluate(input: &Path, protocol: &Path, out: &Path, matrix: bool, verify: bool) -> Result<()> {
     let s = load(input)?;
     let p: Protocol = serde_json::from_slice(&fs::read(protocol)?)?;
@@ -215,9 +253,7 @@ fn evaluate(input: &Path, protocol: &Path, out: &Path, matrix: bool, verify: boo
             );
             let score = trial.score(&vanilla)?;
             tr.canonicalize()?;
-            let diff = compare(&vanilla, &tr, Level::Order)
-                .err()
-                .map(|d| d.to_string());
+            let diff = trace_difference(&vanilla, &tr);
             passed &= score.passed() && diff.is_none();
             row["status"] = json!(if diff.is_some() {
                 "simulator_divergence"
@@ -246,6 +282,20 @@ mod tests {
             Schematic::read(include_bytes!("../fixtures/nucleation/piston_switch.schem")).unwrap();
         let p = serde_json::from_str(include_str!("../fixtures/switch.json")).unwrap();
         (s, p)
+    }
+    #[test]
+    fn compare_shortcut_preserves_order_and_rejects_metadata_changes() -> Result<()> {
+        let (s, p) = switch();
+        let trial = p.trial(&p.prepare(&s)?, Transform::IDENTITY)?;
+        let a = simulate(&trial)?;
+        let mut b = a.clone();
+        assert!(trace_difference(&a, &b).is_none());
+        b.ticks += 1;
+        assert!(trace_difference(&a, &b).is_some());
+        b.ticks -= 1;
+        b.entries.remove(0);
+        assert!(trace_difference(&a, &b).is_some());
+        Ok(())
     }
     #[test]
     fn formats_preserve_blocks_and_behavior() -> Result<()> {

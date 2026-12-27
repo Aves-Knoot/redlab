@@ -95,7 +95,7 @@ impl Protocol {
         ensure!(
             (1..=128).contains(&self.cycles)
                 && (1..=256).contains(&self.interval)
-                && self.warmup <= 256,
+                && self.warmup <= 1024,
             "invalid test duration"
         );
         ensure!(

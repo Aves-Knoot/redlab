@@ -9,6 +9,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from check import AIR, ARCHIVE, CASES, STONE, read, require, replay
@@ -110,11 +111,21 @@ if __name__ == "__main__":
     parser.add_argument("repository", type=Path, help="local mc-evals checkout at 126b4e6")
     args = parser.parse_args()
     src = args.repository.resolve() / "grader"
-    for module, digest in PINS.items():
-        path = src / "pdgrader" / (module+".py")
-        require(sha256(path.read_bytes()).hexdigest() == digest, f"Unexpected {module}")
-    sys.path.insert(0, str(src))
-    from pdgrader.grade import grade, translation_pass_rate
+    # Only the reviewed source bytes may be imported. Ignore sibling packages,
+    # precompiled modules and import hooks in the supplied checkout.
+    with TemporaryDirectory() as root:
+        dest = Path(root) / "pdgrader"
+        dest.mkdir()
+        for module, digest in PINS.items():
+            path = src / "pdgrader" / (module + ".py")
+            data = path.read_bytes()
+            require(sha256(data).hexdigest() == digest, f"Unexpected {module}")
+            (dest / path.name).write_bytes(data)
+        sys.path.insert(0, root)
+        try:
+            from pdgrader.grade import grade, translation_pass_rate
+        finally:
+            sys.path.pop(0)
 
     replay(ARCHIVE)
     with ZipFile(ARCHIVE) as bundle:

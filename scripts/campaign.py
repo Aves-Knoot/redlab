@@ -488,6 +488,7 @@ def promote(db, state, run, worker, cfg):
                 "SELECT gene,metrics,discovered FROM candidates WHERE id=?", (key,)
             ).fetchone()
             gene = json.loads(gene)
+            require(key == digest([1, target, gene]), "Corrupt candidate ID")
             if target.startswith("rp") and not gene["edits"]:
                 continue
             d = run / "promotions" / key
