@@ -235,6 +235,11 @@ def cases(mode):
 
         yield from riser8.cases(build, lever, mode)
         return
+    if mode in ("release", "release24", "release_feed"):
+        import release
+
+        yield from release.cases(build, lever, mode)
+        return
     if mode == "oneclose":
         import oneclose
 
@@ -430,6 +435,19 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
         )
+    if mode in ("release", "release24", "release_feed"):
+        depth = 8 if mode == "release" else 4
+        for old, new in [
+            (
+                "origin.offset(2,2,-3),origin.offset(4,4,3)",
+                f"origin.offset(2,3,0),origin.offset(4,5,{depth + 8})",
+            ),
+            ("origin.offset(x,y,0)", f"origin.offset(x,y,{depth})"),
+            ("row.add(0); row.add(mask);", f"row.add({depth}); row.add(mask);"),
+            ("origin.offset(width+1,10,2)", f"origin.offset(width+1,10,{depth + 10})"),
+        ]:
+            require(s.count(old) == 1, "release monitor drift")
+            s = s.replace(old, new)
     if mode in ("landing", "crown", "crown7", "oneclose"):
         x = {"landing": 4, "crown": 3, "crown7": 2, "oneclose": 2}[mode]
         for old, new in [
@@ -589,6 +607,10 @@ def analyze(root, mode):
         import riser8
 
         grade = bind(riser8.grade, score=score)
+    if mode in ("release", "release24", "release_feed"):
+        import release
+
+        grade = bind(release.grade, score=score)
     if mode in ("crown", "crown7"):
         import crown
 
@@ -749,7 +771,15 @@ def analyze(root, mode):
             and all(probe["walkable"][t] for t in row["opens"]),
             "unsettled or blocked",
         )
-        if mode in ("riser8", "riser8fast", "crown", "crown7"):
+        if mode in (
+            "riser8",
+            "riser8fast",
+            "crown",
+            "crown7",
+            "release",
+            "release24",
+            "release_feed",
+        ):
             require(
                 probe["walkable"][0]
                 and all(probe["walkable"][t] == (i == 15) for t, i, _ in frames),
@@ -794,7 +824,18 @@ def restore(root, mode, path):
             "archive manifest",
         )
         limit = 40_000_000 if mode in ("sequencer", "passage") else 8_000_000
-        require(all(i.file_size < limit for i in z.infolist()), "oversized member")
+        # The release controller records about 11 MB per Java trace.
+        trace_limit = (
+            13_000_000 if mode in ("release", "release24", "release_feed") else limit
+        )
+        require(
+            all(
+                i.file_size
+                < (trace_limit if i.filename.startswith("vanilla/") else limit)
+                for i in z.infolist()
+            ),
+            "oversized member",
+        )
         hashes = json.loads(z.read("sha256.json"))
         require(set(hashes) == names, "manifest incomplete")
         (root / "vanilla").mkdir()
@@ -834,6 +875,9 @@ def main():
             "crown",
             "crown7",
             "oneclose",
+            "release",
+            "release24",
+            "release_feed",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",

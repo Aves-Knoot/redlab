@@ -40,13 +40,17 @@ def export(out):
     export_fixture(out, f, "three_sequencer")
 
 
-def export_fixture(out, f, name):
+def export_fixture(out, f, name, *, opened=False):
     src = source(f)
     src["name"] = name
+    if opened:
+        src["description"] = (
+            "Java 26.3 open snapshot. Place with block updates suppressed and preserve signal states."
+        )
     v.c.dump(out / "layers.json", src)
     exe = v.BINARY.parent.parent / "redlab"
     for ext in ("schem", "nbt", "litematic"):
-        path = out / ("closed." + ext)
+        path = out / (("open." if opened else "closed.") + ext)
         subprocess.run([exe, "export", out / "layers.json", path], check=True)
         result = json.loads(subprocess.check_output([exe, "import", path]))
         v.require(

@@ -1,0 +1,243 @@
+{
+  "description": "Java 26.3 open snapshot. Place with block updates suppressed and preserve signal states.",
+  "layers": [
+    [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "GHHHHHH.................",
+      "..C.....................",
+      "..C.......CCCCCCCCCCCCC.",
+      "..C.......C...........C.",
+      "..C.....CCCCCCCCCCCCCCC.",
+      "..C.....C.............C.",
+      "..CCCCCCCCCCCCCCCCCCCCCi",
+      "........................",
+      "........................"
+    ],
+    [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "FBigHgE.................",
+      "..a.....................",
+      "..M.......SYYYYYYbddddJ.",
+      "..M.......Z...........M.",
+      "..M.....SYAYYbddddddddN.",
+      "..M.....M.............Xi",
+      "..TRRRRRUYYYYYYYYYYYYdUO",
+      "........................",
+      "........................"
+    ],
+    [
+      "..iii...................",
+      "..iii...................",
+      "..iii...................",
+      "..iii...................",
+      ".Iiiihh.................",
+      "..iii...................",
+      "..iii...................",
+      "..iii...................",
+      "..iii..................i",
+      "..iii..................Q",
+      "..iii...................",
+      "..iii...................",
+      "..iii..................."
+    ],
+    [
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      "fi...ih.................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i.................i",
+      ".i...i.................P",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i.................."
+    ],
+    [
+      ".i...i..CC..............",
+      ".i...i..C...............",
+      ".i...i..C...............",
+      ".i...i..C...............",
+      "fi...ihCC...............",
+      ".i...i..................",
+      ".i...i.................i",
+      ".i...i.................P",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i.................."
+    ],
+    [
+      ".i...i..SYi.............",
+      ".i...i..Z...............",
+      ".i...i..Z...............",
+      ".i...i..M...............",
+      "Gi...iiYL...............",
+      ".i...i.................i",
+      ".i...i.................P",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i..................",
+      ".i...i.................."
+    ],
+    [
+      "..iii...CCGCCCCCCCCCCCC.",
+      "..iii...C.C...........C.",
+      "..iii...C.CCCCCCCCCCCCC.",
+      "..iii...C.............C.",
+      "B.iiieGCCCCCCCCCCCCCCC..",
+      "..iii...C.............iK",
+      "..iii...CCCCCCCCCCCCCCC.",
+      "..iii...C.C...........C.",
+      "..iii...C.CCCCCCCCCCCCC.",
+      "..iii...C.............C.",
+      "..iii...CCCCCCCCCCCCCCC.",
+      "..iii.....C...........C.",
+      "..iii.....CCCCCCCCCCCCC."
+    ],
+    [
+      "........SYAYYYYYRRRRRRJ.",
+      "........M.a...........M.",
+      "........M.TYYYYYYRRRRRN.",
+      "........M.............M.",
+      "GieeeGBYWYYYYYYYYYYYYdi.",
+      "........M.............S.",
+      "........VYAYYYYYcdddddN.",
+      "........M.a...........M.",
+      "........M.TYYYYYYcddddN.",
+      "........M.............M.",
+      "........TYAYddddddddddN.",
+      "..........a...........M.",
+      "..........TYYYYbddddddL."
+    ],
+    [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "BdRRRbR...............D.",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................"
+    ]
+  ],
+  "name": "three_release",
+  "origin": [
+    0,
+    100,
+    0
+  ],
+  "palette": {
+    "A": "comparator[facing=east,mode=subtract,powered=false]",
+    "B": "dropper[facing=north,triggered=false]",
+    "C": "glass",
+    "D": "lever[face=floor,facing=east,powered=false]",
+    "E": "observer[facing=down,powered=false]",
+    "F": "observer[facing=east,powered=false]",
+    "G": "observer[facing=up,powered=false]",
+    "H": "observer[facing=west,powered=false]",
+    "I": "obsidian",
+    "J": "redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "K": "redstone_wire[east=none,north=none,power=0,south=side,west=up]",
+    "L": "redstone_wire[east=none,north=side,power=0,south=none,west=side]",
+    "M": "redstone_wire[east=none,north=side,power=0,south=side,west=none]",
+    "N": "redstone_wire[east=none,north=side,power=0,south=side,west=side]",
+    "O": "redstone_wire[east=none,north=up,power=0,south=none,west=side]",
+    "P": "redstone_wire[east=none,north=up,power=0,south=side,west=none]",
+    "Q": "redstone_wire[east=none,north=up,power=0,south=side,west=side]",
+    "R": "redstone_wire[east=side,north=none,power=0,south=none,west=side]",
+    "S": "redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "T": "redstone_wire[east=side,north=side,power=0,south=none,west=none]",
+    "U": "redstone_wire[east=side,north=side,power=0,south=none,west=side]",
+    "V": "redstone_wire[east=side,north=side,power=0,south=side,west=none]",
+    "W": "redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "X": "redstone_wire[east=up,north=side,power=0,south=side,west=none]",
+    "Y": "repeater[delay=1,facing=east,locked=false,powered=false]",
+    "Z": "repeater[delay=1,facing=north,locked=false,powered=false]",
+    "a": "repeater[delay=1,facing=south,locked=false,powered=false]",
+    "b": "repeater[delay=2,facing=east,locked=false,powered=false]",
+    "c": "repeater[delay=3,facing=east,locked=false,powered=false]",
+    "d": "repeater[delay=4,facing=east,locked=false,powered=false]",
+    "e": "sticky_piston[extended=false,facing=down]",
+    "f": "sticky_piston[extended=false,facing=east]",
+    "g": "sticky_piston[extended=false,facing=up]",
+    "h": "sticky_piston[extended=false,facing=west]",
+    "i": "stone"
+  },
+  "stimuli": [
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 1
+    },
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 97
+    },
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 217
+    },
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 313
+    },
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 433
+    },
+    {
+      "action": "use",
+      "pos": [
+        22,
+        8,
+        4
+      ],
+      "tick": 529
+    }
+  ],
+  "ticks": 648,
+  "transforms": [
+    "r0"
+  ]
+}

@@ -4,9 +4,11 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
-The [sliding-floor door now runs on one lever](docs/SEQUENCER.md). The [downloadable version with stone walls](discoveries/three-sequencer/README.md) passed six cycles in Java 26.3. The controller occupies a 24×10×29 box with the door. In three tests, an unconnected lever dislodged a closed panel. This build is experimental and well above record size.
+The [sensor-free 3×3 door](docs/RELEASE.md) opens and closes with a single lever. Its [downloadable build](discoveries/three-release/README.md) passed 36 Java cycles across direct, disturbance and repeater trials. The 24×9×13 controller and door remain well above the size target.
 
-A [sensor-free single-lever experiment](docs/CROWN.md) closes all nine panels in one click. Three panels block the passage on release. A pair of smaller rigs completed 48 Java cycles with scripted inputs. The 7×9×1 version needs twelve clicks per cycle, and the 8×9×1 version needs ten.
+The [earlier sliding-floor door runs on one lever](docs/SEQUENCER.md). The [downloadable version with stone walls](discoveries/three-sequencer/README.md) passed six cycles in Java 26.3. The controller occupies a 24×10×29 box with the door. In three tests, an unconnected lever dislodged a closed panel. This build is experimental and well above record size.
+
+An earlier [sensor-free single-lever experiment](docs/CROWN.md) closes all nine panels in one click. Three panels block the passage on release. A pair of smaller rigs completed 48 Java cycles with scripted inputs. The 7×9×1 version needs twelve clicks per cycle, and the 8×9×1 version needs ten.
 
 A [narrower two-lever relay](docs/RISER8.md) fits in 8×9×1. It passed 24 cycles in Java with scripted input. The shorter schedule uses three two-tick side pulses in each direction. The pulse spacing differs between opening and closing.
 

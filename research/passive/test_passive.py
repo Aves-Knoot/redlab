@@ -14,6 +14,46 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_single_lever_release(self):
+        import release
+
+        for mode, index in [
+            ("release", 0),
+            ("release24", 0),
+            ("release24", 7),
+            ("release_feed", 1),
+        ]:
+            with self.subTest(mode=mode, index=index):
+                f, frames, tr = self.load(mode, index)
+                row = release.grade(f, frames, tr, v.score)
+                self.assertEqual(
+                    row, json.loads((v.HERE / f"{mode}.json").read_bytes())[f["name"]]
+                )
+                self.assertEqual(row["uses"] - row.get("disturbances", 0), 6)
+                self.assertEqual(
+                    [tr["probe"]["walkable"][t] for t, _, _ in frames],
+                    [False, True] * 3,
+                )
+                # Corrupt a transient edge. All endpoint states still agree.
+                depth = 8 if mode == "release" else 4
+                event = next(
+                    e
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and e["pos"] == [7, 5, depth]
+                )
+                event["state"] = event["state"].replace("powered=true", "powered=false")
+                with self.assertRaisesRegex(ValueError, "driver"):
+                    release.grade(f, frames, tr, v.score)
+
+    def test_release_circuit(self):
+        import release_search as search
+
+        selected = {(11, 11, 12, 17, 10), (10, 10, 11, 16, 9)}
+        cases = {key: d for key, d in search.jobs() if key in selected}
+        bad, good = search.batch([cases[key] for key in sorted(cases)])
+        self.assertEqual((bad["status"], bad["tick"]), ("mismatch", 216))
+        self.assertEqual(good, dict(status="matched", checked=6))
+
     def test_roof_inputs(self):
         import crown
 

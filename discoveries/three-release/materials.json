@@ -1,0 +1,117 @@
+{
+  "items": [
+    {
+      "count": 178,
+      "extra": 50,
+      "from_blocks": 178,
+      "from_containers": 0,
+      "item": "minecraft:glass",
+      "shulker_boxes": 0,
+      "slots": 3,
+      "stack_size": 64,
+      "stacks": 2
+    },
+    {
+      "count": 168,
+      "extra": 40,
+      "from_blocks": 168,
+      "from_containers": 0,
+      "item": "minecraft:stone",
+      "shulker_boxes": 0,
+      "slots": 3,
+      "stack_size": 64,
+      "stacks": 2
+    },
+    {
+      "count": 119,
+      "extra": 55,
+      "from_blocks": 119,
+      "from_containers": 0,
+      "item": "minecraft:repeater",
+      "shulker_boxes": 0,
+      "slots": 2,
+      "stack_size": 64,
+      "stacks": 1
+    },
+    {
+      "count": 69,
+      "extra": 5,
+      "from_blocks": 69,
+      "from_containers": 0,
+      "item": "minecraft:redstone",
+      "shulker_boxes": 0,
+      "slots": 2,
+      "stack_size": 64,
+      "stacks": 1
+    },
+    {
+      "count": 15,
+      "extra": 15,
+      "from_blocks": 15,
+      "from_containers": 0,
+      "item": "minecraft:observer",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    },
+    {
+      "count": 12,
+      "extra": 12,
+      "from_blocks": 12,
+      "from_containers": 0,
+      "item": "minecraft:sticky_piston",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    },
+    {
+      "count": 4,
+      "extra": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "item": "minecraft:comparator",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    },
+    {
+      "count": 4,
+      "extra": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "item": "minecraft:dropper",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    },
+    {
+      "count": 1,
+      "extra": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "item": "minecraft:lever",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    },
+    {
+      "count": 1,
+      "extra": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "item": "minecraft:obsidian",
+      "shulker_boxes": 0,
+      "slots": 1,
+      "stack_size": 64,
+      "stacks": 0
+    }
+  ],
+  "shulker_boxes": 1,
+  "slots": 16,
+  "unknown_blocks": []
+}

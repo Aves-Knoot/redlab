@@ -1,0 +1,47 @@
+"""Vary release-only pulses in the fully wired 24-wide mechanism."""
+
+import argparse
+from collections import Counter
+from itertools import batched, product
+from pathlib import Path
+
+import verify as v
+import release as m
+from branch_search import batch
+
+
+def jobs():
+    fixture, frames = next(v.cases("release24"))
+    for key in product(
+        range(10, 13), range(10, 13), range(11, 14), range(16, 19), range(9, 12)
+    ):
+        at, aw, ft, fl, flen = key
+        opened, closed = m.grids(
+            v.build, v.lever, m.p.STONE, True, at=at, aw=aw, ft=ft, fl=fl, flen=flen
+        )
+        f = fixture | dict(blocks=sorted([*q, s] for q, s in opened.items()))
+        yield key, (f, [(t, k, closed if k == 20 else opened) for t, k, _ in frames])
+
+
+def search(stop):
+    matched = []
+    failures = Counter()
+    for group in batched(jobs(), 12):
+        v.require(not stop.exists(), "stopped")
+        for (key, _), r in zip(group, batch([d for _, d in group]), strict=True):
+            if r["status"] == "matched":
+                v.require(r["checked"] == 6, "incomplete replay")
+                matched.append(key)
+            else:
+                v.require(r["status"] in ("escaped", "mismatch", "lost"), str(r))
+                failures[f"{r['status']} at {r['tick']}"] += 1
+    return dict(
+        trials=len(matched) + sum(failures.values()), matched=matched, failures=failures
+    )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path)
+    path = parser.parse_args().out
+    v.c.dump(path, search(path.parent / "STOP"))
