@@ -1,0 +1,9 @@
+{
+  "boxes": [[5,11,1], [6,9,1], [4,13,1], [5,10,1], [5,5,2], [7,7,1]],
+  "rows": ["SSS", "SLS", "SHS", "LSL", "HSH", "LLL", "HHH"],
+  "single_stage_masks": [1,2,4,7],
+  "double_stage_masks": [1,2,4],
+  "max_strokes": 12,
+  "max_states_per_layout": 4096,
+  "replays": 4
+}
