@@ -1,0 +1,14 @@
+[package]
+name = "cart-detector"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "cart-detector"
+path = "sim.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tickwright-engine = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }
+tickwright-trace = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }
