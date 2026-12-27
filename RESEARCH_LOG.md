@@ -105,3 +105,7 @@ After one lever action the strongest tested single-input control briefly cleared
 ## 2026-12-27 UTC · One click per transition
 
 The [one-click experiments](docs/ONE_CLICK.md) separate partial openings from successful returns. A 9,600-layout search using the lower switch produced a six-cell opening in Java that failed to close. Moving the lever to the side and varying four circuit positions gave two reversible four-cell openings out of 672 trials. Both use wool above an observer and a sculk sensor. Replacing wool with stone sustained feedback. The two Java captures matched 159,036 events and all power masks. Five cells still obstruct the repeatable partial openings. No record candidate.
+
+## 2026-12-27 UTC · Seven reversible panels and an unintended input
+
+The [shared sensor circuit](docs/FORKED.md) moved six panels, then seven, with two clicks per cycle. Both the direct lever and repeater setups passed the partial return test at two origins. The full aperture stayed blocked. The fixed seven-panel mechanism never emptied two middle positions across 15,552 reachable grids in serialized mechanics. Restoring both rear pistons in 4,224 lower circuit variants yielded no five-cell opening with three correct returns. A separate lever three blocks behind the sensor opened the bottom row unintentionally. Wool blocked this path outside the box. Both Java suites together matched 136,484 events. Keep both reach and unintended activation as rejection tests.

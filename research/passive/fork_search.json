@@ -1,0 +1,1337 @@
+{
+  "lower": {
+    "counts": {
+      "quiet": 12
+    },
+    "errors": {},
+    "first_miss": null,
+    "quiet": {
+      "5": 7,
+      "6": 5
+    },
+    "returns": {
+      "matched": 12
+    },
+    "wins": [
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          9,
+          8
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "redstone_lamp[lit=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          9,
+          8
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "dropper[facing=east,triggered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          9,
+          8
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          11
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "stone"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          10
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "white_wool"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          10
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          9,
+          8
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "redstone_lamp[lit=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          10
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "dropper[facing=east,triggered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          9,
+          8
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          11
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "stone"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          10
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            2,
+            0,
+            "white_wool"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          8,
+          10
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      }
+    ]
+  },
+  "restored": {
+    "counts": {
+      "busy": 2386,
+      "quiet": 1774,
+      "setup": 64
+    },
+    "errors": {},
+    "first_miss": {
+      "edits": [
+        [
+          3,
+          0,
+          "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+        ],
+        [
+          3,
+          1,
+          "observer[facing=east,powered=false]"
+        ],
+        [
+          3,
+          2,
+          null
+        ],
+        [
+          4,
+          0,
+          "white_wool"
+        ],
+        [
+          4,
+          1,
+          "observer[facing=east,powered=false]"
+        ],
+        [
+          4,
+          2,
+          "sticky_piston[extended=false,facing=west]"
+        ]
+      ],
+      "opening": [
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        8,
+        9
+      ],
+      "outcome": {
+        "completed": 5,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]",
+            "minecraft:sculk_sensor[power=11,sculk_sensor_phase=active,waterlogged=false]"
+          ]
+        ],
+        "pending": 1,
+        "stage": 6,
+        "status": "mismatch"
+      },
+      "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+    },
+    "quiet": {
+      "3": 1549,
+      "4": 223,
+      "5": 2
+    },
+    "returns": {
+      "mismatch": 2
+    },
+    "wins": []
+  },
+  "upper": {
+    "counts": {
+      "quiet": 256
+    },
+    "errors": {},
+    "first_miss": {
+      "edits": [
+        [
+          0,
+          6,
+          "sticky_piston[extended=false,facing=east]"
+        ],
+        [
+          0,
+          7,
+          "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+        ],
+        [
+          0,
+          8,
+          "stone"
+        ],
+        [
+          1,
+          8,
+          "observer[facing=east,powered=false]"
+        ],
+        [
+          2,
+          0,
+          "note_block[instrument=harp,note=0,powered=false]"
+        ],
+        [
+          2,
+          8,
+          "note_block[instrument=harp,note=0,powered=false]"
+        ],
+        [
+          3,
+          0,
+          "observer[facing=east,powered=false]"
+        ],
+        [
+          3,
+          1,
+          "white_wool"
+        ],
+        [
+          3,
+          8,
+          "repeater[delay=1,facing=east,locked=false,powered=false]"
+        ],
+        [
+          4,
+          0,
+          "observer[facing=east,powered=false]"
+        ],
+        [
+          4,
+          8,
+          "repeater[delay=1,facing=east,locked=false,powered=false]"
+        ]
+      ],
+      "opening": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        10,
+        5
+      ],
+      "outcome": {
+        "completed": 5,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              1,
+              6,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 6,
+        "status": "mismatch"
+      },
+      "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+    },
+    "quiet": {
+      "6": 160,
+      "7": 96
+    },
+    "returns": {
+      "matched": 4,
+      "mismatch": 92
+    },
+    "wins": [
+      {
+        "edits": [
+          [
+            0,
+            6,
+            "sticky_piston[extended=false,facing=east]"
+          ],
+          [
+            0,
+            7,
+            "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+          ],
+          [
+            0,
+            8,
+            "stone"
+          ],
+          [
+            1,
+            8,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            2,
+            8,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            3,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            4,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          10,
+          6
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            0,
+            6,
+            "obsidian"
+          ],
+          [
+            0,
+            7,
+            "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+          ],
+          [
+            0,
+            8,
+            "stone"
+          ],
+          [
+            1,
+            8,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            2,
+            8,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            3,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            4,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          10,
+          6
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            0,
+            6,
+            "sticky_piston[extended=false,facing=east]"
+          ],
+          [
+            0,
+            7,
+            "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+          ],
+          [
+            0,
+            8,
+            "stone"
+          ],
+          [
+            1,
+            8,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            2,
+            8,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            3,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            4,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          10,
+          6
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      },
+      {
+        "edits": [
+          [
+            0,
+            6,
+            "obsidian"
+          ],
+          [
+            0,
+            7,
+            "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+          ],
+          [
+            0,
+            8,
+            "stone"
+          ],
+          [
+            1,
+            8,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            2,
+            0,
+            "note_block[instrument=harp,note=0,powered=false]"
+          ],
+          [
+            2,
+            8,
+            "waxed_copper_bulb[lit=false,powered=false]"
+          ],
+          [
+            3,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            3,
+            1,
+            "white_wool"
+          ],
+          [
+            3,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ],
+          [
+            4,
+            0,
+            "observer[facing=east,powered=false]"
+          ],
+          [
+            4,
+            8,
+            "repeater[delay=1,facing=east,locked=false,powered=false]"
+          ]
+        ],
+        "opening": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          10,
+          6
+        ],
+        "outcome": {
+          "checked": 3,
+          "completed": 18,
+          "status": "matched"
+        },
+        "sensor": "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]"
+      }
+    ]
+  }
+}

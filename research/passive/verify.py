@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "disturb":
+        import disturb
+
+        yield from disturb.cases(lever)
+        return
+    if mode == "forked":
+        import forked
+
+        yield from forked.cases(lever)
+        return
     if mode == "wool":
         import wool
 
@@ -221,6 +231,8 @@ def observe(mode):
         "partial",
         "returning",
         "wool",
+        "forked",
+        "disturb",
     ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -338,6 +350,16 @@ def analyze(root, mode):
             and not any(probe["entities"]),
             "invalid setup",
         )
+        if mode == "disturb":
+            import disturb
+
+            report[f["name"]] = disturb.compare(f, java, sim)
+            continue
+        if mode == "forked":
+            import forked
+
+            report[f["name"]] = forked.compare(f, java, sim)
+            continue
         if mode == "wool":
             import wool
 
@@ -433,6 +455,8 @@ def main():
             "partial",
             "returning",
             "wool",
+            "forked",
+            "disturb",
         ],
         default="live",
     )

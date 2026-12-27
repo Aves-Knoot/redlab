@@ -379,3 +379,108 @@ class Passive(unittest.TestCase):
                         if variant:
                             cells.insert(1, [3, 3])
                         self.assertEqual(e["clear"], cells)
+
+    def test_forked_input(self):
+        import forked
+
+        report = v.c.read(v.HERE / "forked.json")
+        for i in range(12):
+            f, _, tr = self.load("forked", i)
+            row = report[f["name"]]
+            self.assertEqual(
+                forked.returning.grade(f, tr, 4)["endpoints"], row["java"]["endpoints"]
+            )
+            self.assertEqual(row["java"], row["simulation"])
+            self.assertTrue(row["events_equal"] and row["masks_equal"])
+            self.assertEqual(row["idle"], [True] * 4)
+            self.assertFalse(row["walkable_ticks"])
+            self.assertTrue(row["java"]["setup"])
+            self.assertFalse(
+                row["java"]["escaped"]
+                or row["java"]["external_motion"]
+                or row["java"]["full_ticks"]
+            )
+            self.assertEqual(
+                row["java"]["repeater"],
+                [[2, False], [122, True], [242, False], [362, True]]
+                if i % 3 == 2
+                else [],
+            )
+            for j, e in enumerate(row["java"]["endpoints"]):
+                self.assertEqual(e["last_write"] - j * 120, 36 if i % 3 == 2 else 43)
+                self.assertEqual(e["closed_grid"], j % 2 == 1)
+                if j % 2 == 0:
+                    expected = [[1, 3], [2, 3], [2, 5], [3, 3], [3, 4], [3, 5]]
+                    if i % 6 >= 3:
+                        expected.insert(1, [1, 5])
+                    self.assertEqual(e["clear"], expected)
+        tr["entries"] = [
+            e
+            for e in tr["entries"]
+            if not (e["kind"] == "set" and e["pos"] == [5, 6, 1])
+        ]
+        with self.assertRaisesRegex(ValueError, "repeater output"):
+            forked.compare(f, tr, dict(tr, powers=tr["probe"]["powers"]))
+
+    def test_restored_frame(self):
+        import fork_search as s
+
+        d = s.test(s.SENSE[0], s.STORAGE)
+        self.assertEqual(d["states"][0], d["states"][6])
+        self.assertNotIn([3, 2], [e[:2] for e in d["states"][0]])
+        self.assertIn([3, 2, "minecraft:stone"], d["states"][3])
+
+    def test_side_disturbance(self):
+        import disturb
+
+        report = v.c.read(v.HERE / "disturb.json")
+        for i in range(6):
+            f, _, tr = self.load("disturb", i)
+            row = report[f["name"]]
+            self.assertEqual(
+                row["java"],
+                disturb.compare(f, tr, dict(tr, powers=tr["probe"]["powers"]))["java"],
+            )
+            self.assertEqual(row["java"], row["simulation"])
+            self.assertTrue(row["events_equal"] and row["masks_equal"])
+            shield = i % 3 == 2
+            self.assertEqual(
+                row["java"]["sensor_activations"], [] if shield else [3, 123]
+            )
+            self.assertEqual(row["java"]["door_writes"], 0 if shield else 213)
+            self.assertEqual(
+                row["java"]["endpoints"][0]["clear"],
+                [] if shield else [[1, 3], [2, 3], [3, 3]],
+            )
+            self.assertTrue(row["java"]["endpoints"][1]["closed_grid"])
+
+    def test_fork_search(self):
+        import fork_search as s
+        from collections import Counter
+
+        report = v.c.read(v.HERE / "fork_search.json")
+        counts = Counter(k for k, _, _ in s.variants())
+        self.assertEqual(counts, dict(restored=4224, lower=12, upper=256))
+        for key, row in report.items():
+            self.assertEqual(sum(row["counts"].values()), counts[key])
+            self.assertFalse(row["errors"])
+            self.assertEqual(len(row["wins"]), row["returns"].get("matched", 0))
+            for case in row["wins"] + [e for e in [row["first_miss"]] if e]:
+                edits = {(x, y): b for x, y, b in case["edits"]}
+                a, b = s.batch(
+                    [s.test(case["sensor"], edits, ret) for ret in (False, True)]
+                )
+                free, frame, wrong = s.metric(a)[1]
+                self.assertEqual([list(map(list, free)), frame, wrong], case["opening"])
+                self.assertEqual(b, case["outcome"])
+
+    def test_fork_motion(self):
+        import fork_motion as motion
+
+        report = v.c.read(v.HERE / "fork_motion.json")
+        self.assertEqual(
+            report["start"], sorted([*p, b] for p, b in motion.start().items())
+        )
+        self.assertEqual(sum(report["histogram"].values()), report["states"])
+        self.assertEqual(report["never_empty"], [[1, 4], [2, 4]])
+        self.assertEqual(max(map(int, report["histogram"])), 7)
