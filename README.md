@@ -2,6 +2,17 @@
 
 A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working goal](REDSTONE_GOAL.md) includes [research updates](GOAL_UPDATES.md) alongside the [original brief](originals/REDSTONE_GOAL.md). [Architecture](ARCHITECTURE.md) describes the milestone gates.
 
+## Run a campaign
+
+The [campaign guide](docs/CAMPAIGNS.md) explains limits, recovery, live verification and the comparison between guided and randomized search. A [22-block 2×3 variant](discoveries/paired-2x3/air/README.md) passed the server matrix and separate reloads with empty space below. No new record has been established.
+
+```sh
+./redlab campaign start .runs/mixed examples/campaign.json --batches 5
+./redlab campaign progress .runs/mixed
+./redlab campaign resume .runs/mixed
+./redlab campaign best .runs/mixed
+```
+
 ## Generate and verify a 2×3 door
 
 The [two-piston build](discoveries/paired-2x3/README.md) closed in three game ticks and opened in one across 384 cycles on the official Java 26.3 server. See the build diagram, exports and test limits in the linked report. The desktop launcher and a player account are unnecessary for these checks.
@@ -14,10 +25,12 @@ python3 scripts/paired_evidence.py
 
 ## Current experiments
 
+- [Vertical placements and failed retraction](fixtures/vertical/README.md)
+- [Reproduced 3×3 controls](docs/CONTROLS.md) and [wiring recovery](docs/THREE.md#independent-java-replay)
+- [Six paired search strategies](docs/PAIRED_COMPARISON.md) and [128 GameTest assembly trials](docs/COMPOSITION.md)
 - [Prior AI work and what has been reproduced](docs/PRIOR_ART.md) and [imported 3×3 reference doors](docs/REDSTONEPEDIA.md)
 - [An 18-block generated 2×2 door and moving-floor counterexample](discoveries/paired-2x2/README.md)
 - [A 20-block 2×2 door with temporary supports](discoveries/door-2x2/scaffold/README.md)
-
 - [Direct comparison with a public door](docs/DOOR_COMPARISON.md) and [reload tests](docs/RELOAD.md)
 - [Logic synthesis](docs/LOGIC.md) with `./redlab logic-study .runs/logic`
 - [Bounded 3×3 column search](docs/THREE.md) with separate motion and wiring checks
@@ -73,4 +86,4 @@ Each run consumes up to the configured evaluation and wall-clock budgets, checki
 
 The check script exercises the release tests, Clippy, formatting, record validation, deterministic restart, and door study. Pass `--live` to also run the primary Minecraft cases in fresh worlds. The separate door probes include an expected failure, documented above.
 
-The bounded generators cover extenders, logic and two-column doors. The 3×3 synthesis, broad autonomous campaigns, sustained performance measurements and a verified current record comparison remain open. Runs are local. No experiment submits results to a leaderboard.
+The current campaigns synthesize two-column doors and edit imported 3×3 controls. Fully independent, single-input 3×3 synthesis, sustained thermal measurements and a verified current record comparison remain open. Runs are local. No experiment submits results to a leaderboard.

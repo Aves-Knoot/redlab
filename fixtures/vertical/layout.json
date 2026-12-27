@@ -1,0 +1,14 @@
+{
+  "name":"vertical_stack",
+  "ticks":1,
+  "palette":{
+    "P":"sticky_piston[facing=down,extended=false]",
+    "Q":"piston[facing=up,extended=false]",
+    "#":"stone",
+    "S":"smooth_stone",
+    "A":"observer[facing=down,powered=false]",
+    "B":"observer[facing=up,powered=false]",
+    "L":"lever[face=floor,facing=north,powered=false]"
+  },
+  "layers":[["....."],["S...."],["P#ABQ"],[".L..."]]
+}

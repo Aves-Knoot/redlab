@@ -6,8 +6,17 @@ use tickwright_trace::{Action, BlockState, Stimulus, fixture::PlaceInput};
 pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
     let mut base = s.clone();
     let mut clicks = vec![];
-    // Schedule lintel blocks outward from known supports. Unsupported floating
-    // components still fail before simulation.
+    // Vertical builds may need scaffolding in the payload's travel path.
+    // Restrict this placement policy to that grammar so the established
+    // horizontal screen retains exactly the same setup history.
+    let vertical = s.blocks.iter().any(|(_, b)| {
+        matches!(b.get("facing"), Some("up" | "down"))
+            && matches!(
+                b.id.as_str(),
+                "minecraft:piston" | "minecraft:sticky_piston" | "minecraft:observer"
+            )
+    });
+    let mut temporary = vec![];
     let mut placed = std::collections::BTreeSet::new();
     let mut order: Vec<_> = s.blocks.iter().collect();
     order.sort_by_key(|([x, y, z], _)| (*y, *z, *y > 0 && s.block([*x, *y - 1, *z]).is_air(), *x));
@@ -27,7 +36,13 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             .id
             .strip_prefix("minecraft:")
             .context("unsupported namespace")?;
+        let pitch = match (item, block.get("facing")) {
+            ("observer", Some("down")) | ("piston" | "sticky_piston", Some("up")) => 90,
+            ("observer", Some("up")) | ("piston" | "sticky_piston", Some("down")) => -90,
+            _ => 0,
+        };
         let look = match item {
+            _ if pitch != 0 => "north",
             "observer" => match block.get("facing") {
                 Some(d @ ("east" | "west" | "north" | "south")) => d,
                 _ => bail!("requires horizontal observer"),
@@ -56,6 +71,28 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             ([x - 1, *y, *z], "east")
         } else if matches!(item, "stone" | "smooth_stone") && placed.contains(&[x + 1, *y, *z]) {
             ([x + 1, *y, *z], "west")
+        } else if vertical {
+            let top = (0..*y)
+                .rev()
+                .find(|&h| placed.contains(&[*x, h, *z]))
+                .context("vertical placement needs a footing or scaffold")?;
+            for h in top + 1..*y {
+                let at = [*x, h, *z];
+                ensure!(s.block(at).is_air(), "temporary stack intersects design");
+                let mut click = interaction(clicks.len(), Action::Place, [*x, h - 1, *z]);
+                click.place = Some(PlaceInput {
+                    item: "stone".into(),
+                    face: "up".into(),
+                    look: "north".into(),
+                    pitch: 0,
+                    hit: None,
+                    sneak: true,
+                });
+                clicks.push(click);
+                placed.insert(at);
+                temporary.push(at);
+            }
+            (down, "up")
         } else {
             bail!("requires an already placed support for {:?}", [*x, *y, *z])
         };
@@ -79,7 +116,7 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
                 item: item.into(),
                 face: face.into(),
                 look: look.into(),
-                pitch: 0,
+                pitch,
                 hit: None,
                 sneak: true,
             }),
@@ -91,6 +128,9 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
                 clicks.push(interaction(clicks.len(), Action::Use, [*x, *y, *z]));
             }
         }
+    }
+    for at in temporary.into_iter().rev() {
+        clicks.push(interaction(clicks.len(), Action::Destroy, at));
     }
     ensure!(
         !clicks.is_empty() && clicks.len() as u32 <= warmup,
@@ -151,4 +191,34 @@ pub fn on_scaffold(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulu
         clicks.len() + 4
     );
     Ok((base, clicks))
+}
+
+#[cfg(test)]
+mod tests {
+    use crate::{load, protocol::Protocol, simulate};
+    use anyhow::Result;
+    use std::path::Path;
+    use tickwright_trace::Transform;
+
+    #[test]
+    fn vertical_builds_and_incomplete_retraction() -> Result<()> {
+        for (file, protocol, ok) in [
+            ("layout", "protocol", true),
+            ("short", "short-protocol", false),
+        ] {
+            let s = load(Path::new(&format!("fixtures/vertical/{file}.json")))?;
+            let raw = std::fs::read(format!("fixtures/vertical/{protocol}.json"))?;
+            let p = serde_json::from_slice::<Protocol>(&raw)?.checked(&s)?;
+            let f = p.prepare(&s)?;
+            for t in Transform::all() {
+                let trial = p.trial(&f, t)?;
+                let score = trial.score(&simulate(&trial)?)?;
+                assert_eq!(score.passed(), ok, "{score:?}");
+                if !ok {
+                    assert!(score.first_failure.as_deref().unwrap().contains("tick 146"));
+                }
+            }
+        }
+        Ok(())
+    }
 }

@@ -1,0 +1,44 @@
+{
+  "name": "extender",
+  "description": "",
+  "ticks": 1,
+  "levels": [
+    "state",
+    "phase",
+    "order"
+  ],
+  "transforms": null,
+  "origin": null,
+  "tags": [],
+  "palette": {
+    "#": "smooth_stone",
+    "A": "sticky_piston[extended=false,facing=down]",
+    "B": "stone",
+    "C": "lever[face=floor,facing=north,powered=false]"
+  },
+  "layers": [
+    [
+      ".."
+    ],
+    [
+      ".."
+    ],
+    [
+      "#."
+    ],
+    [
+      "AB"
+    ],
+    [
+      "AC"
+    ]
+  ],
+  "stimuli": [],
+  "containers": [],
+  "comparators": [],
+  "lecterns": [],
+  "experiments": [],
+  "day_time": null,
+  "max_chained_updates": null,
+  "entities": false
+}

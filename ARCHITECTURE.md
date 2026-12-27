@@ -23,3 +23,9 @@ The door study holds the opposite-facing piston topology fixed and varies latera
 `src/synthesis/mechanics.rs` enumerates two to four payload rows per side, with one driver per disjoint moving group. Search uses two shift masks and direction-specific transitions, then reconstructs a serial path through a completely filled aperture and back to empty. The filter deliberately excludes coupled cross-seam pulls, overlapping groups, moving lintels and out-of-plane motions. This graph cannot prove physical realizability or completeness.
 
 `src/synthesis/build.rs` couples a candidate to a lever, stone shoulders and a path of dust with an optional repeater. The screen uses item actions to place blocks. The finalist records the observed dust connections, repeats full construction checks and compares all cells at reset, including supports. The Rust simulator and the separate Java capture remain authoritative for their respective stages. Keep the serial witness and executed block-event ordering separate. The [paired report](discoveries/paired-2x3/README.md) links both.
+
+## Campaign protocol
+
+The [controller](scripts/campaign.py) schedules bounded jobs and checkpoints compact genes and scores in SQLite. The [Rust worker](src/synthesis/worker.rs) stays alive across batches. Its initial response describes grammar 1, version, actuator masks and route counts. A batch supplies one target and a list of genes. Candidate order is stable across worker counts. Only promotion asks for full layouts and construction protocols.
+
+IDs hash the grammar version, target and edits or generator indices. Preserve the old enumeration order or bump the grammar before any change to the mapping. Independent campaigns can merge results by ID. The merger rejects inconsistent scores. Keep observed server status separate from simulated rank. The [campaign guide](docs/CAMPAIGNS.md) describes system boundaries.

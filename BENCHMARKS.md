@@ -31,3 +31,9 @@ All four policies start with the same working layout. Local search samples uneva
 ## Paired synthesis
 
 The [2×3 search](discoveries/paired-2x3/summary.json) enumerated 121 arm pairs, retained 15 mechanical cycles and screened 128 distinct wiring combinations in 0.731 seconds, about 175 candidate screens per second. Eight passed the initial two-cycle screen. Timing includes mechanical generation and excludes finalist replay, exports and Minecraft. The corresponding 2×2 and 2×4 configurations produced 26 and four first-stage passes, respectively, in 128 trials each. Their finalists passed both simulator matrices. The [2×2 finalist](discoveries/paired-2x2/README.md) subsequently passed both server matrices. The 2×4 finalist still requires server verification. These runs were deterministic and bounded. Counts describe the sampled prefixes, not the total number of working doors.
+
+## Multi-target experiments
+
+The [campaign comparison](docs/CAMPAIGNS.md) on the Intel Mac used release builds and included candidate generation, structural rejection, screening, interprocess communication and SQLite checkpoints. Guided evaluated 16,000 distinct proposals in 22.03 seconds (726/s) and randomized took 25.09 seconds (638/s). Structural rejections alone accounted for 7,489 and 6,828 proposals. These rates mix targets and cheap failures. The single-worker 3×3 edit sweep averaged 485 distinct screens/s for 76,555 candidates. Each screen can fail during setup. No sustained thermal stability claim follows.
+
+The separate 256-query promotion run spent 81 seconds including two live Java matrices. Its periodic CPU and memory fields cover only the controller and evaluator processes. Server costs are excluded from those fields. Concurrent development, restart tests and server work varied across runs.

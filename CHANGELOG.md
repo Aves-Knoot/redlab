@@ -15,3 +15,6 @@
 - Added direct timing controls, restart tests, temporary construction supports and multi-step logic protocols.
 - Generated four logic functions, bounded the 3×3 column experiment and added paired-door motion search with roof routing.
 - Captured the generated 2×3 door at two input intervals and added a tick-by-tick archive replay.
+- Added checkpointed mixed-target searches, verified promotions, deterministic crash recovery tests and portable candidate union.
+- Checked imported 3×3 controls, alternate repeater completions and the slime assembly failure against official Java 26.3.
+- Added vertical observer and piston placement with temporary support columns.
