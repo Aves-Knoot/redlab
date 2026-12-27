@@ -37,7 +37,12 @@ def source(f):
 
 def export(out):
     f, _ = next(v.cases("passage"))
+    export_fixture(out, f, "three_sequencer")
+
+
+def export_fixture(out, f, name):
     src = source(f)
+    src["name"] = name
     v.c.dump(out / "layers.json", src)
     exe = v.BINARY.parent.parent / "redlab"
     for ext in ("schem", "nbt", "litematic"):

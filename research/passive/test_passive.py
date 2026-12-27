@@ -944,6 +944,100 @@ class Passive(unittest.TestCase):
         )
         self.assertEqual(s.batch([s.shorter(9, 10, 7, 4)])[0]["status"], "miss")
 
+    def test_interlock_search(self):
+        import interlock_search as s
+
+        report = v.c.read(v.HERE / "interlock_search.json")
+        self.assertEqual(report["copy"]["matched"], [[9], [10]])
+        self.assertIn([18, 16, 6], report["regular"]["matched"])
+        self.assertTrue(
+            all(
+                not report[m + "_remove"]["matched"]
+                for m in ("flight", "interlock", "stagger")
+            )
+        )
+        self.assertEqual(len(report["control"]["matched"]), 4)
+        jobs = [d for kind, key, d in s.jobs() if kind == "control"]
+        self.assertTrue(all(r.get("checked") == 6 for r in s.batch(jobs)))
+        for row in report.values():
+            self.assertEqual(
+                row["attempts"],
+                len(row["matched"]) + row["mismatch"] + len(row["escaped"]),
+            )
+
+    def test_floor_relay_vanilla(self):
+        import flight
+        import stagger
+        import landing
+
+        for mode, grade, n, count in [
+            ("interlock", None, 18, 4),
+            ("flight", flight.grade, 16, 4),
+            ("stagger", stagger.grade, 10, 4),
+            ("landing", landing.grade, 10, 8),
+        ]:
+            report = v.c.read(v.HERE / (mode + ".json"))
+            self.assertEqual(len(report), count)
+            for i in range(count):
+                f, frames, tr = self.load(mode, i)
+                row = (
+                    grade(f, frames, tr, v.score)
+                    if grade
+                    else v.score(f, frames, tr, floor_offset=1)
+                )
+                self.assertEqual(row, report[f["name"]])
+                self.assertFalse(any(tr["probe"]["entities"]))
+                self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+                self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+                depth = 3 if mode == "landing" else 0
+                x = 2 if mode == "interlock" else 4
+                active = [e for e in f["stimuli"] if e["pos"][2] == depth]
+                self.assertEqual(len(active), 3 * n)
+                self.assertEqual(
+                    len({tuple(e["pos"]) for e in active}),
+                    3 if mode == "interlock" else 2,
+                )
+                floor = [e["tick"] for e in active if e["pos"] == [x, 1, depth]]
+                events = [
+                    (e["tick"], "powered=true" in e["state"])
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and e["pos"] == [x + 4, 1, depth]
+                ]
+                self.assertEqual(
+                    events,
+                    [
+                        (t + dt, on)
+                        for t in floor
+                        for dt, on in ((15, True), (17, False))
+                    ],
+                )
+                if mode == "landing":
+                    self.assertEqual(row["wall_cells"], 72)
+                    self.assertEqual(row["disturbances"], 6)
+                    self.assertEqual(len(active) + 6, row["uses"])
+
+    def test_hallway_rejects_transient_writes(self):
+        import landing
+
+        f, frames, tr = self.load("landing", 4)
+        t = next(e["tick"] for e in f["stimuli"] if tuple(e["pos"]) == landing.NOISE)
+        for pos, expect in [
+            ([4, 3, 3], "reaction during rest"),
+            ([3, 3, 0], "wall write"),
+        ]:
+            tampered = dict(tr)
+            entries = tr["entries"] + [
+                dict(
+                    kind="set",
+                    tick=t,
+                    pos=pos,
+                    state=frames[0][2].get(tuple(pos), v.AIR),
+                )
+            ]
+            tampered["entries"] = sorted(entries, key=lambda e: e["tick"])
+            with self.assertRaisesRegex(ValueError, expect):
+                landing.grade(f, frames, tampered, v.score)
+
     def test_ceiling_timing(self):
         import ceiling_search as search
         from tempfile import TemporaryDirectory

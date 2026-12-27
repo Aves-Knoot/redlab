@@ -230,6 +230,26 @@ def cases(mode):
 
         yield from shuttle.cases(build, lever)
         return
+    if mode == "landing":
+        import landing
+
+        yield from landing.cases(build, lever)
+        return
+    if mode == "stagger":
+        import stagger
+
+        yield from stagger.cases(build, lever)
+        return
+    if mode == "flight":
+        import flight
+
+        yield from flight.cases(build, lever)
+        return
+    if mode == "interlock":
+        import interlock
+
+        yield from interlock.cases(build, lever)
+        return
     if mode == "canopy":
         import canopy
 
@@ -384,6 +404,7 @@ def observe(mode):
         "cornerfast",
         "roofline",
         "canopy",
+        "interlock",
         "glide",
         "cascade",
         "twin",
@@ -393,6 +414,23 @@ def observe(mode):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
+        )
+    if mode == "landing":
+        for old, new in [
+            (
+                "origin.offset(2,2,-3),origin.offset(4,4,3)",
+                "origin.offset(4,3,0),origin.offset(6,5,6)",
+            ),
+            ("origin.offset(x,y,0)", "origin.offset(x,y,3)"),
+            ("row.add(0); row.add(mask);", "row.add(3); row.add(mask);"),
+            ("origin.offset(width+1,10,2)", "origin.offset(width+1,10,8)"),
+        ]:
+            require(s.count(old) == 1, "hall monitor drift")
+            s = s.replace(old, new)
+    if mode in ("flight", "stagger"):
+        s = s.replace(
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+            "origin.offset(4,3,-3),origin.offset(6,5,3)",
         )
     if mode in ("sequencer", "passage", "passage_noise"):
         s = s.replace("origin.offset(width+1,10,2)", "origin.offset(width+1,10,30)")
@@ -417,7 +455,7 @@ def observe(mode):
     return s
 
 
-def score(f, frames, tr, *, floor_offset=None, x_offset=0):
+def score(f, frames, tr, *, floor_offset=None, x_offset=0, depth=0, panel=STONE):
     require(
         "unsupported" not in tr
         and tr["fixture"] == f["id"]
@@ -429,7 +467,7 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
     grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
     initial = grid.copy()
     split = f["size"][:2] == [6, 9] or (f["size"] == [7, 9, 1] and floor_offset is None)
-    plane = int(split and f["size"][2] == 2)
+    plane = int(split and f["size"][2] == 2) if split else depth
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
     rise = int(f["size"] == [7, 8, 1]) if floor_offset is None else floor_offset
@@ -464,14 +502,14 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
             if i == 15:
                 require(
                     all(p[:2] not in opening for p in grid)
-                    and all(grid.get((*p, plane)) == STONE for p in rim),
+                    and all(grid.get((*p, plane)) == panel for p in rim),
                     "aperture or rim",
                 )
                 opens.append(t)
             if i == (24 if split else 20):
                 require(
                     grid == initial
-                    and all(grid.get((*p, plane)) == STONE for p in opening),
+                    and all(grid.get((*p, plane)) == panel for p in opening),
                     "reset",
                 )
             frame = next(it, None)
@@ -484,7 +522,7 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
             writes += 1
             if e["state"].startswith("minecraft:lever["):
                 clicks.append((tick, list(p)))
-            if p == (4 + x_offset, rise, 0) and "powered=true" in e["state"]:
+            if p == (4 + x_offset, rise, depth) and "powered=true" in e["state"]:
                 observer.append(tick)
             if e["state"] == AIR:
                 grid.pop(p, None)
@@ -510,7 +548,19 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
-    if mode in ("roofline", "canopy"):
+    if mode == "landing":
+        import landing
+
+        grade = bind(landing.grade, score=score)
+    if mode == "stagger":
+        import stagger
+
+        grade = bind(stagger.grade, score=score)
+    if mode == "flight":
+        import flight
+
+        grade = bind(flight.grade, score=score)
+    if mode in ("roofline", "canopy", "interlock"):
         grade = bind(score, floor_offset=1)
     if mode == "passage_noise":
         import sequencer
@@ -710,6 +760,10 @@ def main():
             "cornerfast",
             "roofline",
             "canopy",
+            "interlock",
+            "flight",
+            "stagger",
+            "landing",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",
