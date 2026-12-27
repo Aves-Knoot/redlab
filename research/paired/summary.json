@@ -1,0 +1,149 @@
+{
+  "all": {
+    "at_max_adapted": 16,
+    "at_max_literal": 144,
+    "both_high": 16,
+    "both_high_passing": 8,
+    "eligible_halves": 16,
+    "max_adapted": 1.5333333333333334,
+    "max_literal": 0.6,
+    "passing": 8,
+    "surviving_halves": 16,
+    "total": 2420
+  },
+  "arch": "x86_64",
+  "budget": 128,
+  "cycles": 2,
+  "different_arms": {
+    "at_max_adapted": 8,
+    "at_max_literal": 120,
+    "both_high": 8,
+    "both_high_passing": 8,
+    "eligible_halves": 16,
+    "max_adapted": 1.5333333333333334,
+    "max_literal": 0.6,
+    "passing": 8,
+    "surviving_halves": 16,
+    "total": 2200
+  },
+  "engine": "TickWright",
+  "interval": 8,
+  "isolated": 440,
+  "isolated_high": 36,
+  "minecraft": "26.3",
+  "mirrored_arms": {
+    "at_max_adapted": 8,
+    "at_max_literal": 24,
+    "both_high": 8,
+    "both_high_passing": 0,
+    "eligible_halves": 16,
+    "max_adapted": 1.5333333333333334,
+    "max_literal": 0.6,
+    "passing": 0,
+    "surviving_halves": 0,
+    "total": 220
+  },
+  "os": "macos",
+  "source": "f0d66354d89517cd032a2ed75afb1a5ff957af24",
+  "status": "simulator only",
+  "sweep_ms": 10832,
+  "total_ms": 13225,
+  "witness": [
+    {
+      "blocks": 25,
+      "interval": 8,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "left",
+      "passed": 16,
+      "trials": 16
+    },
+    {
+      "blocks": 25,
+      "interval": 12,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "left",
+      "passed": 16,
+      "trials": 16
+    },
+    {
+      "blocks": 25,
+      "interval": 8,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "right",
+      "passed": 16,
+      "trials": 16
+    },
+    {
+      "blocks": 25,
+      "interval": 12,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "right",
+      "passed": 16,
+      "trials": 16
+    },
+    {
+      "blocks": 28,
+      "interval": 8,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "joined",
+      "passed": 0,
+      "trials": 16
+    },
+    {
+      "blocks": 28,
+      "interval": 12,
+      "key": [
+        1,
+        1,
+        1
+      ],
+      "name": "joined",
+      "passed": 0,
+      "trials": 16
+    },
+    {
+      "blocks": 28,
+      "interval": 8,
+      "key": [
+        1,
+        2,
+        1
+      ],
+      "name": "repair",
+      "passed": 16,
+      "trials": 16
+    },
+    {
+      "blocks": 28,
+      "interval": 12,
+      "key": [
+        1,
+        2,
+        1
+      ],
+      "name": "repair",
+      "passed": 16,
+      "trials": 16
+    }
+  ]
+}
