@@ -1,0 +1,11 @@
+[package]
+name = "oracle-probe"
+version = "0.1.0"
+edition = "2021"
+autotests = false
+[dependencies]
+mc-tick = { path = "../Nucleation/crates/mc-tick" }
+mc-tick-trace = { path = "../Nucleation/crates/mc-tick-trace" }
+[[test]]
+name = "conformance"
+path = "tests/conformance.rs"
