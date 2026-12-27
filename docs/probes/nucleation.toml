@@ -4,7 +4,10 @@ version = "0.1.0"
 edition = "2021"
 autotests = false
 [dependencies]
+serde_json = "1"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
 mc-tick = { path = "../Nucleation/crates/mc-tick" }
+[dev-dependencies]
 mc-tick-trace = { path = "../Nucleation/crates/mc-tick-trace" }
 [[test]]
 name = "conformance"

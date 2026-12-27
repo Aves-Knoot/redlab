@@ -36,15 +36,19 @@ MacBook Pro, Core i5-8257U, 16 GB, Darwin 25.6.0 x86-64. Rust 1.101.0 and Node 2
 
 **redstone-sim.** The full replay processed 2,239 saved captures in 136.27 seconds including gzip decoding, unsupported cases and comparison, with peak RSS 571,125,760 bytes. It matched state and phase for 1,496, crashed on zero and classified 743 as unsupported. Of these, 452 involved non-item entities and 48 required block placement. The CLI also reports 1,496 order successes, but [its checker][rsconf] returns success without testing order for 112 experimental captures. That leaves **1,384 actual order checks**. Container event checking was off. All 43 tests in the seven selected engine and replay files passed. The MCP service and web viewer were outside this test.
 
-**Fixed-input trace throughput.** Each cell shows the median and full range in runs per second over five batches after 32 warm-up runs. Each run creates a fresh simulated world and processes the same orientation and stimuli. Both engines produced the same number of recorded events for each case.
+**Nucleation.** Built the release versions of `mc-tick` and `mc-tick-trace` with an [isolated manifest](probes/nucleation.toml) and ran the upstream [conformance test][nconf] unchanged. Its default run passed 79 tests, with two ignored. The warm test binary took 1.06 seconds and the command used 23,130,112 bytes peak RSS. Running both ignored tests explicitly yielded one further pass and **one reproducible divergence**. The 6×6 door completed its cycle. In the [slime extender case][slime], the 26.2 capture shows a moving sticky piston at (1, 1, 1) at the end of tick 5. The simulator instead leaves a stationary extended sticky piston there. Keep that mechanism out of the trusted set. The last command below deliberately reproduces this failed test.
 
-| Fixture | Game ticks | Events | Tickwright | redstone-sim |
-|---|---:|---:|---:|---:|
-| `lever_lamp` | 12 | 67 | 3,595.3 (1,265.1–4,826.6) | 2,568.4 (557.7–5,778.8) |
-| `sticky_piston_pull` | 16 | 211 | 2,383.3 (1,664.4–3,023.1) | 444.4 (319.5–1,048.7) |
-| `piston_door_2x2` | 30 | 750 | 1,245.6 (626.1–1,327.0) | 104.3 (78.9–136.8) |
+**Fixed-input trace throughput.** Each cell shows the median and full range in runs per second over five batches after 32 warm-up runs. Each run creates a fresh simulated world and processes the same orientation and stimuli. The event counts refer to Tickwright and redstone-sim. Nucleation only recorded block writes during its timed runs.
 
-The [Rust probe](probes/tickwright.rs) reuses a resolved fixture and records each trace, 1,024 runs per batch. Peak RSS was 5,558,272 bytes. The [Node probe](probes/redstone-sim.mjs) invokes the upstream replay function 128 times per batch. It also transforms a cached fixture, validates initial state, snapshots blocks each tick and normalizes events. Peak RSS was 92,876,800 bytes. These timing differences and the changing background load prevent direct engine speedup claims. The door has two inputs and is useful as a workload only.
+| Fixture | Game ticks | Events | Tickwright | redstone-sim | Nucleation |
+|---|---:|---:|---:|---:|---:|
+| `lever_lamp` | 12 | 67 | 3,595.3 (1,265.1–4,826.6) | 2,568.4 (557.7–5,778.8) | 12,829.3 (9,521.6–13,157.5) |
+| `sticky_piston_pull` | 16 | 211 | 2,383.3 (1,664.4–3,023.1) | 444.4 (319.5–1,048.7) | 8,955.4 (8,619.0–9,575.9) |
+| `piston_door_2x2` | 30 | 750 | 1,245.6 (626.1–1,327.0) | 104.3 (78.9–136.8) | 4,585.9 (3,333.4–5,094.5) |
+
+The [Rust probe](probes/tickwright.rs) reuses a resolved fixture and records each trace, 1,024 runs per batch. Peak RSS was 5,558,272 bytes. The [Node probe](probes/redstone-sim.mjs) invokes the upstream replay function 128 times per batch. It also transforms a cached fixture, validates initial state, snapshots blocks each tick and normalizes events. Peak RSS was 92,876,800 bytes.
+
+The [Nucleation probe](probes/nucleation.rs) replayed the same three unrotated Java 26.3 captures and matched every end-of-tick block state before timing. It rebuilt the world and registered behavior for each run, recording 4, 13 and 48 writes respectively, 1,024 runs per batch. Peak RSS was 4,055,040 bytes. It did not compare event order. These timing differences and the changing background load prevent direct engine speedup claims. The door has two inputs and is useful as a workload only.
 
 ## Repeat the measurements
 
@@ -82,9 +86,13 @@ python3 "$PROBES/captures.py"
   mkdir oracle-probe
   cd oracle-probe
   cp "$PROBES/nucleation.toml" Cargo.toml
+  mkdir src
+  cp "$PROBES/nucleation.rs" src/main.rs
   cp ../Nucleation/Cargo.lock .
   ln -s ../Nucleation/crates/mc-tick/tests tests
   cargo fetch --target x86_64-apple-darwin
+  cargo build --locked --release -j1
+  /usr/bin/time -l target/release/oracle-probe
   cargo test --release --locked -j1 --test conformance -- --test-threads=1
   /usr/bin/time -l cargo test --release --locked -j1 --test conformance -- --test-threads=1
   cargo test --release --locked -j1 --test conformance -- --ignored --test-threads=1
@@ -107,6 +115,7 @@ python3 "$PROBES/captures.py"
 [mc]: https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d/crates/mc-tick
 [bridge]: https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/src/bridge/mc_tick.rs
 [ntraces]: https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d/crates/mc-tick/tests/traces
+[slime]: https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/mc-tick/tests/conformance.rs#L2015-L2031
 [nconf]: https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/mc-tick/tests/conformance.rs
 [nformats]: https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/src/formats
 [rs]: https://github.com/Ziacud/redstone-sim/tree/928ec162c9aec44c1c1eec6a8a991712d6efbac9
