@@ -20,7 +20,21 @@ Dates below are commit dates for the evaluated snapshots. Mechanical support des
 
 Intel i5-8257U, 16 GB, Intel macOS, Rust 1.101.0, Temurin 25.0.5.1. Concurrent builds on this machine make short timings noisy. These tests exercise different operations, so their rates cannot rank the engines or predict search throughput.
 
-**MinecraftHDL** — Built the Java graph importer without Forge and ran [GraphCheck](probes/GraphCheck.java) on its three-input AND sample. All 4,000 imports produced six vertices and five directed edges. The first 1,000 took 3,660 ms and the next three batches took 1,783, 1,259 and 1,570 ms respectively. Peak JVM RSS was 233,947,136 bytes. This includes JSON file I/O and graph construction. It omits synthesis, placement and simulation. The full mod requires a separate legacy Forge development tree and has no build wrapper in this snapshot.
+**MinecraftHDL** — Built the Java graph importer without Forge and ran [GraphCheck](probes/GraphCheck.java) on its three-input AND sample. All 4,000 imports produced six vertices and five directed edges. The first 1,000 took 3,660 ms and the next three batches took 1,783, 1,259 and 1,570 ms respectively. Peak JVM RSS was 233,947,136 bytes. An independent rerun of the saved recipe passed again, with 3,410, 1,294, 1,003 and 954 ms per batch. This includes JSON file I/O and graph construction. It omits synthesis, placement and simulation. The full mod requires a separate legacy Forge development tree and has no build wrapper in this snapshot.
+
+[Reproduction commands](probes/README.md) include the version-specific report generation step. A clean checkout of redstone-rs initially failed in its build script because the 1,506 per-item component files were missing. The [official 26.1.2 server bundle](https://piston-meta.mojang.com/v1/packages/b0004e16ba0789e3e8ef109a2f3808ca200b3c31/26.1.2.json) generated those reports locally. This operation only extracts data and supplies no behavioral evidence. The engine under test and the main project's 26.3 GameTest harness target different versions.
+
+**MCHPRS** — Building the redstone and schematic packages succeeded but their unit-test targets ran zero assertions. The separate headless runner exercised all 33 upstream component tests and 9 timing tests across the event engine and two Redpiler settings. All passed. A [replay probe](probes/repeat.rs) ran the upstream T flip-flop test, which rebuilds the world, toggles its lever five times and checks 26 redstone ticks. Using test optimization level 1 after ten warm-ups, three batches of 100 took the following times. The compiled columns include graph construction on every replay.
+
+| Batch | Event engine, ms | Direct compiler, ms | Optimized compiler, ms |
+|---|---:|---:|---:|
+| 1 | 36.66 | 37.77 | 48.78 |
+| 2 | 36.71 | 30.16 | 38.65 |
+| 3 | 39.27 | 134.63 | 35.41 |
+
+The outlier and similar medians provide little reason to use compilation for this tiny rebuilding workload. Long runs of an unchanged circuit would require a separate experiment.
+
+**redstone-rs** — The Java 26 rules suite passed 115 tests in 7.48 s with six expensive upstream diagnostics ignored by default, including the 3×3 gate comparison. The [strict auto-mode probe](probes/switch_eval.rs) loaded the unmodified switch with offset correction. It checked both final wire powers after each of 800 lever changes, passing 400 cycles. The first two transitions showed both wires unpowered at ticks 1 and 2 and the destination wire at power 15 from tick 3. In an unoptimized test build the four batches of 2,000 game ticks took 143.2, 137.4, 130.3 and 122.0 ms. The median after the first batch was 15,352 game ticks/s. This excludes loading and world creation, includes reading both wires every tick, and exercises one fixed world.
 
 ## Options after vanilla verification
 

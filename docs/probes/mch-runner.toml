@@ -1,0 +1,19 @@
+[package]
+name = "mch-eval"
+version = "0.1.0"
+edition = "2024"
+[dev-dependencies]
+mchprs_world = { path="../MCHPRS/crates/world", features=["testing"] }
+mchprs_blocks = { path="../MCHPRS/crates/blocks" }
+mchprs_redpiler = { path="../MCHPRS/crates/redpiler" }
+mchprs_redstone = { path="../MCHPRS/crates/redstone" }
+paste = "1"
+[profile.test]
+opt-level=1
+debug=0
+[[test]]
+name="timings"
+path="repeat.rs"
+[[test]]
+name="components"
+path="../MCHPRS/tests/components.rs"
