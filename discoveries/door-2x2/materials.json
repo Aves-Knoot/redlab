@@ -1,0 +1,117 @@
+{
+  "file_size": [
+    6,
+    5,
+    1
+  ],
+  "fixture": {
+    "comparators": [],
+    "containers": [],
+    "day_time": null,
+    "description": "",
+    "entities": false,
+    "experiments": [],
+    "layers": [
+      [
+        "##..##"
+      ],
+      [
+        "AB..BC"
+      ],
+      [
+        "AB..BC"
+      ],
+      [
+        "######"
+      ],
+      [
+        "DEEEEE"
+      ]
+    ],
+    "lecterns": [],
+    "levels": [
+      "state",
+      "phase",
+      "order"
+    ],
+    "max_chained_updates": null,
+    "name": "imported",
+    "origin": null,
+    "palette": {
+      "#": "stone",
+      "A": "sticky_piston[extended=false,facing=east]",
+      "B": "smooth_stone",
+      "C": "sticky_piston[extended=false,facing=west]",
+      "D": "lever[face=floor,facing=north,powered=false]",
+      "E": "redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+    },
+    "stimuli": [],
+    "tags": [],
+    "ticks": 1,
+    "transforms": null
+  },
+  "materials": {
+    "items": [
+      {
+        "count": 10,
+        "extra": 10,
+        "from_blocks": 10,
+        "from_containers": 0,
+        "item": "minecraft:stone",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 5,
+        "extra": 5,
+        "from_blocks": 5,
+        "from_containers": 0,
+        "item": "minecraft:redstone",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 4,
+        "extra": 4,
+        "from_blocks": 4,
+        "from_containers": 0,
+        "item": "minecraft:smooth_stone",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 4,
+        "extra": 4,
+        "from_blocks": 4,
+        "from_containers": 0,
+        "item": "minecraft:sticky_piston",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 1,
+        "extra": 1,
+        "from_blocks": 1,
+        "from_containers": 0,
+        "item": "minecraft:lever",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      }
+    ],
+    "shulker_boxes": 1,
+    "slots": 5,
+    "unknown_blocks": []
+  },
+  "occupied": 24,
+  "source_data_version": 5023
+}

@@ -29,3 +29,7 @@ case_name=three_delayed
 cargo run --release --locked -- validate "fixtures/doors/$case_name.schem" \
   "fixtures/doors/$case_name.json" ".runs/$case_name" --matrix
 ```
+
+## Independent 26.3 captures
+
+All 64 orientation and location cases above were repeated in fresh GameTest worlds, one world per variant. The [paired event traces](../../evidence/door-variants.zip) match at order level, including all eight failures. This exercise verifies schematic initialization in air only. It does not establish that a floor, adjacent walls or a player-built version will work.

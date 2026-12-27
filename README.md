@@ -4,7 +4,7 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [original b
 
 ## Getting started on Intel macOS
 
-Run commands in this directory. The launcher uses the private Rust and Java installations under the adjacent work directory if present. For a fresh checkout install the Xcode command line tools, stable Rust with Cargo (tested on 1.101.0), Python 3.12 or later, curl and a Java 25 JDK. Put java, javac and jar on PATH. The first build downloads pinned dependencies. Check [third-party terms](THIRD_PARTY.md) before running GameTest. The server jar is fetched from Mojang into an ignored local cache. No Minecraft client or network listener is needed.
+Run commands in this directory. The launcher uses the private Rust and Java installations under the adjacent work directory if present. For a fresh checkout install the Xcode command line tools, stable Rust with Cargo (tested on 1.101.0), Python 3.12 or later, curl and a Java 25 JDK. Put java, javac and jar on PATH. The first build downloads pinned dependencies. Check [third-party terms](THIRD_PARTY.md) before running GameTest. The server jar is fetched from Mojang into a local cache (work/minecraft-cache in this workspace, otherwise .cache by default). No Minecraft client or network listener is needed.
 
 ```sh
 ./redlab --help
@@ -40,3 +40,17 @@ See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices
 ```
 
 Each run consumes up to the configured evaluation and wall-clock budgets, checking time at batch boundaries. Resume gives another budget and continues at the last complete batch. A completed finite space stays complete. Use one writer per campaign. Inspect [a tested extender](discoveries/extender/README.md), [simulation and search rates](BENCHMARKS.md) and the [primary simulator review](docs/SIMULATORS.md).
+
+## Door benchmark and evidence
+
+```sh
+./redlab door-study .runs/doors
+./redlab verify .runs/doors/optimized/build.schem .runs/doors/optimized/protocol.json .runs/door-check --matrix
+./scripts/check.sh
+```
+
+[Measured 2×2 reduction](discoveries/door-2x2/README.md) · [Directional failure cases](fixtures/doors/README.md) · [Verified extender](discoveries/extender/README.md) · [Research status](RESEARCH_LOG.md)
+
+The check script exercises the release tests, Clippy, formatting, record validation, deterministic restart, and door study. Pass `--live` to also run the primary Minecraft cases in fresh worlds. The separate door probes include an expected failure, documented above.
+
+This build covers a finite horizontal extender space and a seeded 2×2 optimization problem. Larger door synthesis, broad autonomous campaigns, measured sustained performance, automatic revalidation across reloads and a verified current record comparison remain open. Run the CLI locally to start a bounded experiment. No data is published.

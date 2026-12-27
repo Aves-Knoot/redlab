@@ -1,0 +1,23 @@
+{
+  "target": "2x2 exposed piston door",
+  "method": "bounded layout enumeration",
+  "mc": "26.3",
+  "simulator": "Tickwright 5ad71da4b5449da3605185c91049beb7459fe28a",
+  "cycles": 12,
+  "source": "https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d",
+  "credit": "Schem-at Nucleation piston_door2x2 generator, MIT, adapted design",
+  "layout": {
+    "blocks": 24,
+    "layout": {
+      "full_floor": false,
+      "left": 0,
+      "lever": 0,
+      "right": 0,
+      "trim_left": 0,
+      "trim_right": 0
+    },
+    "passed": true,
+    "volume": 30
+  },
+  "status": "valid_for_test"
+}

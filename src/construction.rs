@@ -6,7 +6,12 @@ use tickwright_trace::{Action, Stimulus, fixture::PlaceInput};
 pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
     let mut base = s.clone();
     let mut clicks = vec![];
-    for ([x, y, z], block) in &s.blocks {
+    // Schedule lintel blocks outward from known supports. Unsupported floating
+    // components still fail before simulation.
+    let mut placed = std::collections::BTreeSet::new();
+    let mut order: Vec<_> = s.blocks.iter().collect();
+    order.sort_by_key(|([x, y, z], _)| (*y, *z, *y > 0 && s.block([*x, *y - 1, *z]).is_air(), *x));
+    for ([x, y, z], block) in order {
         if *y == 0 {
             ensure!(
                 matches!(
@@ -15,6 +20,7 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
                 ),
                 "construction mode requires inert stone foundation, optional metadata chest"
             );
+            placed.insert([*x, *y, *z]);
             continue;
         }
         let item = block
@@ -37,12 +43,17 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             | "redstone_lamp" => "north",
             _ => bail!("unsupported construction item {item}"),
         };
-        let pos = [*x, y - 1, *z];
-        ensure!(
-            !s.block(pos).is_air(),
-            "requires support under {:?}",
-            [*x, *y, *z]
-        );
+        let down = [*x, y - 1, *z];
+        let (pos, face) = if placed.contains(&down) {
+            (down, "up")
+        } else if matches!(item, "stone" | "smooth_stone") && placed.contains(&[x - 1, *y, *z]) {
+            ([x - 1, *y, *z], "east")
+        } else if matches!(item, "stone" | "smooth_stone") && placed.contains(&[x + 1, *y, *z]) {
+            ([x + 1, *y, *z], "west")
+        } else {
+            bail!("requires an already placed support for {:?}", [*x, *y, *z])
+        };
+        placed.insert([*x, *y, *z]);
         let item = if item == "redstone_wire" {
             "redstone"
         } else {
@@ -60,7 +71,7 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             summon: None,
             place: Some(PlaceInput {
                 item: item.into(),
-                face: "up".into(),
+                face: face.into(),
                 look: look.into(),
                 pitch: 0,
                 hit: None,

@@ -10,3 +10,5 @@
 The [official release metadata](https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json) specifies SHA-1 33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c. The driver pins the corresponding SHA-256. The build resolves Rust crates from Cargo.lock. Their source packages retain their individual notices. No third-party application binaries are part of the Git tree.
 
 The [solver experiment](docs/SOLVERS.md) has a separate lockfile and [notices](research/solvers/licenses/). The [Carpet assessment](docs/RECORDS.md) covers v26.4.1 (MIT) without integration. The [evaluation of secondary projects](docs/SEARCH.md) documents why their sources remain separate.
+
+The door study and research controls adapt the opposed-piston topology of [Schem-at's Nucleation 2×2 benchmark](https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/examples/gen_benchmark_schematics/mechanical.rs). The [MIT notice](fixtures/nucleation/LICENSE) applies to that source. No upstream world downloads were bundled.

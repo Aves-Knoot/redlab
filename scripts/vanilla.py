@@ -9,6 +9,7 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
+CACHE = Path(os.environ.get("REDLAB_CACHE", ROOT / ".cache")).resolve()
 SERVER = "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar"
 DIGEST = "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64"
 
@@ -68,7 +69,7 @@ def compile_driver(cache, jar, harness):
 
 
 def capture(run):
-    agent, cp = prepare(ROOT / ".cache")
+    agent, cp = prepare(CACHE)
     out = run / "vanilla"
     out.mkdir()
     with tempfile.TemporaryDirectory() as tmp, (run / "capture.log").open("w") as log:
@@ -80,7 +81,7 @@ def capture(run):
 
 if __name__ == "__main__":
     if sys.argv[1] == "--prepare":
-        prepare(ROOT / ".cache")
+        prepare(CACHE)
     else:
         try:
             capture(Path(sys.argv[1]).resolve())

@@ -11,6 +11,6 @@ The chest contains port declarations and expectations. In file coordinates, the 
 | On | Off | On |
 | Off | On | Off |
 
-The [upstream generator](https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/examples/gen_benchmark_schematics/mechanical.rs#L345-L395) also expects both wires off at tick 2 and B on at tick 3 during extension. Treat this as a prediction pending a differential test in the targeted game version.
+The [upstream generator](https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/examples/gen_benchmark_schematics/mechanical.rs#L345-L395) also expects both wires off at tick 2 and B on at tick 3 during extension. The [26.3 capture](../../evidence/imported-switch.zip) confirmed these samples on all four cycles.
 
 The Sponge v3 file has size 6 × 2 × 3 and DataVersion 4189. Its stored offset is (−2,0,0). Loaders that honor this offset shift all the coordinates above two blocks west unless you also place the schematic two blocks east. The raw file contains 13 occupied blocks including the metadata chest, in a volume of 36.

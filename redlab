@@ -4,6 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 if [[ -x ../work/cargo/bin/cargo ]]; then
     source ../work/env.sh
+    export REDLAB_CACHE="${REDLAB_CACHE:-$PWD/../work/minecraft-cache}"
 fi
 if [[ -x ../work/java/Contents/Home/bin/java ]]; then
     export JAVA_HOME="$PWD/../work/java/Contents/Home"

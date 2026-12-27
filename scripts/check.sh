@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Local checks. Pass --live to include a new official Minecraft server capture.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ -x ../work/cargo/bin/cargo ]]; then
+    source ../work/env.sh
+fi
+cargo fmt --check
+cargo test --release --locked -j 2
+cargo clippy --release --locked --all-targets -- -D warnings
+python3 -B -m unittest discover -s records
+python3 records/catalog.py check
+mkdir -p .runs
+run=$(mktemp -d .runs/check.XXXXXXXX)
+./redlab search examples/extender.json "$run/full"
+python3 - "$run" <<'PY'
+import json, pathlib, sys
+p = json.loads(pathlib.Path("examples/extender.json").read_text())
+p.update(workers=1, batch=50, budget=1500)
+(pathlib.Path(sys.argv[1]) / "short.json").write_text(json.dumps(p))
+PY
+./redlab search "$run/short.json" "$run/resumed"
+./redlab resume "$run/resumed"
+cmp "$run/full/best.schem" "$run/resumed/best.schem"
+python3 - "$run" <<'PY'
+import json, pathlib, sys
+run = pathlib.Path(sys.argv[1])
+a, b = [json.loads((run / name / "checkpoint.json").read_bytes()) for name in ("full", "resumed")]
+assert a["hits"] == b["hits"] and a["evaluated"] == b["evaluated"] == 2952
+PY
+./redlab door-study "$run/doors"
+if [[ ${1:-} == --live ]]; then
+    ./redlab verify fixtures/nucleation/piston_switch.schem fixtures/switch.json "$run/import"
+    ./redlab verify fixtures/switch_cross.json fixtures/switch_build.json "$run/placement" --matrix
+    ./redlab verify "$run/full/best.schem" "$run/full/best.json" "$run/generated" --matrix
+    for v in baseline optimized; do
+        ./redlab verify "$run/doors/$v/build.schem" "$run/doors/$v/protocol.json" "$run/$v" --matrix
+    done
+fi
+echo "Review $run"

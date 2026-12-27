@@ -1,4 +1,5 @@
 mod construction;
+mod door;
 mod protocol;
 mod search;
 use anyhow::{Context, Result, ensure};
@@ -23,6 +24,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Compare optimizers on the Nucleation-derived two-by-two door
+    DoorStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
     Search { config: PathBuf, out: PathBuf },
     /// Continue from the last complete batch, with a fresh per-run budget
@@ -74,6 +77,7 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::DoorStudy { out } => door::run(&out)?,
         Cmd::Search { config, out } => search::run(Some(&config), &out)?,
         Cmd::Resume { out } => search::run(None, &out)?,
         Cmd::Progress { out } => search::inspect(&out)?,
