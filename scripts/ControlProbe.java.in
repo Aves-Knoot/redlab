@@ -1,0 +1,107 @@
+// Nested in the pinned Tickwright Capture driver at compile time.
+// No changes to game classes or the upstream observation agent.
+private static final int RAW = QUIET | Block.UPDATE_SUPPRESS_DROPS
+    | Block.UPDATE_SKIP_BLOCK_ENTITY_SIDEEFFECTS | Block.UPDATE_SKIP_ON_PLACE;
+
+private static final class ControlProbe {
+    final BlockPos origin, lever;
+    final int width;
+    final JsonObject details = new JsonObject();
+    final JsonArray flips = new JsonArray(), powers = new JsonArray(), clear = new JsonArray();
+    final JsonArray occupants = new JsonArray(), problems = new JsonArray();
+    final Field queue = ServerLevel.class.getDeclaredField("blockEvents");
+    final AABB box;
+    int last = 0;
+
+    ControlProbe(JsonObject fixture, BlockPos origin, BlockPos min, BlockPos max) throws Exception {
+        this.origin = origin;
+        this.lever = origin.offset(pos(fixture.getAsJsonArray("lever")));
+        this.width = fixture.getAsJsonArray("size").get(0).getAsInt();
+        this.box = new AABB(min.getX(), min.getY(), min.getZ(), max.getX()+1, max.getY()+1, max.getZ()+1);
+        queue.setAccessible(true);
+        var positions = new ArrayList<BlockPos>();
+        for (JsonElement element : fixture.getAsJsonArray("blocks")) {
+            var p = origin.offset(pos(element.getAsJsonArray()));
+            positions.add(p);
+            var s = level.getBlockState(p);
+            if (s.is(Blocks.REDSTONE_WIRE)) {
+                var updated = Block.updateFromNeighbourShapes(s, level, p);
+                if (s != updated) level.setBlock(p, updated, RAW);
+            }
+        }
+        for (var p : positions) level.neighborChanged(p, level.getBlockState(p).getBlock(), null);
+        int wait = 0;
+        do {
+            if (++wait > 400) throw new IllegalStateException("setup did not settle");
+            tick();
+        } while (!idle());
+        for (var p : positions) {
+            BlockState s = level.getBlockState(p);
+            if (!s.canSurvive(level,p) || s.isRandomlyTicking()) problems.add(p.toString());
+        }
+        details.addProperty("settle", wait);
+        details.add("static_issues", problems);
+        details.add("flips", flips);
+        details.add("powers", powers);
+        details.add("walkable", clear);
+        details.add("entities", occupants);
+        snapshot();
+        countEntities();
+    }
+
+    boolean idle() throws Exception {
+        if (level.getBlockTicks().count() != 0 || level.getFluidTicks().count() != 0
+              || !((Collection<?>)queue.get(level)).isEmpty()) return false;
+        for (var p : BlockPos.betweenClosed(origin.offset(-2,-2,-2),origin.offset(width+1,10,2))) {
+            if (level.getBlockState(p).is(Blocks.MOVING_PISTON)) return false;
+        }
+        return true;
+    }
+
+    void countEntities() {
+        occupants.add(level.getEntitiesOfClass(Entity.class,box).size());
+    }
+
+    void snapshot() {
+        boolean passable = true;
+        for (var p : BlockPos.betweenClosed(origin.offset(2,3,-3),origin.offset(4,5,3))) {
+            var s = level.getBlockState(p);
+            if (!s.isAir() && (s.is(Blocks.MOVING_PISTON) || !s.getCollisionShape(level,p).isEmpty()))
+                passable = false;
+        }
+        clear.add(passable);
+        var frame = new JsonArray();
+        for (int x=0; x<width; x++) for (int y=0; y<9; y++) {
+            var p = origin.offset(x,y,0);
+            var s = level.getBlockState(p);
+            if (!s.is(Blocks.PISTON) && !s.is(Blocks.STICKY_PISTON)) continue;
+            var facing = s.getValue(net.minecraft.world.level.block.state.properties.BlockStateProperties.FACING);
+            int mask = level.hasSignal(p, Direction.DOWN) ? 64 : 0;
+            for (Direction d : Direction.values()) {
+                if (d != facing && level.hasSignal(p.relative(d),d)) mask |= 1 << d.ordinal();
+                if (d != Direction.DOWN && level.hasSignal(p.above().relative(d),d))
+                    mask |= 1 << (7+d.ordinal());
+            }
+            var row = new JsonArray();
+            row.add(x); row.add(y); row.add(0); row.add(mask);
+            frame.add(row);
+        }
+        powers.add(frame);
+    }
+
+    void input(int t) {
+        if (last == t-1) {
+            flips.add(t);
+            useBlock(lever);
+        }
+    }
+
+    boolean end(int t) throws Exception {
+        snapshot();
+        if (t-last > 400) throw new IllegalStateException("edge did not settle");
+        if (!idle()) return false;
+        last = t;
+        countEntities();
+        return flips.size() == 6;
+    }
+}
