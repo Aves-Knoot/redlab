@@ -854,6 +854,107 @@ class Passive(unittest.TestCase):
                         )
                     last = t
 
+    def test_roof_copy_cycles(self):
+        import crossfeed as cf
+
+        op, cl = cf.three_way()
+        self.assertEqual(op[cf.T], [t + 2 for t in op[cf.X]])
+        self.assertEqual(op[cf.A], [t + 10 for t in op[cf.T]])
+        self.assertEqual(cl[cf.T], [t + 10 for t in cl[cf.A]])
+        self.assertEqual(cl[cf.X], [t + 2 for t in cl[cf.T]])
+        self.assertEqual(cf.delayed()[1][cf.T], [10])
+        report = v.c.read(v.HERE / "roofcopy.json")
+        self.assertEqual(len(report), 8)
+        for i in range(8):
+            f, frames, tr = self.load("roofcopy", i)
+            r = v.score(f, frames, tr, floor_offset=0)
+            self.assertEqual(r, report[f["name"]])
+            self.assertEqual(r["uses"], 108)
+            self.assertEqual(len(set(e["tick"] for e in f["stimuli"])), 108)
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in r["opens"]))
+        r = v.c.read(v.HERE / "floorcopy_search.json")
+        self.assertIn([0, 0, 2], r["roof"]["matched"])
+
+    def test_floor_copy_cycles(self):
+        import crossfeed as cf
+
+        op, cl = cf.delayed()
+        self.assertEqual(op[cf.A], [t + 12 for t in op[cf.X]])
+        self.assertEqual(cl[cf.X], [t + 12 for t in cl[cf.A]])
+        report = v.c.read(v.HERE / "floorcopy.json")
+        self.assertEqual(len(report), 8)
+        for i in range(8):
+            f, frames, tr = self.load("floorcopy", i)
+            r = v.score(f, frames, tr, floor_offset=0)
+            self.assertEqual(r, report[f["name"]])
+            self.assertEqual(r["uses"], 96)
+            self.assertEqual(len(set(e["tick"] for e in f["stimuli"])), 96)
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in r["opens"]))
+        r = v.c.read(v.HERE / "floorcopy_search.json")
+        self.assertIn([12, 82, 90], r["opening"]["matched"])
+        self.assertIn([False, 7], r["closing"]["matched"])
+        self.assertEqual(
+            sorted(r["cycle"]["matched"]), [[0, 24], [0, 48], [1, 24], [1, 48]]
+        )
+
+    def test_crossfeed_java(self):
+        total = 0
+        for mode, count in (("crossfeed", 8), ("crossfeedsolid", 4)):
+            report = v.c.read(v.HERE / (mode + ".json"))
+            self.assertEqual(len(report), count)
+            for i in range(count):
+                f, frames, tr = self.load(mode, i)
+                row = v.score(f, frames, tr, floor_offset=0)
+                self.assertEqual(row, report[f["name"]])
+                total += row["events"]
+                self.assertEqual(f["size"], [7, 8, 1])
+                self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 4)
+                self.assertEqual(len({e["tick"] for e in f["stimuli"]}), 90)
+                self.assertEqual([r[:3] for r in f["blocks"] if r[1] == 7], [[3, 7, 0]])
+                self.assertEqual(
+                    [
+                        e["tick"]
+                        for e in tr["entries"]
+                        if e["kind"] == "set"
+                        and e["pos"] == [3, 3, 0]
+                        and e["state"] == v.AIR
+                        and e["tick"] <= frames[0][0]
+                    ],
+                    [79],
+                )
+                self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+                if mode == "crossfeedsolid":
+                    self.assertIn([1, 6, 0, v.STONE], f["blocks"])
+        self.assertEqual(total, 269004)
+
+    def test_crossfeed_rejects_shifted_window_and_obstruction(self):
+        f, frames, tr = self.load("crossfeedsolid")
+        with self.assertRaises(ValueError):
+            v.score(f, frames, tr, floor_offset=1)
+        frames[0][2][3, 3, 0] = v.STONE
+        with self.assertRaises(ValueError):
+            v.score(f, frames, tr, floor_offset=0)
+
+    def test_crossfeed_screen(self):
+        import crossfeed_search as s
+
+        r = v.c.read(v.HERE / "crossfeed_search.json")
+        self.assertEqual(len(r["floor"]), 60)
+        for wide, layout in enumerate(r["layouts"]):
+            tests = layout["tests"]
+            self.assertEqual(len(tests), 234)
+            self.assertEqual(sum(t[0] == "cut" for t in tests), 94)
+            self.assertFalse(any(t[0] == "cut" and t[-1] == "matched" for t in tests))
+            self.assertEqual(
+                sum(t[0] == "ceiling" and t[-1] == "matched" for t in tests),
+                [78, 38][wide],
+            )
+            self.assertIn(["stone", 1, 6, "mismatch" if wide else "matched"], tests)
+            d = s.trial(wide)
+            self.assertEqual(d["bounds"], [7, 8])
+            self.assertEqual(sum(d["durations"]), 240)
+            self.assertEqual(sum(map(len, d["steps"])), 30)
+
     def test_shuttle_java(self):
         report = v.c.read(v.HERE / "shuttle.json")
         for i in range(4):

@@ -1,0 +1,4393 @@
+{
+  "floor": [
+    {
+      "close": true,
+      "lag": 0,
+      "reverse": false,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 1,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          17,
+          22,
+          23
+        ],
+        "depth": 45,
+        "dropped": 2033,
+        "escapes": 29,
+        "evaluations": 6760,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 2,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          13,
+          15,
+          18,
+          19,
+          22
+        ],
+        "depth": 45,
+        "dropped": 2135,
+        "escapes": 53,
+        "evaluations": 6821,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 3,
+      "replay": [
+        {
+          "checked": 6,
+          "completed": 105,
+          "status": "matched"
+        },
+        {
+          "checked": 6,
+          "completed": 111,
+          "status": "matched"
+        }
+      ],
+      "reverse": false,
+      "search": {
+        "clicks": [
+          17,
+          22,
+          24
+        ],
+        "depth": 45,
+        "dropped": 2148,
+        "escapes": 38,
+        "evaluations": 6782,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 4,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          13,
+          14,
+          16,
+          21,
+          24
+        ],
+        "depth": 45,
+        "dropped": 2240,
+        "escapes": 36,
+        "evaluations": 6807,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 5,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          10,
+          16,
+          20
+        ],
+        "depth": 45,
+        "dropped": 1768,
+        "escapes": 51,
+        "evaluations": 6244,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 6,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          11,
+          17,
+          21
+        ],
+        "depth": 45,
+        "dropped": 1934,
+        "escapes": 69,
+        "evaluations": 6305,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 7,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          6,
+          16,
+          20
+        ],
+        "depth": 45,
+        "dropped": 1898,
+        "escapes": 52,
+        "evaluations": 6277,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 8,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          10,
+          16,
+          20
+        ],
+        "depth": 45,
+        "dropped": 1993,
+        "escapes": 36,
+        "evaluations": 6277,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 9,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          10,
+          12,
+          14,
+          22,
+          23
+        ],
+        "depth": 45,
+        "dropped": 2106,
+        "escapes": 24,
+        "evaluations": 6368,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 10,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          11,
+          13,
+          20
+        ],
+        "depth": 45,
+        "dropped": 2162,
+        "escapes": 15,
+        "evaluations": 6371,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 11,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          13,
+          14,
+          16,
+          21,
+          23
+        ],
+        "depth": 45,
+        "dropped": 2340,
+        "escapes": 4,
+        "evaluations": 6495,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 12,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          13,
+          14,
+          16,
+          21,
+          23
+        ],
+        "depth": 45,
+        "dropped": 2666,
+        "escapes": 8,
+        "evaluations": 6870,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 13,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          13,
+          14,
+          16,
+          21,
+          23
+        ],
+        "depth": 45,
+        "dropped": 2635,
+        "escapes": 4,
+        "evaluations": 6853,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 14,
+      "replay": "coincident",
+      "reverse": false,
+      "search": {
+        "clicks": [
+          11
+        ],
+        "depth": 50,
+        "dropped": 3050,
+        "escapes": 2,
+        "evaluations": 7779,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 0,
+      "replay": "coincident",
+      "reverse": true,
+      "search": {
+        "clicks": [
+          17,
+          18,
+          22
+        ],
+        "depth": 45,
+        "dropped": 1851,
+        "escapes": 0,
+        "evaluations": 6892,
+        "peak": 100,
+        "status": "reached"
+      }
+    },
+    {
+      "close": true,
+      "lag": 1,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 2,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 3,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 4,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 5,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 6,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 7,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 8,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 9,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 10,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 11,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 12,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 13,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": true,
+      "lag": 14,
+      "reverse": true,
+      "search": {
+        "best": [],
+        "closest": 7,
+        "depth": 58,
+        "dropped": 0,
+        "escapes": 58,
+        "evaluations": 116,
+        "peak": 1,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 0,
+      "reverse": false,
+      "search": {
+        "best": [
+          31,
+          55,
+          57,
+          78,
+          81
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 12073,
+        "escapes": 1412,
+        "evaluations": 33280,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 1,
+      "reverse": false,
+      "search": {
+        "best": [
+          25,
+          78,
+          80,
+          82,
+          84
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 13442,
+        "escapes": 115,
+        "evaluations": 33083,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 2,
+      "reverse": false,
+      "search": {
+        "best": [
+          14,
+          102,
+          104,
+          106,
+          108,
+          136,
+          141
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14268,
+        "escapes": 194,
+        "evaluations": 33730,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 3,
+      "reverse": false,
+      "search": {
+        "best": [
+          13,
+          21,
+          25,
+          30,
+          33
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14613,
+        "escapes": 202,
+        "evaluations": 33994,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 4,
+      "reverse": false,
+      "search": {
+        "best": [
+          10,
+          21,
+          27,
+          70,
+          73,
+          74,
+          75,
+          126,
+          131
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 15066,
+        "escapes": 190,
+        "evaluations": 34158,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 5,
+      "reverse": false,
+      "search": {
+        "best": [
+          5,
+          6,
+          13,
+          23,
+          28,
+          29,
+          34
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 11264,
+        "escapes": 211,
+        "evaluations": 30248,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 6,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          33,
+          34,
+          36,
+          38,
+          56,
+          62,
+          84,
+          88
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 15140,
+        "escapes": 624,
+        "evaluations": 34347,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 7,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          26,
+          35,
+          84,
+          87
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14356,
+        "escapes": 801,
+        "evaluations": 33786,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 8,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          26,
+          29
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 15010,
+        "escapes": 873,
+        "evaluations": 34257,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 9,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          30,
+          33,
+          52,
+          54,
+          57,
+          58
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14330,
+        "escapes": 794,
+        "evaluations": 33486,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 10,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          26,
+          36,
+          37,
+          38
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14470,
+        "escapes": 735,
+        "evaluations": 33493,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 11,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          40,
+          41,
+          48,
+          51
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 14203,
+        "escapes": 742,
+        "evaluations": 33153,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 12,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          40,
+          41,
+          48,
+          51
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 12844,
+        "escapes": 589,
+        "evaluations": 31609,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 13,
+      "reverse": false,
+      "search": {
+        "best": [
+          4,
+          40,
+          41,
+          50,
+          52,
+          54,
+          55
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 15000,
+        "escapes": 592,
+        "evaluations": 33672,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 14,
+      "reverse": false,
+      "search": {
+        "best": [
+          4
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 15534,
+        "escapes": 663,
+        "evaluations": 34287,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 0,
+      "reverse": true,
+      "search": {
+        "best": [
+          24,
+          79,
+          80,
+          93,
+          94
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 13131,
+        "escapes": 0,
+        "evaluations": 32817,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 1,
+      "reverse": true,
+      "search": {
+        "best": [
+          30,
+          55,
+          57,
+          79,
+          81
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 13244,
+        "escapes": 1157,
+        "evaluations": 33706,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 2,
+      "reverse": true,
+      "search": {
+        "best": [
+          12,
+          16,
+          19,
+          20,
+          26,
+          29,
+          35
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 11949,
+        "escapes": 779,
+        "evaluations": 31886,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 3,
+      "reverse": true,
+      "search": {
+        "best": [
+          10
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 10969,
+        "escapes": 849,
+        "evaluations": 31211,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 4,
+      "reverse": true,
+      "search": {
+        "best": [
+          8,
+          9,
+          10,
+          12,
+          15,
+          19,
+          22,
+          26,
+          29
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 7395,
+        "escapes": 867,
+        "evaluations": 27280,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 5,
+      "reverse": true,
+      "search": {
+        "best": [
+          6,
+          13,
+          16,
+          22,
+          25
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 7747,
+        "escapes": 1455,
+        "evaluations": 28018,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 6,
+      "reverse": true,
+      "search": {
+        "best": [
+          6,
+          13,
+          16,
+          22,
+          25
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 6519,
+        "escapes": 1406,
+        "evaluations": 26536,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 7,
+      "reverse": true,
+      "search": {
+        "best": [
+          6,
+          13,
+          16,
+          22,
+          31
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 6374,
+        "escapes": 1751,
+        "evaluations": 26649,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 8,
+      "reverse": true,
+      "search": {
+        "best": [
+          2,
+          5,
+          7,
+          9,
+          14,
+          15,
+          16,
+          23,
+          26
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 9899,
+        "escapes": 1174,
+        "evaluations": 29523,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 9,
+      "reverse": true,
+      "search": {
+        "best": [
+          2,
+          7,
+          10,
+          20,
+          23
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 5233,
+        "escapes": 1745,
+        "evaluations": 25517,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 10,
+      "reverse": true,
+      "search": {
+        "best": [
+          7,
+          10,
+          11,
+          19,
+          21,
+          58,
+          62,
+          102,
+          106
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 6374,
+        "escapes": 1625,
+        "evaluations": 26399,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 11,
+      "reverse": true,
+      "search": {
+        "best": [
+          5,
+          6,
+          7,
+          17,
+          20,
+          61,
+          70,
+          102,
+          107
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 5406,
+        "escapes": 1718,
+        "evaluations": 25442,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 12,
+      "reverse": true,
+      "search": {
+        "best": [
+          6,
+          7,
+          8,
+          18,
+          21,
+          38,
+          39,
+          42,
+          44
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 8730,
+        "escapes": 1432,
+        "evaluations": 28546,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 13,
+      "reverse": true,
+      "search": {
+        "best": [
+          6,
+          7,
+          8,
+          21,
+          24,
+          42,
+          56
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 7447,
+        "escapes": 2007,
+        "evaluations": 27790,
+        "peak": 100,
+        "status": "miss"
+      }
+    },
+    {
+      "close": false,
+      "lag": 14,
+      "reverse": true,
+      "search": {
+        "best": [
+          2,
+          5,
+          9,
+          24,
+          27,
+          87,
+          90
+        ],
+        "closest": 2,
+        "depth": 185,
+        "dropped": 7971,
+        "escapes": 1747,
+        "evaluations": 28018,
+        "peak": 100,
+        "status": "miss"
+      }
+    }
+  ],
+  "layouts": [
+    {
+      "routes": [
+        {
+          "clicks": [
+            1,
+            3,
+            6,
+            7,
+            10,
+            11,
+            45,
+            49,
+            50,
+            65,
+            127,
+            135
+          ],
+          "depth": 150,
+          "dropped": 8309,
+          "escapes": 161,
+          "evaluations": 24322,
+          "peak": 90,
+          "status": "reached"
+        },
+        {
+          "clicks": [
+            11,
+            12,
+            14,
+            16,
+            30,
+            32
+          ],
+          "depth": 52,
+          "dropped": 1543,
+          "escapes": 60,
+          "evaluations": 10684,
+          "peak": 160,
+          "status": "reached"
+        }
+      ],
+      "tests": [
+        [
+          "control",
+          0,
+          "matched"
+        ],
+        [
+          "control",
+          24,
+          "matched"
+        ],
+        [
+          "stone",
+          5,
+          6,
+          "mismatch"
+        ],
+        [
+          "stone",
+          6,
+          0,
+          "escaped"
+        ],
+        [
+          "stone",
+          0,
+          6,
+          "mismatch"
+        ],
+        [
+          "stone",
+          1,
+          6,
+          "matched"
+        ],
+        [
+          "stone",
+          0,
+          5,
+          "mismatch"
+        ],
+        [
+          "stone",
+          4,
+          0,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          39,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          80,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          80,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          80,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          80,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          89,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          9,
+          26,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          9,
+          60,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          26,
+          60,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          3,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          6,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          6,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          45,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          45,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          65,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          65,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          127,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          3,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          5,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          5,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          11,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          11,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          13,
+          15,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          2,
+          "matched"
+        ],
+        [
+          "ceiling",
+          4,
+          "matched"
+        ],
+        [
+          "ceiling",
+          5,
+          "matched"
+        ],
+        [
+          "ceiling",
+          12,
+          "matched"
+        ],
+        [
+          "ceiling",
+          13,
+          "matched"
+        ],
+        [
+          "ceiling",
+          14,
+          "matched"
+        ],
+        [
+          "ceiling",
+          15,
+          "matched"
+        ],
+        [
+          "ceiling",
+          16,
+          "matched"
+        ],
+        [
+          "ceiling",
+          17,
+          "matched"
+        ],
+        [
+          "ceiling",
+          18,
+          "matched"
+        ],
+        [
+          "ceiling",
+          19,
+          "matched"
+        ],
+        [
+          "ceiling",
+          20,
+          "matched"
+        ],
+        [
+          "ceiling",
+          21,
+          "matched"
+        ],
+        [
+          "ceiling",
+          22,
+          "matched"
+        ],
+        [
+          "ceiling",
+          23,
+          "matched"
+        ],
+        [
+          "ceiling",
+          24,
+          "matched"
+        ],
+        [
+          "ceiling",
+          25,
+          "matched"
+        ],
+        [
+          "ceiling",
+          27,
+          "matched"
+        ],
+        [
+          "ceiling",
+          28,
+          "matched"
+        ],
+        [
+          "ceiling",
+          29,
+          "matched"
+        ],
+        [
+          "ceiling",
+          30,
+          "matched"
+        ],
+        [
+          "ceiling",
+          31,
+          "matched"
+        ],
+        [
+          "ceiling",
+          32,
+          "matched"
+        ],
+        [
+          "ceiling",
+          33,
+          "matched"
+        ],
+        [
+          "ceiling",
+          34,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          35,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          36,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          37,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          38,
+          "matched"
+        ],
+        [
+          "ceiling",
+          40,
+          "matched"
+        ],
+        [
+          "ceiling",
+          41,
+          "matched"
+        ],
+        [
+          "ceiling",
+          42,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          43,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          44,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          46,
+          "matched"
+        ],
+        [
+          "ceiling",
+          47,
+          "matched"
+        ],
+        [
+          "ceiling",
+          48,
+          "matched"
+        ],
+        [
+          "ceiling",
+          51,
+          "matched"
+        ],
+        [
+          "ceiling",
+          52,
+          "matched"
+        ],
+        [
+          "ceiling",
+          53,
+          "matched"
+        ],
+        [
+          "ceiling",
+          54,
+          "matched"
+        ],
+        [
+          "ceiling",
+          55,
+          "matched"
+        ],
+        [
+          "ceiling",
+          56,
+          "matched"
+        ],
+        [
+          "ceiling",
+          57,
+          "matched"
+        ],
+        [
+          "ceiling",
+          58,
+          "matched"
+        ],
+        [
+          "ceiling",
+          59,
+          "matched"
+        ],
+        [
+          "ceiling",
+          61,
+          "matched"
+        ],
+        [
+          "ceiling",
+          62,
+          "matched"
+        ],
+        [
+          "ceiling",
+          63,
+          "matched"
+        ],
+        [
+          "ceiling",
+          64,
+          "matched"
+        ],
+        [
+          "ceiling",
+          66,
+          "matched"
+        ],
+        [
+          "ceiling",
+          67,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          68,
+          "matched"
+        ],
+        [
+          "ceiling",
+          69,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          70,
+          "matched"
+        ],
+        [
+          "ceiling",
+          71,
+          "matched"
+        ],
+        [
+          "ceiling",
+          72,
+          "matched"
+        ],
+        [
+          "ceiling",
+          73,
+          "matched"
+        ],
+        [
+          "ceiling",
+          74,
+          "matched"
+        ],
+        [
+          "ceiling",
+          75,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          76,
+          "matched"
+        ],
+        [
+          "ceiling",
+          77,
+          "matched"
+        ],
+        [
+          "ceiling",
+          78,
+          "matched"
+        ],
+        [
+          "ceiling",
+          79,
+          "matched"
+        ],
+        [
+          "ceiling",
+          81,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          82,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          83,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          84,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          85,
+          "matched"
+        ],
+        [
+          "ceiling",
+          86,
+          "matched"
+        ],
+        [
+          "ceiling",
+          87,
+          "matched"
+        ],
+        [
+          "ceiling",
+          88,
+          "matched"
+        ],
+        [
+          "ceiling",
+          90,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          91,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          92,
+          "matched"
+        ],
+        [
+          "ceiling",
+          93,
+          "matched"
+        ],
+        [
+          "ceiling",
+          94,
+          "matched"
+        ],
+        [
+          "ceiling",
+          95,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          96,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          98,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          99,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          100,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          101,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          102,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          103,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          104,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          105,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          106,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          107,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          108,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          109,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          110,
+          "matched"
+        ],
+        [
+          "ceiling",
+          111,
+          "matched"
+        ],
+        [
+          "ceiling",
+          112,
+          "matched"
+        ],
+        [
+          "ceiling",
+          113,
+          "matched"
+        ],
+        [
+          "ceiling",
+          114,
+          "matched"
+        ],
+        [
+          "ceiling",
+          115,
+          "matched"
+        ],
+        [
+          "ceiling",
+          116,
+          "matched"
+        ],
+        [
+          "ceiling",
+          117,
+          "matched"
+        ],
+        [
+          "ceiling",
+          118,
+          "matched"
+        ],
+        [
+          "ceiling",
+          119,
+          "matched"
+        ],
+        [
+          "ceiling",
+          120,
+          "matched"
+        ],
+        [
+          "ceiling",
+          121,
+          "matched"
+        ],
+        [
+          "ceiling",
+          122,
+          "matched"
+        ],
+        [
+          "ceiling",
+          123,
+          "matched"
+        ],
+        [
+          "ceiling",
+          124,
+          "matched"
+        ],
+        [
+          "ceiling",
+          125,
+          "matched"
+        ],
+        [
+          "ceiling",
+          126,
+          "matched"
+        ],
+        [
+          "ceiling",
+          128,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          129,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          130,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          131,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          132,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          133,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          134,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          136,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          137,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          138,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          139,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          140,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          141,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          142,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          143,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          144,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          145,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          146,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          147,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          148,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          149,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          150,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          151,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          152,
+          "mismatch"
+        ]
+      ],
+      "wide": 0
+    },
+    {
+      "routes": [
+        {
+          "clicks": [
+            1,
+            3,
+            6,
+            7,
+            10,
+            11,
+            45,
+            49,
+            50,
+            65,
+            127,
+            135
+          ],
+          "depth": 150,
+          "dropped": 8309,
+          "escapes": 161,
+          "evaluations": 24322,
+          "peak": 90,
+          "status": "reached"
+        },
+        {
+          "clicks": [
+            1,
+            3,
+            5,
+            11,
+            13,
+            15
+          ],
+          "depth": 57,
+          "dropped": 1616,
+          "escapes": 68,
+          "evaluations": 11774,
+          "peak": 160,
+          "status": "reached"
+        }
+      ],
+      "tests": [
+        [
+          "control",
+          0,
+          "matched"
+        ],
+        [
+          "control",
+          24,
+          "matched"
+        ],
+        [
+          "stone",
+          5,
+          6,
+          "mismatch"
+        ],
+        [
+          "stone",
+          6,
+          0,
+          "escaped"
+        ],
+        [
+          "stone",
+          0,
+          6,
+          "mismatch"
+        ],
+        [
+          "stone",
+          1,
+          6,
+          "mismatch"
+        ],
+        [
+          "stone",
+          0,
+          5,
+          "mismatch"
+        ],
+        [
+          "stone",
+          4,
+          0,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          39,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          80,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          8,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          80,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          39,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          80,
+          89,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          80,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          2,
+          0,
+          89,
+          97,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          9,
+          26,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          9,
+          60,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          0,
+          0,
+          26,
+          60,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          3,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          6,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          1,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          6,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          3,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          7,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          6,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          10,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          11,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          45,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          49,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          50,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          65,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          127,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          7,
+          135,
+          "escaped"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          45,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          10,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          45,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          11,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          49,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          45,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          50,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          49,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          65,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          50,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          65,
+          127,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          65,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          0,
+          6,
+          4,
+          127,
+          135,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          3,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          5,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          1,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          5,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          3,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          11,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          5,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          11,
+          13,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          11,
+          15,
+          "mismatch"
+        ],
+        [
+          "cut",
+          1,
+          6,
+          4,
+          13,
+          15,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          2,
+          "matched"
+        ],
+        [
+          "ceiling",
+          4,
+          "matched"
+        ],
+        [
+          "ceiling",
+          5,
+          "matched"
+        ],
+        [
+          "ceiling",
+          12,
+          "matched"
+        ],
+        [
+          "ceiling",
+          13,
+          "matched"
+        ],
+        [
+          "ceiling",
+          14,
+          "matched"
+        ],
+        [
+          "ceiling",
+          15,
+          "matched"
+        ],
+        [
+          "ceiling",
+          16,
+          "matched"
+        ],
+        [
+          "ceiling",
+          17,
+          "matched"
+        ],
+        [
+          "ceiling",
+          18,
+          "matched"
+        ],
+        [
+          "ceiling",
+          19,
+          "matched"
+        ],
+        [
+          "ceiling",
+          20,
+          "matched"
+        ],
+        [
+          "ceiling",
+          21,
+          "matched"
+        ],
+        [
+          "ceiling",
+          22,
+          "matched"
+        ],
+        [
+          "ceiling",
+          23,
+          "matched"
+        ],
+        [
+          "ceiling",
+          24,
+          "matched"
+        ],
+        [
+          "ceiling",
+          25,
+          "matched"
+        ],
+        [
+          "ceiling",
+          27,
+          "matched"
+        ],
+        [
+          "ceiling",
+          28,
+          "matched"
+        ],
+        [
+          "ceiling",
+          29,
+          "matched"
+        ],
+        [
+          "ceiling",
+          30,
+          "matched"
+        ],
+        [
+          "ceiling",
+          31,
+          "matched"
+        ],
+        [
+          "ceiling",
+          32,
+          "matched"
+        ],
+        [
+          "ceiling",
+          33,
+          "matched"
+        ],
+        [
+          "ceiling",
+          34,
+          "matched"
+        ],
+        [
+          "ceiling",
+          35,
+          "matched"
+        ],
+        [
+          "ceiling",
+          36,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          37,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          38,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          40,
+          "matched"
+        ],
+        [
+          "ceiling",
+          41,
+          "matched"
+        ],
+        [
+          "ceiling",
+          42,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          43,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          44,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          46,
+          "matched"
+        ],
+        [
+          "ceiling",
+          47,
+          "matched"
+        ],
+        [
+          "ceiling",
+          48,
+          "matched"
+        ],
+        [
+          "ceiling",
+          51,
+          "matched"
+        ],
+        [
+          "ceiling",
+          52,
+          "matched"
+        ],
+        [
+          "ceiling",
+          53,
+          "matched"
+        ],
+        [
+          "ceiling",
+          54,
+          "matched"
+        ],
+        [
+          "ceiling",
+          55,
+          "matched"
+        ],
+        [
+          "ceiling",
+          56,
+          "matched"
+        ],
+        [
+          "ceiling",
+          57,
+          "matched"
+        ],
+        [
+          "ceiling",
+          58,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          59,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          61,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          62,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          63,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          64,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          66,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          67,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          68,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          69,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          70,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          71,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          72,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          73,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          74,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          75,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          76,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          77,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          78,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          79,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          81,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          82,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          83,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          84,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          85,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          86,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          87,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          88,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          90,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          91,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          92,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          93,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          94,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          95,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          96,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          98,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          99,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          100,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          101,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          102,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          103,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          104,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          105,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          106,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          107,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          108,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          109,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          110,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          111,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          112,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          113,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          114,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          115,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          116,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          117,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          118,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          119,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          120,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          121,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          122,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          123,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          124,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          125,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          126,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          128,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          129,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          130,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          131,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          132,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          133,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          134,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          136,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          137,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          138,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          139,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          140,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          141,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          142,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          143,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          144,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          145,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          146,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          147,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          148,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          149,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          150,
+          "escaped"
+        ],
+        [
+          "ceiling",
+          151,
+          "mismatch"
+        ],
+        [
+          "ceiling",
+          152,
+          "mismatch"
+        ]
+      ],
+      "wide": 1
+    }
+  ]
+}

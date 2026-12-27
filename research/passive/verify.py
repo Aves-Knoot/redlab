@@ -1,6 +1,7 @@
 """Capture or replay external-control experiments on the exchange and opposed stacks."""
 
 import argparse
+from functools import partial as bind
 from itertools import product
 from hashlib import sha256
 import json
@@ -179,6 +180,11 @@ def cases(mode):
 
         yield from perimeter.cases(lever)
         return
+    if mode in ("crossfeed", "crossfeedsolid", "floorcopy", "roofcopy"):
+        import crossfeed
+
+        yield from crossfeed.cases(build, lever, mode)
+        return
     if mode == "shuttle":
         import shuttle
 
@@ -331,7 +337,7 @@ def observe(mode):
     return s
 
 
-def score(f, frames, tr):
+def score(f, frames, tr, *, floor_offset=None):
     require(
         "unsupported" not in tr
         and tr["fixture"] == f["id"]
@@ -346,7 +352,7 @@ def score(f, frames, tr):
     plane = int(split and f["size"][2] == 2)
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
-    rise = int(f["size"] == [7, 8, 1])
+    rise = int(f["size"] == [7, 8, 1]) if floor_offset is None else floor_offset
     if rise:
         opening = {(x, y + rise) for x, y in PANEL}
         rim = {(x, y + rise) for x, y in RING}
@@ -424,6 +430,8 @@ def score(f, frames, tr):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
+    if mode in ("crossfeed", "crossfeedsolid", "floorcopy", "roofcopy"):
+        grade = bind(score, floor_offset=0)
     if mode == "perimeter":
         import perimeter
 
@@ -586,6 +594,10 @@ def main():
             "corner",
             "cornerfast",
             "shuttle",
+            "crossfeed",
+            "crossfeedsolid",
+            "floorcopy",
+            "roofcopy",
             "perimeter",
             "pocket",
             "pitch",
