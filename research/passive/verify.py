@@ -150,6 +150,18 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode in ("ferry", "ferry_auto"):
+        import ferry
+
+        yield from (
+            ferry.automatic_cases(lever) if mode == "ferry_auto" else ferry.cases(lever)
+        )
+        return
+    if mode == "arc":
+        import arc
+
+        yield from arc.cases(lever)
+        return
     if mode in ("pitch", "pitchcontrol"):
         import pitch
 
@@ -412,6 +424,7 @@ def observe(mode):
         "returning",
         "wool",
         "forked",
+        "arc",
         "disturb",
         "swap",
         "extract",
@@ -440,6 +453,17 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
         )
+    if mode in ("ferry", "ferry_auto"):
+        for old, new in [
+            (
+                "origin.offset(2,2,-3),origin.offset(4,4,3)",
+                "origin.offset(1,3,-2),origin.offset(3,5,4)",
+            ),
+            ("origin.offset(x,y,0)", "origin.offset(x,y,1)"),
+            ("row.add(0); row.add(mask);", "row.add(1); row.add(mask);"),
+        ]:
+            require(s.count(old) == 1, "ferry monitor drift")
+            s = s.replace(old, new)
     if mode in ("release", "release24", "release_feed", "shared"):
         depth = 3 if mode == "shared" else 8 if mode == "release" else 4
         end = 6 if mode == "shared" else depth + 8
@@ -681,6 +705,14 @@ def analyze(root, mode):
         import pitch
 
         grade = pitch.grade
+    if mode in ("ferry", "ferry_auto"):
+        import ferry
+
+        grade = bind(ferry.grade, score=score)
+    if mode == "arc":
+        import arc
+
+        grade = arc.grade
     report = {}
     for f, frames in cases(mode):
         name = f["id"] + ".json"
@@ -756,17 +788,30 @@ def analyze(root, mode):
             continue
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
+        if mode in ("ferry", "ferry_auto"):
+            require(
+                len(probe["walkable"]) == f["ticks"] + 1
+                and not probe["walkable"][0]
+                and all(
+                    probe["walkable"][t] == (stage == 15) for t, stage, _ in frames
+                ),
+                "ferry collision",
+            )
         if mode == "passage_noise":
             require(f["ticks"] in probe["flips"], "unsettled disturbance")
             report[f["name"]] = row
             continue
-        if mode in ("perimeter", "pitch"):
+        if mode in ("perimeter", "pitch", "arc"):
             require(
                 not any(probe["walkable"])
                 and len(probe["walkable"]) == f["ticks"] + 1
                 and all(
                     t in probe["flips"]
-                    for t in range(f["ticks"] // 6, f["ticks"] + 1, f["ticks"] // 6)
+                    for t in (
+                        [end for end, _, _ in frames]
+                        if mode == "arc"
+                        else range(f["ticks"] // 6, f["ticks"] + 1, f["ticks"] // 6)
+                    )
                 ),
                 "expected blocked passage and settled deadlines",
             )
@@ -919,6 +964,9 @@ def main():
             "returning",
             "wool",
             "forked",
+            "arc",
+            "ferry",
+            "ferry_auto",
             "disturb",
             "swap",
             "extract",

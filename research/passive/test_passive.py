@@ -14,6 +14,68 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_side_piston_feedback(self):
+        import arc
+        import ferry
+
+        for mode, indices in [
+            ("arc", [0, 5, 10, 15]),
+            ("ferry", [0, 7]),
+            ("ferry_auto", [0, 7]),
+        ]:
+            report = json.loads((v.HERE / f"{mode}.json").read_bytes())
+            for index in indices:
+                with self.subTest(mode=mode, index=index):
+                    f, frames, tr = self.load(mode, index)
+                    partial = mode == "arc"
+
+                    def check():
+                        if partial:
+                            return arc.grade(f, frames, tr)
+                        return ferry.grade(f, frames, tr, v.score)
+
+                    self.assertEqual(report[f["name"]], check())
+                    self.assertEqual(
+                        [tr["probe"]["walkable"][t] for t, _, _ in frames],
+                        [not partial, False] * 3,
+                    )
+                    pos = [1, 1, 0] if partial else [5, 3, 1]
+                    event = next(
+                        e
+                        for e in tr["entries"]
+                        if e["kind"] == "set"
+                        and e["pos"] == pos
+                        and "true" in e["state"]
+                    )
+                    event["state"] = event["state"].replace("true", "false")
+                    with self.assertRaisesRegex(ValueError, "floor edges|side pulse"):
+                        check()
+
+    def test_arc_retiming(self):
+        import arc_search as a
+
+        bad, good = a.batch([a.request(()), a.request((16, 20))])
+        self.assertEqual((bad["status"], bad["stage"]), ("mismatch", 71))
+        self.assertEqual(good["checked"], 6)
+
+    def test_four_stone_transfer(self):
+        import ferry_search as s
+        import tempfile
+        from pathlib import Path
+
+        report = json.loads((v.HERE / "ferry_search.json").read_bytes())
+        with tempfile.TemporaryDirectory() as tmp:
+            for key, start, goal in [
+                ("opening", s.CLOSED, s.OPEN),
+                ("closing", s.OPEN, s.CLOSED),
+            ]:
+                result = s.solve(start, goal, Path(tmp) / "STOP")
+                self.assertEqual(report[key], json.loads(json.dumps(result)))
+                world = start
+                for action in result["actions"]:
+                    world = s.advance(world, action, s.BOUNDS)
+                self.assertEqual(world, goal)
+
     def test_single_lever_release(self):
         import release
 

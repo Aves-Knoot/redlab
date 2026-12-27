@@ -1,0 +1,45 @@
+{
+  "blocks": {
+    "counts": {
+      "mismatch at 71": 1000
+    },
+    "matches": []
+  },
+  "extra": {
+    "counts": {
+      "matched": 7,
+      "mismatch at 71": 755,
+      "motion outside bounds": 99
+    },
+    "matches": [
+      [
+        16,
+        20
+      ],
+      [
+        17,
+        20
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        19,
+        31
+      ],
+      [
+        19,
+        32
+      ],
+      [
+        19,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ]
+  }
+}
