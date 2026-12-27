@@ -29,6 +29,10 @@ a, b = [json.loads((run / name / "checkpoint.json").read_bytes()) for name in ("
 assert a["hits"] == b["hits"] and a["evaluated"] == b["evaluated"] == 2952
 PY
 ./redlab door-study "$run/doors"
+./redlab synthesize examples/paired-2x3.json "$run/paired"
+for f in build.schem interval-8.json interval-12.json provenance.json; do
+    cmp "$run/paired/best/$f" "discoveries/paired-2x3/$f"
+done
 if [[ ${1:-} == --live ]]; then
     ./redlab verify fixtures/nucleation/piston_switch.schem fixtures/switch.json "$run/import"
     ./redlab verify fixtures/switch_cross.json fixtures/switch_build.json "$run/placement" --matrix

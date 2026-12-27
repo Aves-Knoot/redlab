@@ -27,3 +27,7 @@ All 192 layouts were evaluated in 1.056 s in the final development run with expl
 | Prefer wiring that spans both piston columns, then size | 32 of 32 | 30.00 |
 
 All four policies start with the same working layout. Local search samples unevaluated neighbors of the incumbent until exhausted and then falls back to random. Trials use identical seeded shuffles. Ranking solely by size wasted every query on disconnected designs. The wiring preference was added after observing this failure and tuned on this family. Its priority can be wrong for other mechanisms. These replays measure queries from the deterministic simulation table, not throughput or generalization. The benchmark includes no public record comparison.
+
+## Paired synthesis
+
+The [2×3 search](discoveries/paired-2x3/summary.json) enumerated 121 arm pairs, retained 15 mechanical cycles and screened 128 distinct wiring combinations in 0.338 seconds, about 379 candidate screens per second. Sixteen passed the initial two-cycle screen. Timing includes mechanical generation and excludes finalist replay, exports and Minecraft. The corresponding 2×2 and 2×4 configurations produced 26 and four first-stage passes, respectively, in 128 trials each. Their finalists passed both simulator matrices. Those two generated finalists still require official server verification. These runs were deterministic and bounded. Counts describe the sampled prefixes, not the total number of working doors.

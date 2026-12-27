@@ -8,3 +8,10 @@
 - Added deterministic extender generation, bounded multi-worker evaluation, checkpoint resumption and export.
 - Measured four search policies on a 2×2 benchmark family and independently verified the smaller design.
 - Preserved 64 extra paired traces and a regression for the one-repeater directional fix.
+
+## Unreleased
+
+- Linked research-driven goal updates while preserving the original brief.
+- Added direct timing controls, restart tests, temporary construction supports and multi-step logic protocols.
+- Generated four logic functions, bounded the 3×3 column experiment and added paired-door motion search with roof routing.
+- Captured the generated 2×3 door at two input intervals and added a tick-by-tick archive replay.

@@ -1,0 +1,11 @@
+{
+  "abstract_cycles": 15,
+  "generated_pairs": 121,
+  "matrix_pass": true,
+  "matrix_rejected": [],
+  "routes": 212,
+  "screen_seconds": 0.337664295,
+  "screened_pass": 16,
+  "tried": 128,
+  "unsupported": 0
+}

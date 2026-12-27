@@ -60,14 +60,22 @@ def driver(tmp):
     return agent, os.pathsep.join([str(tmp), cp])
 
 
+def protocols(name):
+    if name == "paired-2x3":
+        return ("interval-8.json", "interval-12.json")
+    return ("protocol.json",)
+
+
 def simulations(tmp, binary):
     for name, index in CASES.items():
         src = ROOT / "discoveries" / name
         # Include the chunk edge in the door trial without relocating an existing trace.
         for extra in (0, 4):
-            protocol = read(src / "protocol.json")
+            names = protocols(name)
+            protocol = read(src / names[-1 if extra else 0])
             require(protocol["construct"] and protocol["cycles"] >= 2, "Need repeated placed trials")
-            protocol["interval"] += extra
+            if len(names) == 1:
+                protocol["interval"] += extra
             path = tmp / f"{name}-{extra}.json"
             dump(path, protocol)
             run = tmp / f"{name}-{extra}"
@@ -195,7 +203,7 @@ def checks_for(protocol, begin, end):
 def check(plans, out):
     summary = {"game": "26.3", "server_sha256": vanilla.DIGEST, "driver_source_sha256": DRIVER,
                "designs": {name: {f: digest(ROOT / "discoveries" / name / f)
-                                   for f in ("build.schem", "protocol.json")} for name in CASES},
+                                   for f in ("build.schem", *protocols(name))} for name in CASES},
                "captures": [], "passed": False}
     previous = {}
     summary["persistent_chunks"] = {}
@@ -301,7 +309,11 @@ def main():
     parser.add_argument("out", type=Path)
     parser.add_argument("--binary", type=Path, default=ROOT / "target/release/redlab")
     parser.add_argument("--replay", type=Path, help="Check a reload.zip offline against fresh simulations")
+    parser.add_argument("--paired", action="store_true", help="Test the 2×3 door alongside the extender")
     args = parser.parse_args()
+    if args.paired:
+        CASES.pop("door-2x2")
+        CASES["paired-2x3"] = 1
     out = args.out.resolve()
     out.mkdir(parents=True)
     with TemporaryDirectory(dir=out) as scratch:

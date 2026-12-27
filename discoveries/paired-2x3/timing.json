@@ -1,0 +1,26 @@
+[
+  {
+    "interval": 8,
+    "cases": 16,
+    "events": 465920,
+    "checks": 18336,
+    "close_ticks": {
+      "3": 192
+    },
+    "open_ticks": {
+      "1": 192
+    }
+  },
+  {
+    "interval": 12,
+    "cases": 16,
+    "events": 465920,
+    "checks": 18336,
+    "close_ticks": {
+      "3": 192
+    },
+    "open_ticks": {
+      "1": 192
+    }
+  }
+]

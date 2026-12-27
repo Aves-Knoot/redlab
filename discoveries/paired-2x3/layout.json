@@ -1,0 +1,53 @@
+{
+  "name": "paired_door",
+  "description": "",
+  "ticks": 1,
+  "levels": [
+    "state",
+    "phase",
+    "order"
+  ],
+  "transforms": null,
+  "origin": null,
+  "tags": [],
+  "palette": {
+    "#": "stone",
+    "A": "smooth_stone",
+    "B": "sticky_piston[extended=false,facing=east]",
+    "C": "slime_block",
+    "D": "honey_block",
+    "E": "sticky_piston[extended=false,facing=west]",
+    "F": "redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "G": "redstone_wire[east=side,north=none,power=0,south=none,west=up]",
+    "H": "lever[face=floor,facing=north,powered=false]",
+    "I": "redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+  },
+  "layers": [
+    [
+      "######"
+    ],
+    [
+      "#A..A#"
+    ],
+    [
+      "BC..DE"
+    ],
+    [
+      "#A..A#"
+    ],
+    [
+      "F####G"
+    ],
+    [
+      ".HIII."
+    ]
+  ],
+  "stimuli": [],
+  "containers": [],
+  "comparators": [],
+  "lecterns": [],
+  "experiments": [],
+  "day_time": null,
+  "max_chained_updates": null,
+  "entities": false
+}

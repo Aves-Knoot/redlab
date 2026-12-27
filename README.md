@@ -2,7 +2,20 @@
 
 A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working goal](REDSTONE_GOAL.md) includes [research updates](GOAL_UPDATES.md) alongside the [original brief](originals/REDSTONE_GOAL.md). [Architecture](ARCHITECTURE.md) describes the milestone gates.
 
+## Generate and verify a 2×3 door
+
+The [two-piston build](discoveries/paired-2x3/README.md) closed in three game ticks and opened in one across 384 cycles on the official Java 26.3 server. See the build diagram, exports and test limits in the linked report. The desktop launcher and a player account are unnecessary for these checks.
+
+```sh
+./redlab synthesize examples/paired-2x3.json .runs/pair
+./redlab verify .runs/pair/best/build.schem .runs/pair/best/interval-8.json .runs/verified --matrix
+python3 scripts/paired_evidence.py
+```
+
 ## Current experiments
+
+- [Prior AI work and what has been reproduced](docs/PRIOR_ART.md) and [imported 3×3 reference doors](docs/REDSTONEPEDIA.md)
+- [A 20-block 2×2 door with temporary supports](discoveries/door-2x2/scaffold/README.md)
 
 - [Direct comparison with a public door](docs/DOOR_COMPARISON.md) and [reload tests](docs/RELOAD.md)
 - [Logic synthesis](docs/LOGIC.md) with `./redlab logic-study .runs/logic`
@@ -59,4 +72,4 @@ Each run consumes up to the configured evaluation and wall-clock budgets, checki
 
 The check script exercises the release tests, Clippy, formatting, record validation, deterministic restart, and door study. Pass `--live` to also run the primary Minecraft cases in fresh worlds. The separate door probes include an expected failure, documented above.
 
-This build covers a finite horizontal extender space and a seeded 2×2 optimization problem. Larger door synthesis, broad autonomous campaigns, measured sustained performance, automatic revalidation across reloads and a verified current record comparison remain open. Run the CLI locally to start a bounded experiment. No data is published.
+The bounded generators cover extenders, logic and two-column doors. The 3×3 synthesis, broad autonomous campaigns, sustained performance measurements and a verified current record comparison remain open. Runs are local. No experiment submits results to a leaderboard.

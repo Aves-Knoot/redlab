@@ -1,0 +1,1346 @@
+[
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "screened",
+    "ticks": [
+      3,
+      1
+    ]
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": true,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 1
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 2
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 3
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 8,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 9,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 10,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 11,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 12,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 13,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 14,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 4
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 0,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 1,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 2,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 3,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 4,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 5,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 6,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  },
+  {
+    "layout": 7,
+    "route": {
+      "delay": null,
+      "drop_left": true,
+      "drop_right": false,
+      "lever": 5
+    },
+    "status": "failed_checks"
+  }
+]

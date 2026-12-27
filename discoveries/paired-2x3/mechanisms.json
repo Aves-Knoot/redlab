@@ -1,0 +1,866 @@
+[
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Stone",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Stone",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Stone",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Stone",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 2
+        },
+        {
+          "payload": [
+            "Slime",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 2
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 7
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 7
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 5
+        },
+        {
+          "payload": [
+            "Honey",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 5
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 5
+        },
+        {
+          "payload": [
+            "Slime",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 5
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 3
+        },
+        {
+          "payload": [
+            "Slime",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 3
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 6
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 6
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 6
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 6
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 3
+        },
+        {
+          "payload": [
+            "Honey",
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 3
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 6
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 6
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 6
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 6
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Stone",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 7
+        },
+        {
+          "payload": [
+            "Stone",
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 7
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 2
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 2
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": true,
+        "mask": 4
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 2
+      },
+      {
+        "side": 0,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 2
+      },
+      {
+        "side": 1,
+        "row": 2,
+        "extending": false,
+        "mask": 4
+      }
+    ]
+  ]
+]

@@ -12,3 +12,5 @@ The [official release metadata](https://piston-meta.mojang.com/v1/packages/8a56e
 The [solver experiment](docs/SOLVERS.md) has a separate lockfile and [notices](research/solvers/licenses/). The [Carpet assessment](docs/RECORDS.md) covers v26.4.1 (MIT) without integration. The [evaluation of secondary projects](docs/SEARCH.md) documents why their sources remain separate.
 
 The door study and research controls adapt the opposed-piston topology of [Schem-at's Nucleation 2×2 benchmark](https://github.com/Schem-at/Nucleation/blob/0454f251749661b679aa2c515d502dea580cdd4d/crates/nucleation/examples/gen_benchmark_schematics/mechanical.rs). The [MIT notice](fixtures/nucleation/LICENSE) applies to that source. No upstream world downloads were bundled.
+
+[Redstonepedia](https://github.com/vjeux/redstonepedia/tree/f0f452eba450a2b64aa259b4f1cf39c0595ecc0a) provides two imported 3×3 source layouts and their converted forms under the [MIT license](records/redstonepedia/LICENSE). See [revision, authors and measurement rules](docs/REDSTONEPEDIA.md) and the [file manifest](records/redstonepedia/manifest.json).
