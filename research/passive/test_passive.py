@@ -783,6 +783,8 @@ class Passive(unittest.TestCase):
                 row["java"]["sensor_activations"], [] if wool else [3, 123]
             )
             self.assertEqual(row["java"]["events"], len(tr["entries"]))
-            for e in row["java"]["endpoints"]:
-                self.assertEqual(e["closed_grid"], wool)
+            # closed_grid covers the outside switch too. It is on at the first
+            # endpoint, even if wool kept the entire door layer unchanged.
+            for i, e in enumerate(row["java"]["endpoints"]):
+                self.assertEqual(e["closed_grid"], wool and i == 1)
                 self.assertEqual(e["clear"], [] if wool else [[1, 5]])
