@@ -14,6 +14,7 @@ sys.path.insert(0, str(HERE.parent / "drives"))
 import single  # noqa: E402
 import linked  # noqa: E402
 import opposed  # noqa: E402
+import handoff  # noqa: E402
 from rig import c, ORIGINS, BINARY, monitor, require, PANEL, RING  # noqa: E402
 
 sys.path.insert(0, str(HERE.parent / "through"))
@@ -146,6 +147,9 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode in ("handoff", "six", "trim"):
+        yield from handoff.cases(lever, mode != "handoff", mode == "trim")
+        return
     if mode == "paired":
         for f, frames in cases("single"):
             yield single.pair(f, frames, 1)
@@ -185,6 +189,11 @@ def observe(mode):
     ]:
         require(s.count(old) == 1, "monitor drift")
         s = s.replace(old, new)
+    if mode in ("handoff", "six", "trim"):
+        s = s.replace(
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+            "origin.offset(1,3,-3),origin.offset(3,5,3)",
+        )
     return s
 
 
@@ -199,8 +208,8 @@ def score(f, frames, tr):
     require(sorted(tr["initial"]) == f["blocks"], "setup")
     grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
     initial = grid.copy()
-    split = f["size"] == [6, 9, 2]
-    plane = int(split)
+    split = f["size"][:2] == [6, 9]
+    plane = int(split and f["size"][2] == 2)
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
     late = []
@@ -361,7 +370,18 @@ def main():
     parser.add_argument("out", type=Path)
     parser.add_argument(
         "--mode",
-        choices=["live", "bank", "opposed", "linked", "single", "through", "paired"],
+        choices=[
+            "live",
+            "bank",
+            "opposed",
+            "linked",
+            "single",
+            "through",
+            "paired",
+            "handoff",
+            "six",
+            "trim",
+        ],
         default="live",
     )
     g = parser.add_mutually_exclusive_group()

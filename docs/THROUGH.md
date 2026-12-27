@@ -1,5 +1,7 @@
 # Opposed stacks with one remaining rear switch
 
+The [fixed-piston follow-up](HANDOFF.md) eliminates the rear lever by changing the storage mechanism.
+
 **Both double extenders and their storage pistons run in one layer.** This [simulation](../research/through/report.json) moves six stone panels. Reinstalling the other three panels and the three right-side pistons requires one rear switch on stone. That assembly opens and resets all nine panels in Tickwright. Both versions require externally timed lever uses. Neither has a single-input controller.
 
 | Rig | Swept dimensions in world X, Y, Z | Occupied closed, including head | In-plane switches | Rear switches | Uses per cycle | Tickwright cycles |

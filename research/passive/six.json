@@ -1,0 +1,74 @@
+{
+  "six_0_10": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      171,
+      465,
+      759
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  },
+  "six_0_12": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      205,
+      557,
+      909
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  },
+  "six_0_8": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      137,
+      373,
+      609
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  },
+  "six_1_10": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      171,
+      465,
+      759
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  },
+  "six_1_12": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      205,
+      557,
+      909
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  },
+  "six_1_8": {
+    "events": 20823,
+    "late": [],
+    "opens": [
+      137,
+      373,
+      609
+    ],
+    "stages": 6,
+    "uses": 150,
+    "writes": 1203
+  }
+}

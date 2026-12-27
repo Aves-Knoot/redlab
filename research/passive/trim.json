@@ -1,0 +1,74 @@
+{
+  "trim_0_10": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      161,
+      435,
+      709
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  },
+  "trim_0_12": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      193,
+      521,
+      849
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  },
+  "trim_0_8": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      129,
+      349,
+      569
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  },
+  "trim_1_10": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      161,
+      435,
+      709
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  },
+  "trim_1_12": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      193,
+      521,
+      849
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  },
+  "trim_1_8": {
+    "events": 19557,
+    "late": [],
+    "opens": [
+      129,
+      349,
+      569
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 1131
+  }
+}

@@ -91,3 +91,7 @@ The [cart experiments](docs/CART_RETURN.md) produced two geometries with automat
 ## 2026-12-27 UTC · One layer and the remaining bank
 
 The [exchange](docs/SINGLE.md) now operates in an 8×7×1 test rig with six scripted levers. A five-lever version uses two layers. In the [opposed mechanism](docs/THROUGH.md), timing the upper stack leaves one rear switch for the three right panels. The 54-cell subsystem omits those panels. Java 26.3 and Tickwright agreed across 32 new trials, 96 cycles including 12 partial-door cycles, 1,008 settled checks and 624,444 ordered events. Four archived captures replayed. These experiments still require a controller and ordinary construction tests.
+
+## 2026-12-27 UTC · Full panel movement in 54 cells
+
+The [fixed-piston handoff](docs/HANDOFF.md) puts all nine panels, a twelve-stone open frame, the test levers, supports and all observed block motion inside a 6×9×1 box. The route search connected 12 milestones in 33,344 simulated transitions. Physical tests separately used nine levers, six levers, then six with two pulses removed. Each schedule passed 18 Java cycles. All 368,280 ordered events and piston power masks matched Tickwright across the three captures. The shortest input list takes 46 clicks. Holding any one of its predecessor's six levers fixed failed in simulation. Seven cells remained untouched by the shorter schedule. Fit a reusable single-input controller and establish construction and reliability before comparing records.

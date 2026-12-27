@@ -104,3 +104,76 @@ class Passive(unittest.TestCase):
             r = v.through_tests().score(f, frames, tr)
             self.assertEqual(r["opens"], [180, 468, 756])
             self.assertEqual(r["uses"], 174 if index % 2 else 162)
+
+    def test_handoff(self):
+        for mode, count, clicks, tick in [
+            ("handoff", 9, 56, 153),
+            ("six", 6, 50, 137),
+            ("trim", 6, 46, 129),
+        ]:
+            f, frames, tr = self.load(mode)
+            self.assertEqual(f["size"], [6, 9, 1])
+            self.assertEqual(len({tuple(s["pos"]) for s in f["stimuli"]}), count)
+            self.assertEqual(v.score(f, frames, tr)["uses"], 3 * clicks)
+            self.assertEqual(frames[0][0], tick)
+            self.assertEqual(frames[1][2], {tuple(p[:3]): p[3] for p in f["blocks"]})
+            self.assertIn("origin.offset(1,3,-3),origin.offset(3,5,3)", v.observe(mode))
+            index = next(i for i, e in enumerate(tr["entries"]) if e["tick"] > tick)
+            tr["entries"].insert(
+                index, dict(tick=tick, kind="set", pos=[0, 4, 0], state=v.AIR)
+            )
+            with self.assertRaisesRegex(ValueError, "stage 15 differs"):
+                v.score(f, frames, tr)
+
+    def test_handoff_routes(self):
+        import tempfile
+        import handoff_search
+        from pathlib import Path
+
+        with tempfile.TemporaryDirectory() as tmp:
+            d, routes, result = handoff_search.recover(Path(tmp))
+            self.assertEqual(result, dict(status="matched", completed=105, checked=36))
+            self.assertEqual(sum(r["evaluations"] for r in routes), 33344)
+            self.assertEqual(len(d["ports"]), 9)
+            self.assertEqual(d["bounds"], [6, 9])
+            self.assertEqual(len(d["levers"]), 9)
+            self.assertEqual(d["states"][0], d["states"][-1])
+
+    def test_pruning(self):
+        import prune
+
+        result = prune.run()
+        self.assertEqual(result["remaining_clicks"], 46)
+        self.assertEqual(len(result["omissions"]), 6)
+        self.assertTrue(
+            all(
+                x["status"] == "mismatch" and x["stage"] == 18
+                for x in result["omissions"].values()
+            )
+        )
+        self.assertEqual([len(r["options"]) for r in result["rounds"]], [33, 32, 32])
+        self.assertEqual([r["passed"] for r in result["rounds"]], [[1, 9], [8], []])
+        self.assertTrue(
+            all(
+                x["status"] in ("mismatch", "matched")
+                for r in result["rounds"]
+                for x in r["results"]
+            )
+        )
+
+    def test_handoff_sweep(self):
+        from itertools import product
+
+        for i in range(6):
+            f, _, tr = self.load("trim", i)
+            visited = {tuple(p[:3]) for p in f["blocks"]} | {
+                tuple(e["pos"]) for e in tr["entries"] if e["kind"] == "set"
+            }
+            gaps = set(product(range(6), range(9), [0])) - visited
+            self.assertEqual(
+                gaps,
+                {
+                    (x, y, 0)
+                    for x, y in [(0, 1), (3, 0), (3, 7), (4, 7), (4, 8), (5, 0), (5, 8)]
+                },
+            )

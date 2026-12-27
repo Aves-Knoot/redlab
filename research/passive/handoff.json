@@ -1,0 +1,74 @@
+{
+  "handoff_0_10": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      191,
+      527,
+      863
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  },
+  "handoff_0_12": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      229,
+      631,
+      1033
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  },
+  "handoff_0_8": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      153,
+      423,
+      693
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  },
+  "handoff_1_10": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      191,
+      527,
+      863
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  },
+  "handoff_1_12": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      229,
+      631,
+      1033
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  },
+  "handoff_1_8": {
+    "events": 21000,
+    "late": [],
+    "opens": [
+      153,
+      423,
+      693
+    ],
+    "stages": 6,
+    "uses": 168,
+    "writes": 1203
+  }
+}

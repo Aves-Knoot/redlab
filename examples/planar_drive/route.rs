@@ -20,8 +20,8 @@ pub(super) struct Request {
 type Action = Vec<(Point, char)>;
 type Path = Vec<(Action, u32)>;
 
-fn fingerprint(w: &Level) -> [u32; 49] {
-    std::array::from_fn(|i| w.get(pos([(i % 7) as i32, (i / 7) as i32])).0)
+fn fingerprint(w: &Level, width: usize) -> [u32; 54] {
+    std::array::from_fn(|i| w.get(pos([(i % width) as i32, (i / width) as i32])).0)
 }
 fn stable(w: &Level) -> bool {
     w.pending_block_ticks().is_empty() && w.non_air().all(|(_, s)| w.kind(s) != Kind::MovingPiston)
@@ -29,20 +29,20 @@ fn stable(w: &Level) -> bool {
 fn correct(w: &Level, goal: &Grid) -> bool {
     stable(w) && w.non_air().count() == goal.len() && goal.iter().all(|(&p, &s)| w.get(pos(p)) == s)
 }
-fn apply(w: &mut Level, actions: &Action, dur: u32, pulse: u32) -> Result<()> {
+fn apply(w: &mut Level, actions: &Action, dur: u32, t: &Trial) -> Result<()> {
     for &(p, op) in actions {
         ensure!(matches!(op, '+' | '-' | '!'), "unknown operation");
         switch(w, p, op != '-')?;
     }
     for tick in 0..dur {
-        if tick == pulse {
+        if tick == t.pulse {
             for &(p, op) in actions {
                 if op == '!' {
                     switch(w, p, false)?
                 }
             }
         }
-        advance(w, Some([7, 7]))?;
+        advance(w, t.bounds)?;
         ensure!(w.unsupported.is_none(), "unsupported");
     }
     Ok(())
@@ -100,7 +100,7 @@ pub(super) fn find(
             && r.controls.len() <= 10
             && r.short.len() <= 8
             && r.short.iter().all(|n| *n > 0 && *n < t.delay)
-            && t.bounds == Some([7, 7]),
+            && matches!(t.bounds, Some([7, 7] | [6, 9] | [9, 6])),
         "bad route bounds"
     );
     ensure!(
@@ -126,7 +126,7 @@ pub(super) fn find(
     if !correct(&w, &grids[r.from]) {
         return Ok(json!({"status":"unstable"}));
     }
-    apply(&mut w, &r.prefix, 0, t.pulse)?;
+    apply(&mut w, &r.prefix, 0, t)?;
     let mut queue = VecDeque::from([(w, Path::new())]);
     let mut visited = HashSet::new();
     let mut evaluations = 0;
@@ -142,7 +142,7 @@ pub(super) fn find(
         for (changes, duration) in actions(&w, r, t.delay) {
             let mut next = w.clone();
             evaluations += 1;
-            if apply(&mut next, &changes, duration, t.pulse).is_err() {
+            if apply(&mut next, &changes, duration, t).is_err() {
                 if let Some(reason) = next.unsupported {
                     bail!("unsupported {reason}");
                 }
@@ -177,7 +177,10 @@ pub(super) fn find(
             if !settled && duration >= t.delay {
                 continue;
             }
-            let key = (fingerprint(&next), if settled { 0 } else { duration });
+            let key = (
+                fingerprint(&next, t.bounds.unwrap()[0] as usize),
+                if settled { 0 } else { duration },
+            );
             if visited.insert(key) {
                 queue.push_back((next, path))
             }
