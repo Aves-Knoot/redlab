@@ -1,0 +1,213 @@
+{
+  "classification": "Redstonepedia satwire-63b-49-49b recovery only",
+  "slots": [
+    [
+      4,
+      8,
+      0
+    ],
+    [
+      5,
+      8,
+      0
+    ]
+  ],
+  "palette": {
+    "air": null,
+    "solid": "minecraft:smooth_stone",
+    "power": "minecraft:redstone_block",
+    "e1-": "minecraft:repeater[delay=1,facing=east,locked=false,powered=false]",
+    "e1+": "minecraft:repeater[delay=1,facing=east,locked=false,powered=true]",
+    "e2-": "minecraft:repeater[delay=2,facing=east,locked=false,powered=false]",
+    "e2+": "minecraft:repeater[delay=2,facing=east,locked=false,powered=true]",
+    "e3-": "minecraft:repeater[delay=3,facing=east,locked=false,powered=false]",
+    "e3+": "minecraft:repeater[delay=3,facing=east,locked=false,powered=true]",
+    "e4-": "minecraft:repeater[delay=4,facing=east,locked=false,powered=false]",
+    "e4+": "minecraft:repeater[delay=4,facing=east,locked=false,powered=true]",
+    "w1-": "minecraft:repeater[delay=1,facing=west,locked=false,powered=false]",
+    "w1+": "minecraft:repeater[delay=1,facing=west,locked=false,powered=true]",
+    "w2-": "minecraft:repeater[delay=2,facing=west,locked=false,powered=false]",
+    "w2+": "minecraft:repeater[delay=2,facing=west,locked=false,powered=true]",
+    "w3-": "minecraft:repeater[delay=3,facing=west,locked=false,powered=false]",
+    "w3+": "minecraft:repeater[delay=3,facing=west,locked=false,powered=true]",
+    "w4-": "minecraft:repeater[delay=4,facing=west,locked=false,powered=false]",
+    "w4+": "minecraft:repeater[delay=4,facing=west,locked=false,powered=true]"
+  },
+  "pinned": {
+    "setup": true,
+    "endpoints": true,
+    "power_misses": 0,
+    "first_miss": null,
+    "same_order": true
+  },
+  "searches": [
+    {
+      "erased": 1,
+      "tested": 19,
+      "unchanged_setup": 6,
+      "power_match": 1,
+      "one_cycle_survivors": [
+        [
+          "e4+"
+        ]
+      ],
+      "three_cycles": [
+        {
+          "assignment": [
+            "e4+"
+          ],
+          "exact_source": true,
+          "setup": true,
+          "endpoints": true,
+          "power_misses": 0,
+          "first_miss": null,
+          "same_order": true
+        }
+      ],
+      "erased_control": {
+        "assignment": [
+          "air"
+        ],
+        "setup": false,
+        "endpoints": false,
+        "power_misses": 24,
+        "first_miss": 0,
+        "same_order": false
+      }
+    },
+    {
+      "erased": 2,
+      "tested": 361,
+      "unchanged_setup": 99,
+      "power_match": 4,
+      "one_cycle_survivors": [
+        [
+          "e1+",
+          "e4+"
+        ],
+        [
+          "e2+",
+          "e3+"
+        ],
+        [
+          "e3+",
+          "e2+"
+        ],
+        [
+          "e4+",
+          "e1+"
+        ]
+      ],
+      "three_cycles": [
+        {
+          "assignment": [
+            "e1+",
+            "e4+"
+          ],
+          "exact_source": false,
+          "setup": true,
+          "endpoints": true,
+          "power_misses": 0,
+          "first_miss": null,
+          "same_order": false
+        },
+        {
+          "assignment": [
+            "e2+",
+            "e3+"
+          ],
+          "exact_source": false,
+          "setup": true,
+          "endpoints": true,
+          "power_misses": 0,
+          "first_miss": null,
+          "same_order": false
+        },
+        {
+          "assignment": [
+            "e3+",
+            "e2+"
+          ],
+          "exact_source": false,
+          "setup": true,
+          "endpoints": true,
+          "power_misses": 0,
+          "first_miss": null,
+          "same_order": false
+        },
+        {
+          "assignment": [
+            "e4+",
+            "e1+"
+          ],
+          "exact_source": true,
+          "setup": true,
+          "endpoints": true,
+          "power_misses": 0,
+          "first_miss": null,
+          "same_order": true
+        }
+      ],
+      "erased_control": {
+        "assignment": [
+          "air",
+          "air"
+        ],
+        "setup": false,
+        "endpoints": false,
+        "power_misses": 24,
+        "first_miss": 0,
+        "same_order": false
+      }
+    }
+  ],
+  "all_offsets": [
+    {
+      "assignment": [
+        "e1+",
+        "e4+"
+      ],
+      "matched": 32,
+      "same_order": 0,
+      "failures": []
+    },
+    {
+      "assignment": [
+        "e2+",
+        "e3+"
+      ],
+      "matched": 32,
+      "same_order": 0,
+      "failures": []
+    },
+    {
+      "assignment": [
+        "e3+",
+        "e2+"
+      ],
+      "matched": 32,
+      "same_order": 0,
+      "failures": []
+    },
+    {
+      "assignment": [
+        "e4+",
+        "e1+"
+      ],
+      "matched": 32,
+      "same_order": 32,
+      "failures": []
+    }
+  ],
+  "delay_counterexample": {
+    "assignment": [
+      "e3+",
+      "e1+"
+    ],
+    "setup": true,
+    "endpoints": false,
+    "power_misses": 23,
+    "first_miss": 8,
+    "same_order": false
+  }
+}

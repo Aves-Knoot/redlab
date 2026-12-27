@@ -123,3 +123,29 @@ cmp research/three/power.json .runs/ports/power.json
 ./redlab validate .runs/ports/swapped.json .runs/ports/swapped.protocol.json .runs/ports-swapped --matrix
 ./redlab verify .runs/ports/settled.json .runs/ports/settled.protocol.json .runs/ports-java --matrix
 ```
+
+## Recover erased wiring in the imported 63 control
+
+**Four delay pairs reproduce the captured piston-power history. Only the original pair reproduces the complete ordered event stream.** This controlled experiment uses Redstonepedia's [satwire-63b-49-49b](../records/redstonepedia/63/source.txt), based on the pockets-63b-50 mechanism. The [manifest](../records/redstonepedia/manifest.json) and [MIT license](../records/redstonepedia/LICENSE) apply. All results count as work on imported designs. No volume or speed improvement is claimed.
+
+The [recovery program](../research/three/recover.py) first replayed the unedited design against the [archived Java control](../evidence/controls.zip). Its initial state, all 103 power frames and all ordered events agreed at the first offset. Then it removed the cell at (4,8,0) from the initial grid. A second experiment erased both (4,8,0) and (5,8,0). In each missing cell the search tested air, smooth stone, a redstone block, or an unlocked repeater facing east or west, delay 1–4, initially powered or unpowered. One fixed configuration had to handle both polarities.
+
+| Erased positions | Assignments | Unchanged setup | Matched every power frame and both endpoints |
+| --- | ---: | ---: | ---: |
+| (4,8,0) | 19 | 6 | 1 |
+| Both | 361 | 99 | 4 |
+
+The procedure used the [control protocol](CONTROLS.md) with a one-tick raw setup. Each candidate ran in Tickwright for one 34-tick cycle with the captured lever flips at ticks 1 and 18. At every tick from rest through tick 34, require equality of the complete list of stationary piston locations and directional power masks. A moving piston omitted from the list differs from an idle unpowered piston. Require an unchanged settled starting grid, nine air cells and 12 matching frame cells at tick 17, then exact whole-grid block-state reset at tick 34. The measured target is the original Java history. Candidate filtering does not use the original states of the removed cells.
+
+The [result](../research/three/recovery.json) recovered the original powered east-facing delay-4 repeater in the one-cell task. Removing both admitted four powered east-facing pairs with delays (1,4), (2,3), (3,2) and (4,1), ordered by increasing x. Each passed the same endpoint and mask checks across three cycles in all 32 original locations. Only (4,1) also reproduced the source's ordered events at all 32. The three alternatives changed intermediate repeater behavior. With (3,1) the first mask disagreement came at tick 8, 23 of 35 frames diverged and the endpoint contract failed. Leaving both positions empty failed at rest.
+
+This finite search compares Rust simulations against Java observations of the original. It performs no new Java run for the edits. The conclusion concerns only this palette, these cells, the archived initialization, positions, orientation and cadence. The successful powered states still require separate construction checks. An exact power match is useful for recovering interfaces, while full order is a stronger test of exact replication.
+
+Run from the repository root with Python 3.12+ and the existing Rust toolchain. The output directory must be fresh. The first capture and hash restoration use local evidence, and the Rust adapter runs a single process per batch. A single-worker run on this Mac took 50.22 seconds wall time including all locations, trace parsing and disk I/O. The output also contains the scores of every tested assignment.
+
+```sh
+cargo build --release --locked -j 1 --example control_trace
+python3 -B -m unittest discover -s research/three -p test_recover.py
+python3 -B research/three/recover.py .runs/restore63
+cmp research/three/recovery.json .runs/restore63/recovery.json
+```
