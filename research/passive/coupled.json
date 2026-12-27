@@ -1,0 +1,146 @@
+{
+  "coupled_0_10_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      86,
+      219,
+      352
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_0_10_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      100,
+      261,
+      422
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_0_14_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      98,
+      251,
+      404
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_0_14_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      112,
+      293,
+      474
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_0_8_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      80,
+      203,
+      326
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_0_8_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      94,
+      245,
+      396
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_10_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      86,
+      219,
+      352
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_10_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      100,
+      261,
+      422
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_14_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      98,
+      251,
+      404
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_14_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      112,
+      293,
+      474
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_8_10": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      80,
+      203,
+      326
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  },
+  "coupled_1_8_24": {
+    "events": 30678,
+    "late": [],
+    "opens": [
+      94,
+      245,
+      396
+    ],
+    "stages": 6,
+    "uses": 102,
+    "writes": 1743
+  }
+}

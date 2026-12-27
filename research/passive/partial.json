@@ -1,0 +1,218 @@
+{
+  "partial_0_F_6_11_1": {
+    "events_equal": true,
+    "idle120": false,
+    "idle240": false,
+    "java": {
+      "at120": 2,
+      "at240": 0,
+      "escaped": false,
+      "events": 9256,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 3,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 0,
+      "escaped": false,
+      "events": 9256,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 3,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_0_H_5_11_1": {
+    "events_equal": true,
+    "idle120": true,
+    "idle240": true,
+    "java": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 591,
+      "full_ticks": [],
+      "last_write": 45,
+      "peak": 2,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 591,
+      "full_ticks": [],
+      "last_write": 45,
+      "peak": 2,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_0_K_0_0_0": {
+    "events_equal": true,
+    "idle120": true,
+    "idle240": true,
+    "java": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 654,
+      "full_ticks": [],
+      "last_write": 8,
+      "peak": 2,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 654,
+      "full_ticks": [],
+      "last_write": 8,
+      "peak": 2,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_0_K_0_6_0": {
+    "events_equal": true,
+    "idle120": false,
+    "idle240": false,
+    "java": {
+      "at120": 4,
+      "at240": 2,
+      "escaped": false,
+      "events": 12488,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 5,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 4,
+      "at240": 2,
+      "escaped": false,
+      "events": 12488,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 5,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_1_F_6_11_1": {
+    "events_equal": true,
+    "idle120": false,
+    "idle240": false,
+    "java": {
+      "at120": 2,
+      "at240": 0,
+      "escaped": false,
+      "events": 9256,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 3,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 0,
+      "escaped": false,
+      "events": 9256,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 3,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_1_H_5_11_1": {
+    "events_equal": true,
+    "idle120": true,
+    "idle240": true,
+    "java": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 591,
+      "full_ticks": [],
+      "last_write": 45,
+      "peak": 2,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 591,
+      "full_ticks": [],
+      "last_write": 45,
+      "peak": 2,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_1_K_0_0_0": {
+    "events_equal": true,
+    "idle120": true,
+    "idle240": true,
+    "java": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 654,
+      "full_ticks": [],
+      "last_write": 8,
+      "peak": 2,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 2,
+      "at240": 2,
+      "escaped": false,
+      "events": 654,
+      "full_ticks": [],
+      "last_write": 8,
+      "peak": 2,
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "partial_1_K_0_6_0": {
+    "events_equal": true,
+    "idle120": false,
+    "idle240": false,
+    "java": {
+      "at120": 4,
+      "at240": 2,
+      "escaped": false,
+      "events": 12488,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 5,
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "at120": 4,
+      "at240": 2,
+      "escaped": false,
+      "events": 12488,
+      "full_ticks": [],
+      "last_write": 240,
+      "peak": 5,
+      "setup": true
+    },
+    "walkable_ticks": []
+  }
+}

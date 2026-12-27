@@ -15,6 +15,8 @@ import single  # noqa: E402
 import linked  # noqa: E402
 import opposed  # noqa: E402
 import handoff  # noqa: E402
+import edge  # noqa: E402
+import coupled  # noqa: E402
 from rig import c, ORIGINS, BINARY, monitor, require, PANEL, RING  # noqa: E402
 
 sys.path.insert(0, str(HERE.parent / "through"))
@@ -147,6 +149,17 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "partial":
+        import partial
+
+        yield from partial.cases(lever)
+        return
+    if mode == "coupled":
+        yield from coupled.cases(lever)
+        return
+    if mode == "edge":
+        yield from edge.cases(lever)
+        return
     if mode in ("handoff", "six", "trim"):
         yield from handoff.cases(lever, mode != "handoff", mode == "trim")
         return
@@ -189,7 +202,7 @@ def observe(mode):
     ]:
         require(s.count(old) == 1, "monitor drift")
         s = s.replace(old, new)
-    if mode in ("handoff", "six", "trim"):
+    if mode in ("handoff", "six", "trim", "edge", "coupled", "partial"):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
@@ -306,6 +319,11 @@ def analyze(root, mode):
             and not any(probe["entities"]),
             "invalid setup",
         )
+        if mode == "partial":
+            import partial
+
+            report[f["name"]] = partial.compare(f, java, sim)
+            continue
         require(
             java["entries"] == sim["entries"] and probe["powers"] == sim["powers"],
             "ordered trace or power mismatch",
@@ -381,6 +399,9 @@ def main():
             "handoff",
             "six",
             "trim",
+            "edge",
+            "coupled",
+            "partial",
         ],
         default="live",
     )
@@ -406,7 +427,12 @@ def main():
     c.dump(root / "report.json", report)
     if args.archive:
         save(root, args.mode, args.archive, report)
-    print(len(report), "cases,", sum(r["events"] for r in report.values()), "events")
+    print(
+        len(report),
+        "cases,",
+        sum(r.get("java", r)["events"] for r in report.values()),
+        "events",
+    )
 
 
 if __name__ == "__main__":

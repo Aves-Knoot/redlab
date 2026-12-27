@@ -1,5 +1,7 @@
 # All nine panels and their test levers in 54 cells
 
+The [three-switch follow-up](COUPLED.md) replaces half the levers and tests one-input configurations.
+
 **A 6×9×1 rig opens and closes a three-by-three stone panel with six levers.** Its controller is still an external script. The shortest tested input list takes 46 empty-hand lever interactions for one open and close cycle. The [record rules](THREE_RECORDS.md) call for one device and one interaction per transition. A functioning one-input door of this size remains an open problem.
 
 [Fixtures and schedules](../research/passive/handoff.py) · [Route search](../research/passive/handoff_search.py) · [Java verifier](../research/passive/verify.py)

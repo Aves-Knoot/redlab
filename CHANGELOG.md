@@ -28,3 +28,5 @@
 - Compared both imported 3×3 designs in a hallway and measured the one-cart relay's failure to reset.
 - Added bounded lever sequence search and repeated Java checks of two-layer 7×7 and 6×9 mechanisms.
 - Preserved all 40 cart discrepancies and the reusable impulse and clear incline cases.
+- Fit all nine panels in a 54-cell test box, then replaced six of the nine handoff levers using observers, a note block, repeaters and timed changes to three remaining levers.
+- Added bounded tick-by-tick search and a 2,200-case single-input screen. Kept partial openings separate from operating doors.

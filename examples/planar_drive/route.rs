@@ -1,5 +1,7 @@
 //! Bounded rewiring experiment. Replace the commands between specified checkpoints.
 //! Deduplication is a heuristic. Always replay accepted paths from the original start.
+#[path = "route/clocked.rs"]
+mod clocked;
 use super::*;
 use std::collections::{HashSet, VecDeque};
 
@@ -16,6 +18,8 @@ pub(super) struct Request {
     prefix: Vec<(Point, char)>,
     #[serde(default)]
     short: Vec<u32>,
+    #[serde(default)]
+    clocked: Option<u32>,
 }
 type Action = Vec<(Point, char)>;
 type Path = Vec<(Action, u32)>;
@@ -125,6 +129,9 @@ pub(super) fn find(
     ensure!(w.unsupported.is_none(), "{:?}", w.unsupported);
     if !correct(&w, &grids[r.from]) {
         return Ok(json!({"status":"unstable"}));
+    }
+    if let Some(horizon) = r.clocked {
+        return clocked::search(w, &grids[r.to], r, t, horizon);
     }
     apply(&mut w, &r.prefix, 0, t)?;
     let mut queue = VecDeque::from([(w, Path::new())]);

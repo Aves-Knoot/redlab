@@ -177,3 +177,99 @@ class Passive(unittest.TestCase):
                     for x, y in [(0, 1), (3, 0), (3, 7), (4, 7), (4, 8), (5, 0), (5, 8)]
                 },
             )
+
+    def test_passive_side_trigger(self):
+        for i in (0, 2, 4):
+            f, frames, tr = self.load("edge", i)
+            self.assertEqual(v.score(f, frames, tr)["uses"], 126)
+            self.assertNotIn([5, 2, 0], [e["pos"] for e in f["stimuli"]])
+            self.assertTrue(
+                any(
+                    e["kind"] == "set"
+                    and e["pos"] == [5, 2, 0]
+                    and "powered=true" in e["state"]
+                    for e in tr["entries"]
+                )
+            )
+
+    def test_combined(self):
+        from itertools import product
+
+        for i in (0, 11):
+            f, frames, tr = self.load("coupled", i)
+            self.assertEqual(v.score(f, frames, tr)["uses"], 102)
+            self.assertEqual(len(f["blocks"]), 45)
+            self.assertEqual(
+                {tuple(e["pos"]) for e in f["stimuli"]},
+                {(0, 7, 0), (5, 6, 0), (4, 0, 0)},
+            )
+            swept = {tuple(p[:3]) for p in f["blocks"]} | {
+                tuple(e["pos"]) for e in tr["entries"] if e["kind"] == "set"
+            }
+            self.assertEqual(set(product(range(6), range(9), [0])) - swept, {(5, 0, 0)})
+            self.assertEqual(
+                f["blocks"], sorted([*p, b] for p, b in frames[-1][-1].items())
+            )
+
+    def test_lower_search(self):
+        import coupled_search as s
+        import tempfile
+        from pathlib import Path
+
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "lower"
+            s.run(out)
+            self.assertEqual(
+                v.c.read(out / "report.json"), v.c.read(v.HERE / "coupled_search.json")
+            )
+
+    def test_clocked_bounds(self):
+        import coupled_search as s
+
+        for key, value in (("clocked", 101), ("controls", [[4, 0], [0, 7]])):
+            trial = s.clocked(False, 6)
+            trial["route"][key] = value
+            (result,) = s.batch([trial])
+            self.assertEqual(result["status"], "error")
+            self.assertIn("requires one lever", result["reason"])
+
+    def test_coupled_deletions(self):
+        import reduce_coupled as rc
+
+        result = v.c.read(v.HERE / "cuts.json")
+        self.assertEqual([list(e) for e in rc.fixture()], result["events"])
+        self.assertEqual(
+            result["rounds"][0]["counts"],
+            dict(mismatch_80=179, mismatch_123=21, escape=1),
+        )
+        self.assertEqual(rc.batch([rc.make(rc.fixture())])[0]["status"], "matched")
+        self.assertEqual([r["stage"] for r in result["omissions"].values()], [80] * 3)
+
+    def test_one_input(self):
+        import one_input as oi
+
+        result = v.c.read(v.HERE / "one_input.json")
+        self.assertEqual(result["counts"], dict(setup=1580, opening=620))
+        self.assertEqual(result["hits"], [])
+        fixtures = list(result["witnesses"].items())
+        rows = oi.batch([oi.trial(*e["case"]) for name, e in fixtures])
+        for (name, e), r in zip(fixtures, rows, strict=True):
+            self.assertEqual(r, e["result"])
+            stage, n = oi.grade(r)
+            self.assertEqual(name, f"{stage}_{e['case'][0]}_{n}")
+
+    def test_one_action_server_controls(self):
+        import partial
+
+        report = v.c.read(v.HERE / "partial.json")
+        for i in range(8):
+            f, _, tr = self.load("partial", i)
+            row = report[f["name"]]
+            self.assertEqual(partial.grade(f, tr), row["java"])
+            self.assertTrue(row["events_equal"] and row["masks_equal"])
+            self.assertEqual(row["java"], row["simulation"])
+            self.assertEqual(row["java"]["peak"], (3, 2, 5, 2)[i % 4])
+            self.assertFalse(row["java"]["full_ticks"])
+            self.assertFalse(row["walkable_ticks"])
+            self.assertEqual(row["idle240"], i % 2 == 1)
+            self.assertTrue(row["java"]["setup"])
