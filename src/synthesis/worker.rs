@@ -187,6 +187,15 @@ fn reference(s: &Schematic, g: &Gene, export: bool) -> Result<Row> {
             w.set_block(p, u, RAW);
         }
     }
+    // A raw state paste suppresses normal placement checks. A floating
+    // lever can still toggle a door for multiple cycles in this harness.
+    if initial
+        .iter()
+        .any(|&(p, st)| !blocks::placement::state_can_survive(&w, p, st))
+    {
+        row.status = "support";
+        return Ok(row);
+    }
     for &(p, _) in &initial {
         w.neighbor_changed(p, w.block(w.get(p)));
     }
@@ -330,6 +339,21 @@ pub fn serve() -> Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn a_floating_lever_is_rejected_before_cycle_scoring() -> Result<()> {
+        let f = load(Path::new("records/redstonepedia/63/layout.json"))?;
+        for mount in ["face=ceiling,facing=west", "face=wall,facing=west"] {
+            let g = Gene {
+                edits: vec![
+                    (7, 8, "minecraft:air".into()),
+                    (6, 8, format!("minecraft:lever[{mount},powered=true]")),
+                ],
+                ..Default::default()
+            };
+            assert_eq!(reference(&f, &g, true)?.status, "support");
+        }
+        Ok(())
+    }
     #[test]
     fn stable_timings_agree_with_captures() -> Result<()> {
         for (id, expect) in [("56", (36, 19)), ("63", (15, 15))] {
