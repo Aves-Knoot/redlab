@@ -1,0 +1,4336 @@
+{
+  "conflict": [
+    {
+      "stage": 6,
+      "base": [
+        5,
+        3
+      ],
+      "ports": [
+        {
+          "source": [
+            6,
+            4
+          ],
+          "target": [
+            5,
+            4
+          ],
+          "mode": "qc",
+          "others": [
+            [
+              6,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 12,
+      "base": [
+        6,
+        2
+      ],
+      "ports": [
+        {
+          "source": [
+            6,
+            4
+          ],
+          "target": [
+            6,
+            3
+          ],
+          "mode": "qc",
+          "others": [
+            [
+              6,
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "initial": true,
+      "pattern": "-.........+.",
+      "sources": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "initial": true,
+      "pattern": "......-..+..",
+      "sources": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "initial": false,
+      "pattern": "..!..+-...+-",
+      "sources": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "initial": false,
+      "pattern": "+-...!......",
+      "sources": [
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "initial": false,
+      "pattern": "......+-!...",
+      "sources": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "initial": true,
+      "pattern": ".-........+.",
+      "sources": [
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "initial": false,
+      "pattern": "..+-........",
+      "sources": [
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "initial": false,
+      "pattern": "....+.-..!..",
+      "sources": [
+        [
+          6,
+          6
+        ]
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "source": [
+        2,
+        0
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=up,short=false,type=sticky]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:air"
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              3,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        0,
+        1
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              0,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=east]",
+            "minecraft:sticky_piston[extended=true,facing=east]"
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=east,short=false,type=sticky]"
+          ],
+          [
+            [
+              2,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        0,
+        5
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              0,
+              3
+            ],
+            "minecraft:sticky_piston[extended=false,facing=east]",
+            "minecraft:sticky_piston[extended=true,facing=east]"
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            "minecraft:sticky_piston[extended=false,facing=east]",
+            "minecraft:sticky_piston[extended=true,facing=east]"
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=east,short=false,type=sticky]"
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=east,short=false,type=sticky]"
+          ],
+          [
+            [
+              2,
+              3,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ],
+          [
+            [
+              2,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        5,
+        6
+      ],
+      "result": {
+        "completed": 6,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=down,short=false,type=sticky]"
+          ],
+          [
+            [
+              4,
+              6
+            ],
+            "minecraft:sticky_piston[extended=false,facing=down]",
+            "minecraft:sticky_piston[extended=true,facing=down]"
+          ],
+          [
+            [
+              4,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 7,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        2,
+        6
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=down,short=false,type=sticky]"
+          ],
+          [
+            [
+              3,
+              6
+            ],
+            "minecraft:sticky_piston[extended=false,facing=down]",
+            "minecraft:sticky_piston[extended=true,facing=down]"
+          ],
+          [
+            [
+              3,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        4,
+        0
+      ],
+      "result": {
+        "completed": 2,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:stone",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 3,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        6,
+        0
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        7,
+        3
+      ],
+      "result": {
+        "completed": 6,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 7,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        6,
+        5
+      ],
+      "result": {
+        "completed": 1,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=west,short=false,type=sticky]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:sticky_piston[extended=true,facing=west]"
+          ],
+          [
+            [
+              4,
+              3,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 2,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        6,
+        4
+      ],
+      "result": {
+        "completed": 2,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 3,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        6,
+        6
+      ],
+      "result": {
+        "completed": 4,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              5,
+              4
+            ],
+            "minecraft:piston_head[facing=down,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              5,
+              5
+            ],
+            "minecraft:sticky_piston[extended=true,facing=down]",
+            "minecraft:sticky_piston[extended=false,facing=down]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 5,
+        "status": "mismatch"
+      }
+    }
+  ],
+  "kept": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+  ],
+  "initial_open": 13,
+  "compact_open": 8,
+  "timings": [
+    {
+      "stages": 18,
+      "delay": 4,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:moving_piston[facing=up,type=normal]"
+          ],
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            "air",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 1,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 4,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:moving_piston[facing=up,type=normal]"
+          ],
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            "air",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 1,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 5,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 5,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 6,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 6,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 7,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 7,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 8,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 8,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 9,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 9,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 10,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 10,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 11,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 11,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 12,
+      "pulse": 1,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 18,
+      "delay": 12,
+      "pulse": 2,
+      "result": {
+        "completed": 54,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 4,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:moving_piston[facing=up,type=normal]"
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 1,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 4,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:moving_piston[facing=up,type=normal]"
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 1,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 5,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=west,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 5,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=west,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 6,
+      "pulse": 1,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=west,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 6,
+      "pulse": 2,
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:moving_piston[facing=west,type=sticky]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 7,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 7,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 8,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 8,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 9,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 9,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 10,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 10,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 11,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 11,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 12,
+      "pulse": 1,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    },
+    {
+      "stages": 12,
+      "delay": 12,
+      "pulse": 2,
+      "result": {
+        "completed": 36,
+        "status": "matched"
+      }
+    }
+  ],
+  "merges": [
+    [
+      {
+        "remove": 1,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 3,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 4,
+        "result": {
+          "completed": 3,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 4,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 5,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 6,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 7,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 7,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 8,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 9,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 11,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 13,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 14,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 14,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 15,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 51,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 3,
+        "result": {
+          "completed": 48,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 4,
+        "result": {
+          "completed": 2,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 3,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 5,
+        "result": {
+          "completed": 48,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 5,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 6,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 6,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 7,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 9,
+        "result": {
+          "completed": 48,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 11,
+        "result": {
+          "completed": 48,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 12,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 13,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 13,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 14,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 48,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 4,
+        "result": {
+          "completed": 1,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 2,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 5,
+        "result": {
+          "completed": 45,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 4,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 5,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 5,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 6,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 9,
+        "result": {
+          "completed": 45,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 11,
+        "result": {
+          "completed": 45,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 11,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 12,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 12,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 13,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 45,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 4,
+        "result": {
+          "completed": 1,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 2,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 3,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 4,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 4,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 5,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 9,
+        "result": {
+          "completed": 42,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 11,
+        "result": {
+          "completed": 42,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 10,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 11,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 11,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 12,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 42,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 4,
+        "result": {
+          "completed": 1,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 2,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 3,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 4,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 4,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              "minecraft:sticky_piston[extended=true,facing=up]",
+              "minecraft:sticky_piston[extended=false,facing=up]"
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:piston_head[facing=up,short=false,type=sticky]",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 5,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 11,
+        "result": {
+          "completed": 39,
+          "status": "matched"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 9,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 10,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 10,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 11,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 39,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 4,
+        "result": {
+          "completed": 1,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 2,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 3,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 4,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 4,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              "minecraft:sticky_piston[extended=true,facing=up]",
+              "minecraft:sticky_piston[extended=false,facing=up]"
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:piston_head[facing=up,short=false,type=sticky]",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 5,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 8,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 9,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 9,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 10,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 16,
+        "result": {
+          "completed": 36,
+          "status": "matched"
+        }
+      }
+    ],
+    [
+      {
+        "remove": 4,
+        "result": {
+          "completed": 1,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                1,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 2,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 7,
+        "result": {
+          "completed": 3,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              "minecraft:sticky_piston[extended=false,facing=west]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              "minecraft:piston_head[facing=down,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              "minecraft:sticky_piston[extended=true,facing=down]",
+              "minecraft:sticky_piston[extended=false,facing=down]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 4,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 8,
+        "result": {
+          "completed": 4,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                4,
+                1
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              "minecraft:sticky_piston[extended=true,facing=up]",
+              "minecraft:sticky_piston[extended=false,facing=up]"
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              "minecraft:piston_head[facing=up,short=false,type=sticky]",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 5,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 14,
+        "result": {
+          "completed": 8,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                4,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ],
+            [
+              [
+                5,
+                4,
+                0
+              ],
+              "air",
+              "minecraft:stone"
+            ]
+          ],
+          "pending": 0,
+          "stage": 9,
+          "status": "mismatch"
+        }
+      },
+      {
+        "remove": 15,
+        "result": {
+          "completed": 9,
+          "cycle": 1,
+          "diff": [
+            [
+              [
+                3,
+                3
+              ],
+              "minecraft:stone",
+              "minecraft:air"
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              "minecraft:piston_head[facing=west,short=false,type=sticky]",
+              "minecraft:stone"
+            ],
+            [
+              [
+                6,
+                3
+              ],
+              "minecraft:sticky_piston[extended=true,facing=west]",
+              "minecraft:sticky_piston[extended=false,facing=west]"
+            ],
+            [
+              [
+                6,
+                5
+              ],
+              "minecraft:observer[facing=up,powered=true]",
+              "minecraft:observer[facing=up,powered=false]"
+            ]
+          ],
+          "pending": 0,
+          "stage": 10,
+          "status": "mismatch"
+        }
+      }
+    ]
+  ],
+  "substitutions": [
+    {
+      "source": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              2
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              2,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              2
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              2,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        0,
+        6
+      ],
+      "target": [
+        1,
+        6
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              2,
+              3,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ],
+          [
+            [
+              2,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        0,
+        6
+      ],
+      "target": [
+        0,
+        5
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              0,
+              4
+            ],
+            "minecraft:sticky_piston[extended=false,facing=east]",
+            "minecraft:sticky_piston[extended=true,facing=east]"
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=east,short=false,type=sticky]"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              2,
+              3,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ],
+          [
+            [
+              2,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        0
+      ],
+      "target": [
+        2,
+        0
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              1
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              3,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 1,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              0
+            ],
+            "minecraft:observer[facing=east,powered=false]",
+            "minecraft:observer[facing=east,powered=true]"
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            "minecraft:sticky_piston[extended=false,facing=up]",
+            "minecraft:sticky_piston[extended=true,facing=up]"
+          ],
+          [
+            [
+              5,
+              1,
+              0
+            ],
+            "air",
+            "minecraft:moving_piston[facing=up,type=sticky]"
+          ],
+          [
+            [
+              3,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 3,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              1
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "minecraft:observer[facing=west,powered=false]",
+            "minecraft:observer[facing=west,powered=true]"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            "minecraft:sticky_piston[extended=false,facing=west]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              3,
+              2,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 1,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        1
+      ],
+      "target": [
+        2,
+        1
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        2
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        5
+      ],
+      "target": [
+        2,
+        5
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        5
+      ],
+      "target": [
+        0,
+        5
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              0,
+              4
+            ],
+            "minecraft:sticky_piston[extended=false,facing=east]",
+            "minecraft:sticky_piston[extended=true,facing=east]"
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            "minecraft:stone",
+            "minecraft:piston_head[facing=east,short=false,type=sticky]"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              2,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        5
+      ],
+      "target": [
+        1,
+        6
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        5
+      ],
+      "target": [
+        1,
+        4
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        6
+      ],
+      "target": [
+        2,
+        6
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              3,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        6
+      ],
+      "target": [
+        0,
+        6
+      ],
+      "result": {
+        "completed": 0,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              1,
+              6
+            ],
+            "minecraft:observer[facing=east,powered=false]",
+            "minecraft:observer[facing=east,powered=true]"
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              3,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 2,
+        "stage": 1,
+        "status": "mismatch"
+      }
+    },
+    {
+      "source": [
+        1,
+        6
+      ],
+      "target": [
+        1,
+        5
+      ],
+      "result": {
+        "completed": 11,
+        "cycle": 1,
+        "diff": [
+          [
+            [
+              3,
+              5
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            "minecraft:stone",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:air"
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            "minecraft:piston_head[facing=west,short=false,type=sticky]",
+            "minecraft:stone"
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              6,
+              3
+            ],
+            "minecraft:sticky_piston[extended=true,facing=west]",
+            "minecraft:sticky_piston[extended=false,facing=west]"
+          ],
+          [
+            [
+              3,
+              4,
+              0
+            ],
+            "air",
+            "minecraft:stone"
+          ]
+        ],
+        "pending": 0,
+        "stage": 12,
+        "status": "mismatch"
+      }
+    }
+  ]
+}
