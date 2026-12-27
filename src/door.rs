@@ -58,6 +58,8 @@ impl Layout {
             warmup: 28,
             before: vec![],
             construct: true,
+            steps: vec![],
+            scaffold: false,
         };
         for x in 0..w {
             if self.full_floor || matches!(x - self.left, 0 | 1 | 4 | 5) {

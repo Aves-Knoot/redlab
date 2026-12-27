@@ -167,6 +167,8 @@ fn generate(g: Gene, c: &Config) -> Result<(Schematic, Protocol)> {
         on: vec![],
         off: vec![],
         construct: true,
+        steps: vec![],
+        scaffold: false,
         warmup: 8,
         before: vec![],
     };

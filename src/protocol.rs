@@ -6,7 +6,8 @@ use tickwright_trace::{
     Action, BlockState, FixtureSource, Kind, ResolvedFixture, Stimulus, Trace, Transform,
 };
 pub type Pos = [i32; 3];
-type Check = (u32, Pos, String);
+pub type Step = (Vec<Pos>, Vec<Check>);
+pub type Check = (u32, Pos, String);
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -23,6 +24,10 @@ pub struct Protocol {
     pub warmup: u32,
     #[serde(default)]
     pub construct: bool,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub steps: Vec<Step>,
+    #[serde(default)]
+    pub scaffold: bool,
 }
 pub struct Trial {
     pub fixture: ResolvedFixture,
@@ -40,6 +45,31 @@ impl Score {
     }
 }
 impl Protocol {
+    fn phases(&self) -> usize {
+        if self.steps.is_empty() {
+            2
+        } else {
+            self.steps.len()
+        }
+    }
+    fn phase(&self, index: usize) -> (&[Pos], &[Check]) {
+        if self.steps.is_empty() {
+            (
+                &self.inputs,
+                if index.is_multiple_of(2) {
+                    &self.on
+                } else {
+                    &self.off
+                },
+            )
+        } else {
+            let (inputs, checks) = &self.steps[index % self.steps.len()];
+            (inputs, checks)
+        }
+    }
+    fn in_fixture(&self, [x, y, z]: Pos) -> Pos {
+        [x, y + i32::from(self.scaffold), z]
+    }
     /// Add construction checks on a private copy of the user protocol.
     pub fn checked(mut self, s: &Schematic) -> Result<Self> {
         if !self.construct {
@@ -68,7 +98,22 @@ impl Protocol {
             "invalid test duration"
         );
         ensure!(
-            !self.inputs.is_empty() && !self.on.is_empty() && !self.off.is_empty(),
+            !self.inputs.is_empty()
+                && self.phases() <= 128
+                && (if self.steps.is_empty() {
+                    !self.on.is_empty() && !self.off.is_empty()
+                } else {
+                    self.on.is_empty()
+                        && self.off.is_empty()
+                        && self.steps.iter().any(|(uses, _)| !uses.is_empty())
+                        && self.steps.iter().all(|(uses, checks)| {
+                            !checks.is_empty()
+                                && uses
+                                    .iter()
+                                    .enumerate()
+                                    .all(|(i, p)| self.inputs.contains(p) && !uses[..i].contains(p))
+                        })
+                }),
             "missing input or checks"
         );
         ensure!(s.entities.is_empty(), "unsupported entities");
@@ -81,7 +126,11 @@ impl Protocol {
                     .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == b'_'),
             "invalid test name"
         );
-        let ticks = self.warmup + self.cycles * 2 * self.interval;
+        ensure!(
+            !self.scaffold || self.construct,
+            "temporary scaffold requires item placement"
+        );
+        let ticks = self.warmup + self.cycles * self.phases() as u32 * self.interval;
         ensure!(ticks <= 4096, "test exceeds tick budget");
         ensure!(
             s.size.iter().all(|n| (1..=64).contains(n)),
@@ -97,19 +146,23 @@ impl Protocol {
             );
         }
         let mut f = if self.construct {
-            let (base, clicks) = crate::construction::place(s, self.warmup)?;
+            let (base, clicks) = if self.scaffold {
+                crate::construction::on_scaffold(s, self.warmup)?
+            } else {
+                crate::construction::place(s, self.warmup)?
+            };
             let mut f = base.to_fixture(&self.name, ticks)?;
             f.stimuli = clicks;
             f
         } else {
             s.to_fixture(&self.name, ticks)?
         };
-        for step in 0..self.cycles * 2 {
-            for &pos in &self.inputs {
+        for step in 0..self.cycles * self.phases() as u32 {
+            for &pos in self.phase(step as usize).0 {
                 f.stimuli.push(Stimulus {
                     tick: self.warmup + step * self.interval + 1,
                     action: Action::Use,
-                    pos,
+                    pos: self.in_fixture(pos),
                     state: None,
                     quiet: false,
                     discard_contents: false,
@@ -125,25 +178,33 @@ impl Protocol {
     pub fn trial(&self, f: &FixtureSource, t: Transform) -> Result<Trial> {
         let size = f.size();
         let mut expected = vec![];
+        if self.scaffold {
+            for x in 0..size[0] {
+                for z in 0..size[2] {
+                    expected.push((self.warmup, t.pos([x, 0, z], size), BlockState::air()));
+                }
+            }
+        }
+        let limits = [size[0], size[1] - i32::from(self.scaffold), size[2]];
         let mut add = |checks: &[Check], start: u32, limit: u32| -> Result<()> {
             for (delay, p, state) in checks {
                 ensure!(
                     (1..=limit).contains(delay)
-                        && p.iter().zip(size).all(|(&v, n)| v >= 0 && v < n),
+                        && p.iter().zip(limits).all(|(&v, n)| v >= 0 && v < n),
                     "check outside test window or geometry"
                 );
                 expected.push((
                     start + delay,
-                    t.pos(*p, size),
+                    t.pos(self.in_fixture(*p), size),
                     t.state(&BlockState::parse(state)?),
                 ));
             }
             Ok(())
         };
         add(&self.before, 0, self.warmup)?;
-        for step in 0..self.cycles * 2 {
+        for step in 0..self.cycles * self.phases() as u32 {
             add(
-                if step % 2 == 0 { &self.on } else { &self.off },
+                self.phase(step as usize).1,
                 self.warmup + step * self.interval,
                 self.interval,
             )?;

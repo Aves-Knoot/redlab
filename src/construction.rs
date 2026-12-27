@@ -1,7 +1,7 @@
 //! Rebuild simple components using player item placement on the supplied foundation.
 use anyhow::{Context, Result, bail, ensure};
 use tickwright_schematic::Schematic;
-use tickwright_trace::{Action, Stimulus, fixture::PlaceInput};
+use tickwright_trace::{Action, BlockState, Stimulus, fixture::PlaceInput};
 
 pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
     let mut base = s.clone();
@@ -28,7 +28,11 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
             .strip_prefix("minecraft:")
             .context("unsupported namespace")?;
         let look = match item {
-            "sticky_piston" | "piston" | "repeater" => match block.get("facing") {
+            "observer" => match block.get("facing") {
+                Some(d @ ("east" | "west" | "north" | "south")) => d,
+                _ => bail!("requires horizontal observer"),
+            },
+            "sticky_piston" | "piston" | "repeater" | "comparator" => match block.get("facing") {
                 Some("east") => "west",
                 Some("west") => "east",
                 Some("north") => "south",
@@ -40,7 +44,9 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
                 block.get("facing").context("missing lever direction")?
             }
             "stone" | "smooth_stone" | "redstone_wire" | "redstone_block" | "waxed_copper_bulb"
-            | "redstone_lamp" => "north",
+            | "redstone_lamp" | "slime_block" | "honey_block" | "obsidian" | "note_block" => {
+                "north"
+            }
             _ => bail!("unsupported construction item {item}"),
         };
         let down = [*x, y - 1, *z];
@@ -78,6 +84,13 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
                 sneak: true,
             }),
         });
+        if item == "repeater" {
+            let delay = block.get("delay").unwrap_or("1").parse::<u32>()?;
+            ensure!((1..=4).contains(&delay), "invalid repeater delay");
+            for _ in 1..delay {
+                clicks.push(interaction(clicks.len(), Action::Use, [*x, *y, *z]));
+            }
+        }
     }
     ensure!(
         !clicks.is_empty() && clicks.len() as u32 <= warmup,
@@ -85,5 +98,57 @@ pub fn place(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
     );
     base.blocks
         .retain(|(p, b)| p[1] == 0 || b.id == "minecraft:chest");
+    Ok((base, clicks))
+}
+
+fn interaction(index: usize, action: Action, pos: [i32; 3]) -> Stimulus {
+    Stimulus {
+        tick: index as u32 + 1,
+        action,
+        pos,
+        state: None,
+        quiet: false,
+        discard_contents: false,
+        page: None,
+        time: None,
+        summon: None,
+        place: None,
+    }
+}
+
+/// A prelaid working platform one block below the artifact. Player actions
+/// place the build, then break every support before the warmup is scored.
+pub fn on_scaffold(s: &Schematic, warmup: u32) -> Result<(Schematic, Vec<Stimulus>)> {
+    ensure!(
+        s.block_entities.is_empty() && s.entities.is_empty(),
+        "scaffold mode does not restore block entity data"
+    );
+    let [width, height, depth] = s.size;
+    ensure!(
+        width * depth <= 256 && height < 64,
+        "scaffold bounds exceeded"
+    );
+    let mut blocks = vec![];
+    let mut under = vec![];
+    for x in 0..width {
+        for z in 0..depth {
+            let pos = [x, 0, z];
+            under.push(pos);
+            blocks.push((pos, BlockState::parse("stone")?));
+        }
+    }
+    for ([x, y, z], b) in &s.blocks {
+        blocks.push(([*x, y + 1, *z], b.clone()));
+    }
+    let elevated = Schematic::from_blocks([width, height + 1, depth], blocks);
+    let (base, mut clicks) = place(&elevated, warmup)?;
+    for pos in under {
+        clicks.push(interaction(clicks.len(), Action::Destroy, pos));
+    }
+    ensure!(
+        clicks.len() as u32 + 4 <= warmup,
+        "need {} ticks for placement, scaffold removal and settling",
+        clicks.len() + 4
+    );
     Ok((base, clicks))
 }
