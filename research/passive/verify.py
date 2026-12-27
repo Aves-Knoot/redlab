@@ -230,6 +230,16 @@ def cases(mode):
 
         yield from shuttle.cases(build, lever)
         return
+    if mode == "canopy":
+        import canopy
+
+        yield from canopy.cases(build, lever)
+        return
+    if mode == "roofline":
+        import roofline
+
+        yield from roofline.cases(build, lever)
+        return
     if mode in ("corner", "cornerfast"):
         import corner
 
@@ -369,7 +379,17 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
         )
-    if mode in ("corner", "cornerfast", "glide", "cascade", "twin", "echo", "riser"):
+    if mode in (
+        "corner",
+        "cornerfast",
+        "roofline",
+        "canopy",
+        "glide",
+        "cascade",
+        "twin",
+        "echo",
+        "riser",
+    ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
@@ -408,7 +428,7 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
     require(sorted(tr["initial"]) == f["blocks"], "setup")
     grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
     initial = grid.copy()
-    split = f["size"][:2] == [6, 9] or f["size"] == [7, 9, 1]
+    split = f["size"][:2] == [6, 9] or (f["size"] == [7, 9, 1] and floor_offset is None)
     plane = int(split and f["size"][2] == 2)
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
@@ -490,6 +510,8 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
+    if mode in ("roofline", "canopy"):
+        grade = bind(score, floor_offset=1)
     if mode == "passage_noise":
         import sequencer
 
@@ -686,6 +708,8 @@ def main():
             "paired",
             "corner",
             "cornerfast",
+            "roofline",
+            "canopy",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",

@@ -80,15 +80,27 @@ def check_targets(closed, opened):
 
 def cases(build, lever, short=False):
     initial, opened = grids(build, lever)
+    yield from trials(
+        initial,
+        opened,
+        "cornerfast" if short else "corner",
+        OPEN,
+        SHORT if short else CLOSE,
+        16 if short else 56,
+        8,
+    )
+
+
+def trials(initial, opened, mode, opening, closing, close_ticks, height):
     for site, extra in product(range(2), (0, 24)):
-        name = ("cornerfast" if short else "corner") + f"_{site}_{extra}"
+        name = mode + f"_{site}_{extra}"
         frames = []
         events = []
         base = 0
         for _ in range(3):
             for program, length, i, g in (
-                (OPEN, 96, 15, opened),
-                (SHORT if short else CLOSE, 16 if short else 56, 20, initial),
+                (opening, 96, 15, opened),
+                (closing, close_ticks, 20, initial),
             ):
                 require(
                     len({t for t, p in program}) == len(program), "coincident clicks"
@@ -104,7 +116,7 @@ def cases(build, lever, short=False):
                 name=name,
                 transform="r0",
                 levels=c.STAGES,
-                size=[7, 8, 1],
+                size=[7, height, 1],
                 origin=ORIGINS[site],
                 margin=3,
                 settle=1,

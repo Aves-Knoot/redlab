@@ -944,6 +944,50 @@ class Passive(unittest.TestCase):
         )
         self.assertEqual(s.batch([s.shorter(9, 10, 7, 4)])[0]["status"], "miss")
 
+    def test_ceiling_timing(self):
+        import ceiling_search as search
+        from tempfile import TemporaryDirectory
+
+        with TemporaryDirectory() as root:
+            results = search.search(v.Path(root) / "STOP")
+        self.assertEqual(results, v.c.read(v.HERE / "ceiling_search.json"))
+        for name, row in results.items():
+            self.assertEqual(row["control"]["passed"], [[]])
+            self.assertEqual(row["remove"]["passed"], [])
+            if name.startswith("canopy"):
+                self.assertEqual(row["open"]["passed"], [[55]])
+
+    def test_ceiling_java(self):
+        for mode, count, clicks in (("roofline", 4, 24), ("canopy", 8, 22)):
+            report = v.c.read(v.HERE / (mode + ".json"))
+            self.assertEqual(len(report), count)
+            for i in range(count):
+                f, frames, tr = self.load(mode, i)
+                row = v.score(f, frames, tr, floor_offset=1)
+                self.assertEqual(row, report[f["name"]])
+                self.assertEqual(row["uses"], 3 * clicks)
+                self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 4)
+                self.assertEqual(len({e["tick"] for e in f["stimuli"]}), 3 * clicks)
+                self.assertEqual(len(row["opens"]), 3)
+                self.assertFalse(any(tr["probe"]["entities"]))
+                self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+                self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+                if mode == "canopy":
+                    switches = {(3, 8, 0), (6, 0, 0)}
+                    outside = [p for p in f["blocks"] if p[1] not in range(1, 8)]
+                    self.assertEqual({tuple(p[:3]) for p in outside}, switches)
+                    for e in tr["entries"]:
+                        if e["kind"] != "set":
+                            continue
+                        x, y, z = e["pos"]
+                        if 0 <= x < 7 and 1 <= y <= 7 and z == 0:
+                            continue
+                        self.assertIn((x, y, z), switches)
+                        self.assertTrue(e["state"].startswith("minecraft:lever["))
+                    self.assertEqual(
+                        sum(e["pos"] == [3, 8, 0] for e in f["stimuli"]), 6
+                    )
+
     def test_corner_java(self):
         for mode, n, close in [("corner", 28, 53), ("cornerfast", 26, 14)]:
             report = v.c.read(v.HERE / (mode + ".json"))

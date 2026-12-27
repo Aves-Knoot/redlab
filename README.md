@@ -12,6 +12,8 @@ The [single-layer delay line](docs/VALVE.md) carries a floor signal to the ceili
 
 The [combined ceiling and floor mechanism](docs/CROSSFEED.md) clears all nine cells. Three levers can follow the same sequence with delays of two and ten game ticks, reversing order to close. The fourth lever needs separate timing. The 7×8×1 rig still relies on scripted clicks. All three layouts and the timing experiments passed 84 Java cycles in total.
 
+Two [sensor-free 7×7 mechanisms](docs/CANOPY.md) combine the left bank and ceiling under one switch. Both passed 12 Java cycles. The complete rigs occupy 7×9×1 with their test levers and require 22 clicks across four controls.
+
 The [7×7×1 test rig](docs/SHUTTLE.md) fits the entire mechanism and all five test levers in 49 cells. It cleared the passage and reset in 12 Java cycles. Its 18 opening clicks and 10 closing clicks disqualify it under the [single-input rule](docs/THREE_RECORDS.md).
 
 The [single-lever 54-cell rig](docs/PITCH.md) moves eight panels in ten clicks and resets in six. One click alone clears at most six panels. A nearby lever can trigger four.
