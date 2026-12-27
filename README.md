@@ -15,6 +15,7 @@ python3 scripts/paired_evidence.py
 ## Current experiments
 
 - [Prior AI work and what has been reproduced](docs/PRIOR_ART.md) and [imported 3×3 reference doors](docs/REDSTONEPEDIA.md)
+- [An 18-block generated 2×2 door and moving-floor counterexample](discoveries/paired-2x2/README.md)
 - [A 20-block 2×2 door with temporary supports](discoveries/door-2x2/scaffold/README.md)
 
 - [Direct comparison with a public door](docs/DOOR_COMPARISON.md) and [reload tests](docs/RELOAD.md)
@@ -39,7 +40,7 @@ Choose a fresh output directory for every experiment. The default trial runs at 
 
 ## Writing a behavioral test
 
-See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices in x,y,z order. Inputs are initially unpowered levers, clicked together at the start of each half-cycle. Checks are triples of elapsed game ticks, position and expected block state. Only listed properties are compared. Tick 1 is the end of the tick containing the click. The optional warmup interval and before checks run once. A test passing says only that its listed samples matched. Unobserved ticks and other operating conditions need additional tests. The 26.3 engine does not reproduce the historical version of an imported schematic.
+See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices in x,y,z order. Inputs are initially unpowered levers, clicked together at the start of each half-cycle. Checks are triples of elapsed game ticks, position and expected block state. Only listed properties are compared. Tick 1 is the end of the tick containing the click. The optional warmup interval and before checks run once. The scorer also rejects observed non-air writes outside the declared box at any tick. The temporary base row is allowed only through the construction warmup. Unobserved ticks and other operating conditions need additional tests. The 26.3 engine does not reproduce the historical version of an imported schematic.
 
 ## Independent checks
 

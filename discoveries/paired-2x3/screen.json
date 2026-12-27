@@ -135,11 +135,7 @@
       "drop_right": true,
       "lever": 1
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 13,
@@ -149,11 +145,7 @@
       "drop_right": true,
       "lever": 1
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 14,
@@ -301,11 +293,7 @@
       "drop_right": true,
       "lever": 2
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 13,
@@ -315,11 +303,7 @@
       "drop_right": true,
       "lever": 2
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 14,
@@ -467,11 +451,7 @@
       "drop_right": true,
       "lever": 3
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 13,
@@ -481,11 +461,7 @@
       "drop_right": true,
       "lever": 3
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 14,
@@ -633,11 +609,7 @@
       "drop_right": true,
       "lever": 4
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 13,
@@ -647,11 +619,7 @@
       "drop_right": true,
       "lever": 4
     },
-    "status": "screened",
-    "ticks": [
-      3,
-      1
-    ]
+    "status": "failed_checks"
   },
   {
     "layout": 14,

@@ -247,7 +247,7 @@ fn evaluate(task: Task, gene: Gene, cycles: u32) -> Result<Row> {
     match simulate(&trial) {
         Ok(trace) if trace.unsupported.is_none() => {
             let score = trial.score(&trace)?;
-            row.mismatches = Some(score.total - score.matched);
+            row.mismatches = Some((score.total - score.matched).max(usize::from(!score.passed())));
         }
         Ok(trace) => row.unsupported = Some(format!("{:?}", trace.unsupported)),
         Err(e) => row.unsupported = Some(format!("{e:#}")),

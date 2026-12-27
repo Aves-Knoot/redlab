@@ -168,3 +168,23 @@ mod tests {
         }
     }
 }
+
+#[cfg(test)]
+#[test]
+fn catches_temporary_floor_displacement() -> Result<()> {
+    let s = crate::load(Path::new("fixtures/doors/outside/layout.json"))?;
+    let p: crate::Protocol =
+        serde_json::from_str(include_str!("../../fixtures/doors/outside/protocol.json"))?;
+    let p = p.checked(&s)?;
+    let trial = p.trial(&p.prepare(&s)?, Transform::IDENTITY)?;
+    let score = trial.score(&crate::simulate(&trial)?)?;
+    assert_eq!(score.matched, score.total, "sampled cells must still match");
+    assert!(!score.passed());
+    assert!(
+        score
+            .first_failure
+            .unwrap()
+            .contains("outside operating box")
+    );
+    Ok(())
+}

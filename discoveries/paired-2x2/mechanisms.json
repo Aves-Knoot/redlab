@@ -1,0 +1,164 @@
+[
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Honey",
+            "Stone"
+          ],
+          "actuators": 1
+        },
+        {
+          "payload": [
+            "Slime",
+            "Stone"
+          ],
+          "actuators": 1
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 3
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 3
+      }
+    ]
+  ],
+  [
+    {
+      "arms": [
+        {
+          "payload": [
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 3
+        },
+        {
+          "payload": [
+            "Stone",
+            "Stone"
+          ],
+          "actuators": 3
+        }
+      ]
+    },
+    [
+      {
+        "side": 0,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": true,
+        "mask": 2
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": true,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": true,
+        "mask": 2
+      },
+      {
+        "side": 0,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 0,
+        "row": 1,
+        "extending": false,
+        "mask": 2
+      },
+      {
+        "side": 1,
+        "row": 0,
+        "extending": false,
+        "mask": 1
+      },
+      {
+        "side": 1,
+        "row": 1,
+        "extending": false,
+        "mask": 2
+      }
+    ]
+  ]
+]

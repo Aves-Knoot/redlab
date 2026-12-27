@@ -32,6 +32,7 @@ pub struct Protocol {
 pub struct Trial {
     pub fixture: ResolvedFixture,
     expected: Vec<(u32, Pos, BlockState)>,
+    scaffold_until: Option<u32>,
 }
 #[derive(Debug, Serialize)]
 pub struct Score {
@@ -41,7 +42,7 @@ pub struct Score {
 }
 impl Score {
     pub fn passed(&self) -> bool {
-        self.matched == self.total && self.total > 0
+        self.matched == self.total && self.total > 0 && self.first_failure.is_none()
     }
 }
 impl Protocol {
@@ -213,6 +214,7 @@ impl Protocol {
         Ok(Trial {
             fixture: f.resolve(t)?,
             expected,
+            scaffold_until: self.scaffold.then_some(self.warmup),
         })
     }
 }
@@ -248,6 +250,28 @@ impl Trial {
             } else if score.first_failure.is_none() {
                 score.first_failure =
                     Some(format!("tick {tick}, {pos:?}: expected {want}, got {got}"));
+            }
+        }
+        // A moving support can leave the declared box and return before the
+        // next sample. Inspect actual writes, including those after the last
+        // sample. Neighbor notifications alone do not count as occupancy.
+        for e in tr.entries.iter().filter(|e| e.kind == Kind::Set) {
+            let outside = e
+                .pos
+                .iter()
+                .zip(self.fixture.size)
+                .any(|(&v, n)| v < 0 || v >= n)
+                || (e.pos[1] == 0 && self.scaffold_until.is_some_and(|end| e.tick > end));
+            if outside
+                && e.state
+                    .as_deref()
+                    .is_none_or(|s| !matches!(s, "minecraft:air" | "air"))
+            {
+                score.first_failure = Some(format!(
+                    "tick {}, {:?}: block outside operating box",
+                    e.tick, e.pos
+                ));
+                break;
             }
         }
         Ok(score)

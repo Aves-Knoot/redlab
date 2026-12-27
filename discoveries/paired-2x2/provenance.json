@@ -1,0 +1,156 @@
+{
+  "abstract_serial_witness": [
+    {
+      "extending": true,
+      "mask": 3,
+      "row": 0,
+      "side": 0
+    },
+    {
+      "extending": true,
+      "mask": 3,
+      "row": 0,
+      "side": 1
+    },
+    {
+      "extending": false,
+      "mask": 3,
+      "row": 0,
+      "side": 0
+    },
+    {
+      "extending": false,
+      "mask": 3,
+      "row": 0,
+      "side": 1
+    }
+  ],
+  "config": {
+    "budget": 128,
+    "cycles": 12,
+    "floor": false,
+    "height": 2,
+    "intervals": [
+      8,
+      12
+    ]
+  },
+  "game": "26.3",
+  "identity_timings": [
+    {
+      "close_ticks": 3,
+      "first_cycle_piston_events": [
+        [
+          1,
+          [
+            5,
+            0,
+            0
+          ],
+          "0,4"
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0
+          ],
+          "0,5"
+        ],
+        [
+          9,
+          [
+            5,
+            0,
+            0
+          ],
+          "1,4"
+        ],
+        [
+          9,
+          [
+            0,
+            0,
+            0
+          ],
+          "1,5"
+        ]
+      ],
+      "open_ticks": 1
+    },
+    {
+      "close_ticks": 3,
+      "first_cycle_piston_events": [
+        [
+          1,
+          [
+            5,
+            0,
+            0
+          ],
+          "0,4"
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0
+          ],
+          "0,5"
+        ],
+        [
+          13,
+          [
+            5,
+            0,
+            0
+          ],
+          "1,4"
+        ],
+        [
+          13,
+          [
+            0,
+            0,
+            0
+          ],
+          "1,5"
+        ]
+      ],
+      "open_ticks": 1
+    }
+  ],
+  "layout": {
+    "arms": [
+      {
+        "actuators": 1,
+        "payload": [
+          "Slime",
+          "Stone"
+        ]
+      },
+      {
+        "actuators": 1,
+        "payload": [
+          "Honey",
+          "Stone"
+        ]
+      }
+    ]
+  },
+  "occupied": 18,
+  "route": {
+    "delay": null,
+    "drop_left": true,
+    "drop_right": true,
+    "lever": 1
+  },
+  "size": [
+    6,
+    4,
+    1
+  ],
+  "status": "simulation_only"
+}

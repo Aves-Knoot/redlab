@@ -1,0 +1,10 @@
+{
+  "height": 2,
+  "floor": false,
+  "intervals": [
+    8,
+    12
+  ],
+  "cycles": 12,
+  "budget": 128
+}

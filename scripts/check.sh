@@ -8,7 +8,8 @@ fi
 cargo fmt --check
 cargo test --release --locked -j 2
 cargo clippy --release --locked --all-targets -- -D warnings
-python3 -B -m unittest discover -s records
+cargo build --release --locked -j 1
+REDLAB_BIN="${CARGO_TARGET_DIR:-$PWD/target}/release/redlab" python3 -B -m unittest discover -s records
 python3 records/catalog.py check
 mkdir -p .runs
 run=$(mktemp -d .runs/check.XXXXXXXX)
