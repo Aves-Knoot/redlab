@@ -14,6 +14,54 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_overhead_storage(self):
+        import loft
+        import loft_search
+
+        self.assertEqual(len(loft_search.recover()), 2)
+        self.assertEqual(len(loft.SHELL), 72)
+        for mode in ("loft", "loft3"):
+            report = json.loads((v.HERE / f"{mode}.json").read_bytes())
+            for index in (0, 7):
+                with self.subTest(mode=mode, index=index):
+                    f, frames, tr = self.load(mode, index)
+
+                    def check():
+                        return loft.grade(f, frames, tr, v.score)
+
+                    self.assertEqual(report[f["name"]], check())
+                    self.assertEqual(
+                        [tr["probe"]["walkable"][t] for t, _, _ in frames],
+                        [True, False] * 3,
+                    )
+                    if mode == "loft3":
+                        g = {tuple(b[:3]): b[3] for b in tr["initial"]}
+                        for e in tr["entries"]:
+                            if e["tick"] > 61:
+                                break
+                            if e["kind"] == "set":
+                                g[tuple(e["pos"])] = e["state"]
+                        self.assertTrue(
+                            all(g[x, 5, 3] == g[0, 5, 3] for x in range(1, 5))
+                        )
+                    event = next(
+                        e
+                        for e in tr["entries"]
+                        if e["kind"] == "set"
+                        and e["pos"] == [5, 2, 3]
+                        and "true" in e["state"]
+                    )
+                    event["state"] = event["state"].replace("true", "false")
+                    with self.assertRaisesRegex(ValueError, "side pulse"):
+                        check()
+                    event["state"] = event["state"].replace("false", "true")
+                    shell = next(b for b in f["blocks"] if b[2] == 0)
+                    tr["entries"].insert(
+                        0, dict(tick=1, kind="set", pos=shell[:3], state=shell[3])
+                    )
+                    with self.assertRaisesRegex(ValueError, "off-plane write"):
+                        check()
+
     def test_side_piston_feedback(self):
         import arc
         import ferry

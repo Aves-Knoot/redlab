@@ -150,6 +150,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode in ("loft", "loft3"):
+        import loft
+
+        yield from loft.cases(lever, linked=mode == "loft3")
+        return
     if mode in ("ferry", "ferry_auto"):
         import ferry
 
@@ -464,6 +469,18 @@ def observe(mode):
         ]:
             require(s.count(old) == 1, "ferry monitor drift")
             s = s.replace(old, new)
+    if mode in ("loft", "loft3"):
+        for old, new in [
+            (
+                "origin.offset(2,2,-3),origin.offset(4,4,3)",
+                "origin.offset(1,3,0),origin.offset(3,5,6)",
+            ),
+            ("origin.offset(x,y,0)", "origin.offset(x,y,3)"),
+            ("row.add(0); row.add(mask);", "row.add(3); row.add(mask);"),
+            ("origin.offset(width+1,10,2)", "origin.offset(width+1,10,8)"),
+        ]:
+            require(s.count(old) == 1, "loft monitor drift")
+            s = s.replace(old, new)
     if mode in ("release", "release24", "release_feed", "shared"):
         depth = 3 if mode == "shared" else 8 if mode == "release" else 4
         end = 6 if mode == "shared" else depth + 8
@@ -546,7 +563,7 @@ def score(
     grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
     initial = grid.copy()
     split = f["size"][:2] == [6, 9] or (f["size"] == [7, 9, 1] and floor_offset is None)
-    plane = int(split and f["size"][2] == 2) if split else depth
+    plane = 1 if split and f["size"][2] == 2 else depth
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
     rise = int(f["size"] == [7, 8, 1]) if floor_offset is None else floor_offset
@@ -709,6 +726,10 @@ def analyze(root, mode):
         import ferry
 
         grade = bind(ferry.grade, score=score)
+    if mode in ("loft", "loft3"):
+        import loft
+
+        grade = bind(loft.grade, score=score)
     if mode == "arc":
         import arc
 
@@ -788,14 +809,14 @@ def analyze(root, mode):
             continue
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
-        if mode in ("ferry", "ferry_auto"):
+        if mode in ("ferry", "ferry_auto", "loft", "loft3"):
             require(
                 len(probe["walkable"]) == f["ticks"] + 1
                 and not probe["walkable"][0]
                 and all(
                     probe["walkable"][t] == (stage == 15) for t, stage, _ in frames
                 ),
-                "ferry collision",
+                f"{mode} collision",
             )
         if mode == "passage_noise":
             require(f["ticks"] in probe["flips"], "unsettled disturbance")
@@ -967,6 +988,8 @@ def main():
             "arc",
             "ferry",
             "ferry_auto",
+            "loft",
+            "loft3",
             "disturb",
             "swap",
             "extract",
