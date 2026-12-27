@@ -1,0 +1,90 @@
+{
+  "joined-12": {
+    "cases": 16,
+    "checks": 18336,
+    "close_hold_3": 192,
+    "events": 545784,
+    "exact_resets": 0,
+    "matched": 14880,
+    "open_hold_failed": 192,
+    "passed": 0,
+    "remaining_3": 192
+  },
+  "joined-8": {
+    "cases": 16,
+    "checks": 18336,
+    "close_hold_3": 192,
+    "events": 545784,
+    "exact_resets": 0,
+    "matched": 14880,
+    "open_hold_failed": 192,
+    "passed": 0,
+    "remaining_3": 192
+  },
+  "left-12": {
+    "cases": 16,
+    "checks": 12912,
+    "close_hold_3": 192,
+    "events": 487056,
+    "exact_resets": 192,
+    "matched": 12912,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  },
+  "left-8": {
+    "cases": 16,
+    "checks": 12912,
+    "close_hold_3": 192,
+    "events": 487056,
+    "exact_resets": 192,
+    "matched": 12912,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  },
+  "repair-12": {
+    "cases": 16,
+    "checks": 18336,
+    "close_hold_3": 192,
+    "events": 549504,
+    "exact_resets": 192,
+    "matched": 18336,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  },
+  "repair-8": {
+    "cases": 16,
+    "checks": 18336,
+    "close_hold_3": 192,
+    "events": 549504,
+    "exact_resets": 192,
+    "matched": 18336,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  },
+  "right-12": {
+    "cases": 16,
+    "checks": 12912,
+    "close_hold_3": 192,
+    "events": 486480,
+    "exact_resets": 192,
+    "matched": 12912,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  },
+  "right-8": {
+    "cases": 16,
+    "checks": 12912,
+    "close_hold_3": 192,
+    "events": 486480,
+    "exact_resets": 192,
+    "matched": 12912,
+    "open_hold_1": 192,
+    "passed": 16,
+    "remaining_0": 192
+  }
+}
