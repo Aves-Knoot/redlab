@@ -1,6 +1,8 @@
 //! Mechanism generation, power routing and simulator screening. Separate
 //! server verification is always required for the exported designs.
 mod build;
+mod comparison;
+pub use comparison::run as compare;
 mod mechanics;
 use crate::{MC, write_json};
 use anyhow::{Context, Result, ensure};

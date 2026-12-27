@@ -26,6 +26,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Compare how search policies compose working three-block columns
+    PairedComparison { out: PathBuf },
     /// Derive, wire, construct and screen two-column doors
     Synthesize { config: PathBuf, out: PathBuf },
     /// Compare generated circuits on four logic protocols
@@ -83,6 +85,7 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::PairedComparison { out } => synthesis::compare(&out)?,
         Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,
