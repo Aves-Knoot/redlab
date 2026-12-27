@@ -1,0 +1,95 @@
+{
+  "file_size": [
+    4,
+    2,
+    1
+  ],
+  "fixture": {
+    "comparators": [],
+    "containers": [],
+    "day_time": null,
+    "description": "",
+    "entities": false,
+    "experiments": [],
+    "layers": [
+      [
+        "###."
+      ],
+      [
+        "ABC."
+      ]
+    ],
+    "lecterns": [],
+    "levels": [
+      "state",
+      "phase",
+      "order"
+    ],
+    "max_chained_updates": null,
+    "name": "imported",
+    "origin": null,
+    "palette": {
+      "#": "stone",
+      "A": "lever[face=floor,facing=north,powered=false]",
+      "B": "sticky_piston[extended=false,facing=east]",
+      "C": "smooth_stone"
+    },
+    "stimuli": [],
+    "tags": [],
+    "ticks": 1,
+    "transforms": null
+  },
+  "materials": {
+    "items": [
+      {
+        "count": 3,
+        "extra": 3,
+        "from_blocks": 3,
+        "from_containers": 0,
+        "item": "minecraft:stone",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 1,
+        "extra": 1,
+        "from_blocks": 1,
+        "from_containers": 0,
+        "item": "minecraft:lever",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 1,
+        "extra": 1,
+        "from_blocks": 1,
+        "from_containers": 0,
+        "item": "minecraft:smooth_stone",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      },
+      {
+        "count": 1,
+        "extra": 1,
+        "from_blocks": 1,
+        "from_containers": 0,
+        "item": "minecraft:sticky_piston",
+        "shulker_boxes": 0,
+        "slots": 1,
+        "stack_size": 64,
+        "stacks": 0
+      }
+    ],
+    "shulker_boxes": 1,
+    "slots": 4,
+    "unknown_blocks": []
+  },
+  "occupied": 6,
+  "source_data_version": 5023
+}

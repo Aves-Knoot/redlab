@@ -29,3 +29,14 @@ See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices
 - Run `cargo test --locked --release`, `cargo fmt --check` and `cargo clippy --locked --release --all-targets -- -D warnings` with Rust on PATH. To use the adjacent private toolchain in Bash, run `source ../work/env.sh`.
 - Run `./redlab verify fixtures/switch_cross.json fixtures/switch_build.json .runs/rebuild --matrix` for construction. This uses item placements on the supplied stone base, tests each initial cell against all supplied properties, then performs normal lever clicks. The optional metadata chest is present throughout. A genuine survival build and world reload remain separate tests.
 - Use `python3 scripts/archive.py .runs/rebuild .runs/rebuild.zip` to package successful verification logs, build, protocol, resolved fixtures, both traces and checksums. The archive script packages local evidence and assumes trusted input. It does not authenticate a record.
+
+## Generate a mechanism
+
+```sh
+./redlab search examples/extender.json .runs/experiment
+./redlab progress .runs/experiment
+./redlab resume .runs/experiment
+./redlab verify .runs/experiment/best.schem .runs/experiment/best.json .runs/proof --matrix
+```
+
+Each run consumes up to the configured evaluation and wall-clock budgets, checking time at batch boundaries. Resume gives another budget and continues at the last complete batch. A completed finite space stays complete. Use one writer per campaign. Inspect [a tested extender](discoveries/extender/README.md), [simulation and search rates](BENCHMARKS.md) and the [primary simulator review](docs/SIMULATORS.md).

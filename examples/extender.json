@@ -1,0 +1,10 @@
+{
+  "target": "single_extender",
+  "seed": 20261227,
+  "workers": 2,
+  "batch": 64,
+  "budget": 3000,
+  "seconds": 30,
+  "cycles": 3,
+  "interval": 8
+}

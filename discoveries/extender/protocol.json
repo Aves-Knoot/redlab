@@ -1,0 +1,127 @@
+{
+  "name": "single_extender",
+  "inputs": [
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "cycles": 12,
+  "interval": 8,
+  "on": [
+    [
+      7,
+      [
+        3,
+        1,
+        0
+      ],
+      "smooth_stone"
+    ],
+    [
+      7,
+      [
+        1,
+        1,
+        0
+      ],
+      "sticky_piston[extended=true,facing=east]"
+    ],
+    [
+      7,
+      [
+        2,
+        1,
+        0
+      ],
+      "piston_head[type=sticky,facing=east]"
+    ],
+    [
+      8,
+      [
+        3,
+        1,
+        0
+      ],
+      "smooth_stone"
+    ],
+    [
+      8,
+      [
+        1,
+        1,
+        0
+      ],
+      "sticky_piston[extended=true,facing=east]"
+    ],
+    [
+      8,
+      [
+        2,
+        1,
+        0
+      ],
+      "piston_head[type=sticky,facing=east]"
+    ]
+  ],
+  "off": [
+    [
+      7,
+      [
+        2,
+        1,
+        0
+      ],
+      "smooth_stone"
+    ],
+    [
+      7,
+      [
+        1,
+        1,
+        0
+      ],
+      "sticky_piston[extended=false,facing=east]"
+    ],
+    [
+      7,
+      [
+        3,
+        1,
+        0
+      ],
+      "air"
+    ],
+    [
+      8,
+      [
+        2,
+        1,
+        0
+      ],
+      "smooth_stone"
+    ],
+    [
+      8,
+      [
+        1,
+        1,
+        0
+      ],
+      "sticky_piston[extended=false,facing=east]"
+    ],
+    [
+      8,
+      [
+        3,
+        1,
+        0
+      ],
+      "air"
+    ]
+  ],
+  "before": [],
+  "warmup": 8,
+  "construct": true
+}

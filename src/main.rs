@@ -1,5 +1,6 @@
 mod construction;
 mod protocol;
+mod search;
 use anyhow::{Context, Result, ensure};
 use clap::{Parser, Subcommand};
 use protocol::{Protocol, Trial};
@@ -22,6 +23,12 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Generate a bounded population from a search configuration
+    Search { config: PathBuf, out: PathBuf },
+    /// Continue from the last complete batch, with a fresh per-run budget
+    Resume { out: PathBuf },
+    /// Print the checkpoint counters and best simulated volume
+    Progress { out: PathBuf },
     /// Import a schematic as a layered fixture and material list
     Import { input: PathBuf },
     /// Convert a schematic or a Tickwright source fixture to another format
@@ -67,6 +74,9 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::Search { config, out } => search::run(Some(&config), &out)?,
+        Cmd::Resume { out } => search::run(None, &out)?,
+        Cmd::Progress { out } => search::inspect(&out)?,
         Cmd::Import { input } => {
             let s = load(&input)?;
             let f = s.to_fixture("imported", 1)?;

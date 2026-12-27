@@ -1,0 +1,26 @@
+{
+  "category": "single_extender",
+  "id": {
+    "blocks": 6,
+    "gene": {
+      "input": 4,
+      "relay": null,
+      "rotation": 0,
+      "sticky": true
+    },
+    "volume": 8
+  },
+  "imports": [],
+  "mc": "26.3",
+  "parents": [],
+  "seed": 20261227,
+  "simulation": "Tickwright 5ad71da",
+  "started_unix": 1798347230,
+  "status": "valid_for_test",
+  "strategy": "seeded enumeration v1",
+  "evidence": "results.json",
+  "cycles": 12,
+  "cases": 16,
+  "fixture_origin": "generated without imported designs",
+  "engine_revision": "5ad71da4b5449da3605185c91049beb7459fe28a"
+}
