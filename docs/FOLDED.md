@@ -2,6 +2,15 @@
 
 The shallow design saves one layer of depth, 63 units of volume and 16 placed blocks relative to the [original assembly](../discoveries/plain-3x3/layout.json). It still closes with **nine stone panels** and opens with the same twelve stone frame cells and three-block-wide passage. A second design needs one fewer column for its wiring. Both retain the two adhesive carriers behind the upper six panels and all seven sticky pistons. These are derivatives of the local assembly. No outside record layout supplied a mechanism.
 
+## Vanilla verification
+
+Both designs passed the full ordered comparison with the Java 26.3 server. Each used one ordinary lever for 384 cycles across eight transforms, two positions and two input intervals. The captured schematics and protocols match the saved generator outputs. The 189-volume door reduces the original 252 volume by 25%. Neither design conceals its closed backing from the rear.
+
+| Build | 20-tick interval | 28-tick interval |
+|---|---|---|
+| [Shallow](../discoveries/folded/shallow/build.schem) | [192 cycles](../evidence/shallow20.zip) | [192 cycles](../evidence/shallow28.zip) |
+| [Narrow](../discoveries/folded/narrow/build.schem) | [192 cycles](../evidence/narrow20.zip) | [192 cycles](../evidence/narrow28.zip) |
+
 ## Simulator results
 
 | Design | X×Y×Z | Volume | Open blocks | Closed blocks | Cells ever occupied | Close | Clear opening | Restore frame and reset |
@@ -12,7 +21,7 @@ The shallow design saves one layer of depth, 63 units of volume and 16 placed bl
 
 Timing counts game ticks from the lever action, starting at one. Each time is the first tick after the last failed end-of-tick observation within the phase. Both derivatives clear all nine aperture cells and the rear approach by tick eight. The frame finishes returning two ticks later. The swept count includes all positions occupied by any block from the settled start through every write, excluding temporary construction supports. Volume is the full bounding box around those positions. The original comparison uses the [plain assembly audit](../scripts/plain_audit.py).
 
-These tests target Java 26.3 in TickWright. Server capture, ordered comparison, physical player reach and persistence are separate. The adhesive backing is exposed on the rear face when closed. The smaller box and faster local closure establish an improvement within this design family only.
+These tests target Java 26.3 in TickWright. Physical player reach and persistence of these variants are untested. The adhesive backing is exposed on the rear face when closed. The smaller box and faster local closure establish an improvement within this design family only.
 
 ## What changed
 

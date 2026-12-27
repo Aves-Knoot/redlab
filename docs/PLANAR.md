@@ -1,6 +1,6 @@
 # Single-layer stone mechanics
 
-**A 7×7 mechanism cleared the nine-cell opening, filled its 12-cell stone frame and returned to the exact closed state in an abstract replay.** Its best tested source assignment still lacked two power ports. A simpler 7×7 design had all required ports but left one exposed piston in the frame. An 8×7 design passed both mechanical checks with 11 independent ports. All use ordinary stone, sticky pistons and empty space in a single plane. These are proposals for wiring experiments. The search produced no automatic wired door or vanilla pass.
+**A 7×7 mechanism cleared the nine-cell opening, filled its 12-cell stone frame and returned to the exact closed state in an abstract replay.** Its best tested source assignment still lacked two power ports. A simpler 7×7 design had all required ports but left one exposed piston in the frame. An 8×7 design passed both mechanical checks with 11 independent ports. All use ordinary stone, sticky pistons and empty space in a single plane. These are proposals for wiring experiments. The follow-up [timing and Java tests](PLANAR_DRIVES.md) operate the exchange with external levers. Automatic wiring is still open.
 
 [Enumerator](../research/planar/solve.py) · [All outcomes](../research/planar/results.json) · [Tests](../research/planar/test_planar.py)
 

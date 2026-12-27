@@ -65,3 +65,9 @@ The [spatial comparison](docs/SPATIAL.md) kept the two imported designs separate
 ## 27 December 2026 · Full assembly and policy comparison
 
 The [independent audit](docs/PLAIN_AUDIT.md) matched 4,849,376 ordered events and confirmed 384 cycles with stable closure at seven game ticks, a clear passage at eight after release and full reset at ten. Six backing blocks occupy the rear approach while closed. The [retrospective 3×3 policy test](docs/THREE_GENERATOR.md#which-selection-method-finds-a-working-timing) favored best-parent mutation over crossover and random sampling for the fixed box. Changing the actuator arrangement and depth is a separate problem. All three [hatch profiles](docs/TRAPDOORS.md) passed Java, including concurrent Compact captures. No world record is established.
+
+## 27 December 2026 · Two 3×3 categories and a moving center
+
+The [category review](docs/THREE_RECORDS.md) separates visible entities, location dependence and version compatibility across the published 55-volume variants. We prioritize the 3×3 size record. The strict project box includes all controls. The community measurement handles the input device separately. Moving the input of the imported 63 inside the footprint gave four apparent successes in 6,912 local combinations. All four relied on floating levers. A new survival check rejects them and retains the imported positive controls.
+
+The [planar mechanics](docs/PLANAR.md) and [timed drive experiments](docs/PLANAR_DRIVES.md) isolated a complete single-plane stone motion with two routing gaps. The 12-lever exchange completed 24 Java cycles using extra control layers. The next challenge is to exploit shared signals or moving components in the plane. Keep the [one-lever variants](docs/FOLDED.md), [two-restart check](docs/THREE_RELOAD.md) and [negative tests](docs/NEGATIVE.md) separate from this experiment. No qualifying size record has been established.
