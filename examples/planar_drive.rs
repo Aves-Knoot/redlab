@@ -1,4 +1,4 @@
-//! Diagnostic only. Independently switch observer outputs as ideal power ports.
+//! Diagnostic only. Toggle supported levers or force directional observer outputs.
 //! The controller does not exist in this model. No competitive volume is scored.
 use anyhow::{Result, bail, ensure};
 use serde::Deserialize;
@@ -17,6 +17,14 @@ struct Trial {
     delay: u32,
     pulse: u32,
     cycles: u32,
+    #[serde(default)]
+    levers: BTreeMap<String, String>,
+    #[serde(default)]
+    checkpoints: Option<Vec<usize>>,
+    #[serde(default)]
+    durations: Vec<u32>,
+    #[serde(default)]
+    bounds: Option<Point>,
 }
 fn pos([x, y]: Point) -> Pos {
     Pos::new(x, y, 0)
@@ -33,6 +41,15 @@ fn direction([x, y]: Point, [u, v]: Point) -> Result<&'static str> {
 fn switch(w: &mut Level, q: Point, on: bool) -> Result<()> {
     let p = pos(q);
     let old = w.get(p);
+    if w.kind(old) == Kind::Lever {
+        ensure!(
+            tickwright_engine::blocks::placement::state_can_survive(w, p, old),
+            "lost lever support"
+        );
+        ensure!(w.flag(old, "powered") != on, "unexpected lever state");
+        tickwright_engine::blocks::use_without_item(w, p, old);
+        return Ok(());
+    }
     ensure!(w.kind(old) == Kind::Observer, "missing output");
     ensure!(w.flag(old, "powered") != on, "unexpected power at {q:?}");
     let facing = w.dir(old, "facing");
@@ -42,6 +59,17 @@ fn switch(w: &mut Level, q: Point, on: bool) -> Result<()> {
     let orientation = w.initial_orientation(Some(facing.opposite()), Some(Dir::Up));
     w.neighbor_changed_oriented(back, block, orientation);
     w.update_neighbors_except_oriented(back, block, facing, orientation);
+    Ok(())
+}
+fn advance(w: &mut Level, bounds: Option<Point>) -> Result<()> {
+    w.tick();
+    if let Some([width, height]) = bounds {
+        ensure!(
+            w.non_air()
+                .all(|(p, _)| p.z == 0 && (0..width).contains(&p.x) && (0..height).contains(&p.y)),
+            "motion outside bounds"
+        );
+    }
     Ok(())
 }
 fn run(t: Trial) -> Result<Value> {
@@ -69,7 +97,20 @@ fn run(t: Trial) -> Result<Value> {
         ensure!(on.insert(q, initial).is_none(), "duplicate source");
         face.insert(q, direction(q, r)?);
     }
+    ensure!(
+        t.levers
+            .keys()
+            .all(|k| on.keys().any(|p| *k == format!("{},{}", p[0], p[1]))),
+        "missing lever site"
+    );
+    if let Some(stages) = &t.checkpoints {
+        ensure!(
+            !stages.is_empty() && stages.iter().all(|&i| i < grids.len()),
+            "invalid checkpoint"
+        );
+    }
     let mut completed = 0;
+    let mut checked = 0;
     for cycle in 0..t.cycles {
         for (i, grid) in grids.iter().enumerate() {
             let mut expected = grid.clone();
@@ -83,7 +124,19 @@ fn run(t: Trial) -> Result<Value> {
                     switch(&mut w, p, op != '-')?;
                     on.insert(p, op == '+');
                 }
-                for dt in 0..t.delay {
+                let duration = if t.durations.is_empty() {
+                    t.delay
+                } else {
+                    ensure!(t.durations.len() == t.steps.len(), "wrong stage count");
+                    let n = t.durations[i - 1];
+                    ensure!(
+                        (1..=40).contains(&n)
+                            && (n > t.pulse || step.iter().all(|(_, op)| *op != '!')),
+                        "invalid stage duration"
+                    );
+                    n
+                };
+                for dt in 0..duration {
                     if dt == t.pulse {
                         for &(p, op) in step {
                             if op == '!' {
@@ -91,14 +144,26 @@ fn run(t: Trial) -> Result<Value> {
                             }
                         }
                     }
-                    w.tick();
+                    advance(&mut w, t.bounds)?;
                 }
             }
             for (p, active) in &on {
-                let s = w.reg.parse(&format!(
-                    "minecraft:observer[facing={},powered={active}]",
-                    face[p]
-                ))?;
+                let key = format!("{},{}", p[0], p[1]);
+                let s = if let Some(mount) = t.levers.get(&key) {
+                    let (side, facing) = match mount.as_str() {
+                        "floor" | "ceiling" => (mount.as_str(), "east"),
+                        "east" | "west" => ("wall", mount.as_str()),
+                        _ => bail!("unknown lever mount"),
+                    };
+                    w.reg.parse(&format!(
+                        "minecraft:lever[face={side},facing={facing},powered={active}]"
+                    ))?
+                } else {
+                    w.reg.parse(&format!(
+                        "minecraft:observer[facing={},powered={active}]",
+                        face[p]
+                    ))?
+                };
                 ensure!(expected.insert(*p, s).is_none(), "drive in swept space");
             }
             if cycle == 0 && i == 0 {
@@ -111,10 +176,16 @@ fn run(t: Trial) -> Result<Value> {
                     w.set_block(pos(q), s, raw);
                 }
                 for (&q, &s) in &expected {
+                    if w.kind(s) == Kind::Lever {
+                        ensure!(
+                            tickwright_engine::blocks::placement::state_can_survive(&w, pos(q), s),
+                            "unsupported lever"
+                        );
+                    }
                     w.neighbor_changed(pos(q), w.block(s));
                 }
                 for _ in 0..t.delay {
-                    w.tick();
+                    advance(&mut w, t.bounds)?;
                 }
             }
             ensure!(w.unsupported.is_none(), "{:?}", w.unsupported);
@@ -131,15 +202,25 @@ fn run(t: Trial) -> Result<Value> {
                 }
             }
             let pending = w.pending_block_ticks().len();
-            if !diff.is_empty() || pending != 0 {
+            if (i == 0
+                || i + 1 == grids.len()
+                || t.checkpoints.as_ref().is_none_or(|c| c.contains(&i)))
+                && (!diff.is_empty() || pending != 0)
+            {
                 return Ok(
                     json!({"status":"mismatch","cycle":cycle+1,"stage":i,"completed":completed,"diff":diff,"pending":pending}),
                 );
             }
             if i > 0 {
+                if i + 1 == grids.len() || t.checkpoints.as_ref().is_none_or(|c| c.contains(&i)) {
+                    checked += 1;
+                }
                 completed += 1;
             }
         }
+    }
+    if t.checkpoints.is_some() {
+        return Ok(json!({"status":"matched","completed":completed,"checked":checked}));
     }
     Ok(json!({"status":"matched","completed":completed}))
 }
