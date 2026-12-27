@@ -1,0 +1,2434 @@
+[
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_left_8_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_left_8_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_left_8_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_left_8_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_left_8_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_left_8_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_left_8_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_left_8_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_left_8_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_left_8_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_left_8_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_left_8_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_left_8_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_left_8_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_left_8_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_left_8_1@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_left_12_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_left_12_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_left_12_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_left_12_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_left_12_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_left_12_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_left_12_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_left_12_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_left_12_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_left_12_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_left_12_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_left_12_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_left_12_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_left_12_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_left_12_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "left",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_left_12_1@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_right_8_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_right_8_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_right_8_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_right_8_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_right_8_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_right_8_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_right_8_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_right_8_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_right_8_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_right_8_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_right_8_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_right_8_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_right_8_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_right_8_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_right_8_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_right_8_1@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_right_12_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_right_12_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_right_12_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_right_12_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_right_12_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_right_12_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_right_12_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_right_12_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_right_12_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_right_12_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_right_12_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_right_12_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_right_12_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_right_12_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_right_12_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 807,
+    "name": "right",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 807,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_right_12_1@mr270"
+  },
+  {
+    "failure": "tick 59, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_joined_8_0@r0"
+  },
+  {
+    "failure": "tick 59, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_joined_8_0@r90"
+  },
+  {
+    "failure": "tick 59, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_joined_8_0@r180"
+  },
+  {
+    "failure": "tick 59, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_joined_8_0@r270"
+  },
+  {
+    "failure": "tick 59, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_joined_8_0@mr0"
+  },
+  {
+    "failure": "tick 59, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_joined_8_0@mr90"
+  },
+  {
+    "failure": "tick 59, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_joined_8_0@mr180"
+  },
+  {
+    "failure": "tick 59, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_joined_8_0@mr270"
+  },
+  {
+    "failure": "tick 59, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_joined_8_1@r0"
+  },
+  {
+    "failure": "tick 59, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_joined_8_1@r90"
+  },
+  {
+    "failure": "tick 59, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_joined_8_1@r180"
+  },
+  {
+    "failure": "tick 59, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_joined_8_1@r270"
+  },
+  {
+    "failure": "tick 59, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_joined_8_1@mr0"
+  },
+  {
+    "failure": "tick 59, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_joined_8_1@mr90"
+  },
+  {
+    "failure": "tick 59, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_joined_8_1@mr180"
+  },
+  {
+    "failure": "tick 59, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 8,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_joined_8_1@mr270"
+  },
+  {
+    "failure": "tick 67, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_joined_12_0@r0"
+  },
+  {
+    "failure": "tick 67, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_joined_12_0@r90"
+  },
+  {
+    "failure": "tick 67, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_joined_12_0@r180"
+  },
+  {
+    "failure": "tick 67, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_joined_12_0@r270"
+  },
+  {
+    "failure": "tick 67, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_joined_12_0@mr0"
+  },
+  {
+    "failure": "tick 67, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_joined_12_0@mr90"
+  },
+  {
+    "failure": "tick 67, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_joined_12_0@mr180"
+  },
+  {
+    "failure": "tick 67, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_joined_12_0@mr270"
+  },
+  {
+    "failure": "tick 67, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_joined_12_1@r0"
+  },
+  {
+    "failure": "tick 67, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_joined_12_1@r90"
+  },
+  {
+    "failure": "tick 67, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_joined_12_1@r180"
+  },
+  {
+    "failure": "tick 67, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_joined_12_1@r270"
+  },
+  {
+    "failure": "tick 67, [4, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_joined_12_1@mr0"
+  },
+  {
+    "failure": "tick 67, [0, 1, 4]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_joined_12_1@mr90"
+  },
+  {
+    "failure": "tick 67, [1, 1, 0]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_joined_12_1@mr180"
+  },
+  {
+    "failure": "tick 67, [0, 1, 1]: expected minecraft:smooth_stone, got minecraft:air",
+    "interval": 12,
+    "matched": 930,
+    "name": "joined",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_joined_12_1@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_repair_8_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_repair_8_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_repair_8_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_repair_8_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_repair_8_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_repair_8_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_repair_8_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_repair_8_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_repair_8_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_repair_8_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_repair_8_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_repair_8_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_repair_8_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_repair_8_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_repair_8_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 8,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_repair_8_1@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_repair_12_0@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_repair_12_0@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_repair_12_0@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_repair_12_0@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_repair_12_0@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_repair_12_0@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_repair_12_0@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      0,
+      100,
+      0
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_repair_12_0@mr270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: false }",
+    "trial": "paired_repair_12_1@r0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: false }",
+    "trial": "paired_repair_12_1@r90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: false }",
+    "trial": "paired_repair_12_1@r180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: false }",
+    "trial": "paired_repair_12_1@r270"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 0, mirror_x: true }",
+    "trial": "paired_repair_12_1@mr0"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 1, mirror_x: true }",
+    "trial": "paired_repair_12_1@mr90"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      6,
+      6,
+      1
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 2, mirror_x: true }",
+    "trial": "paired_repair_12_1@mr180"
+  },
+  {
+    "failure": null,
+    "interval": 12,
+    "matched": 1146,
+    "name": "repair",
+    "origin": [
+      15,
+      100,
+      -1
+    ],
+    "swept": [
+      1,
+      6,
+      6
+    ],
+    "total": 1146,
+    "transform": "Transform { quarter_turns: 3, mirror_x: true }",
+    "trial": "paired_repair_12_1@mr270"
+  }
+]
