@@ -133,3 +133,7 @@ The [7×7×1 rig](docs/SHUTTLE.md) moves three floor stones sideways with ordina
 ## 2026-12-27 UTC · Eight panels on one lever and a separate center transfer
 
 The [perimeter tests](docs/PERIMETER.md) show that the two lower pulse paths can share their first edge and stagger their next edges. A lamp and dropper pair operates eight panels and restores the full grid from two clicks per cycle. The passage remains blocked by the center stone. Java and Tickwright agreed on 181,212 events across 20 fixtures. A separate breadth-first search found a sliding floor piston that reaches the center. Its upper lever drives five panels and six external levers complete the sequence. Twelve Java cycles matched every stage, including 12 walkable openings and 12 exact resets. The full rig measures 7×8×3.
+
+## 2026-12-27 UTC · Observer feedback for the center
+
+The [moving piston experiment](docs/GLIDE.md) removed one side piston and used three observers to trigger the center pull from the floor piston. The mechanism and its five test levers now fit in a single 7×9 plane. All 12 Java cycles opened and reset, with matching simulator traces over 92,880 events. The input script still needs 32 clicks to open and six to close. The next routing problem is to generate those movements from the two input edges while shrinking the box.

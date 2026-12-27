@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "glide":
+        import glide
+
+        yield from glide.cases(lever)
+        return
     if mode == "pocket":
         import pocket
 
@@ -301,7 +306,7 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
         )
-    if mode in ("corner", "cornerfast"):
+    if mode in ("corner", "cornerfast", "glide"):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
@@ -410,6 +415,10 @@ def analyze(root, mode):
         import pocket
 
         grade = pocket.grade
+    if mode == "glide":
+        import glide
+
+        grade = glide.grade
     report = {}
     for f, frames in cases(mode):
         name = f["id"] + ".json"
@@ -558,6 +567,7 @@ def main():
             "shuttle",
             "perimeter",
             "pocket",
+            "glide",
             "handoff",
             "six",
             "trim",

@@ -141,7 +141,9 @@ def cases(lever):
         yield case(lever, site, delay)
 
 
-def grade(f, frames, tr):
+def grade(f, frames, tr, *, plane=2, raise_by=0):
+    panel = {(x, y + raise_by) for x, y in PANEL}
+    ring = {(x, y + raise_by) for x, y in RING}
     require(
         "unsupported" not in tr
         and tr["fixture"] == f["id"]
@@ -152,7 +154,7 @@ def grade(f, frames, tr):
     require(sorted(tr["initial"]) == f["blocks"], "setup")
     g = {tuple(e[:3]): e[3] for e in tr["initial"]}
     initial = g.copy()
-    require(all(g.get((*q, 2)) == p.STONE for q in PANEL), "initial closure")
+    require(all(g.get((*q, plane)) == p.STONE for q in panel), "initial closure")
     writes = [e for e in tr["entries"] if e["kind"] == "set"]
     require(
         [
@@ -188,8 +190,8 @@ def grade(f, frames, tr):
         require(not diff, f"{f['name']} stage at {t} differs at {diff}")
         if opened:
             require(
-                all(q[:2] not in PANEL for q in g)
-                and all(g.get((*q, 2)) == p.STONE for q in RING),
+                all(q[:2] not in panel for q in g)
+                and all(g.get((*q, plane)) == p.STONE for q in ring),
                 "blocked",
             )
             opens.append(t)

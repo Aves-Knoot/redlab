@@ -1015,3 +1015,47 @@ class Passive(unittest.TestCase):
             frames[15][2][3, 3, 2] = v.STONE
             with self.assertRaisesRegex(ValueError, "differs"):
                 p.grade(f, frames, tr)
+
+    def test_glide_java(self):
+        import glide
+
+        report = v.c.read(v.HERE / "glide.json")
+        self.assertEqual(len(report), 4)
+        for i in range(4):
+            f, frames, tr = self.load("glide", i)
+            row = glide.grade(f, frames, tr)
+            self.assertEqual(row, report[f["name"]])
+            self.assertEqual(f["size"], [7, 9, 1])
+            self.assertEqual(row["stages"], 78)
+            self.assertEqual(row["uses"], 114)
+            self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 5)
+            self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+            self.assertFalse(any(tr["probe"]["walkable"][t] for t in row["resets"]))
+            # Each center pull follows the release of the floor lever by eight ticks.
+            delay = f["ticks"] // 99
+            for cycle in range(3):
+                t = (cycle * 33 + 14) * delay + 1
+                self.assertEqual(
+                    [e["pos"] for e in f["stimuli"] if t <= e["tick"] <= t + 10],
+                    [[4, 1, 0]],
+                )
+                writes = [
+                    (e["tick"] - t, e["pos"], e["state"])
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and t <= e["tick"] <= t + 10
+                ]
+                self.assertIn((6, [3, 2, 0], glide.rim.piston("up", True)), writes)
+                self.assertIn((8, [3, 4, 0], v.AIR), writes)
+                self.assertIn((10, [3, 3, 0], v.STONE), writes)
+            # A false frame and an out-of-plane write must each fail.
+            target = next(g for t, o, g in frames if o)
+            target[3, 4, 0] = v.STONE
+            with self.assertRaisesRegex(ValueError, "differs"):
+                glide.grade(f, frames, tr)
+            del target[3, 4, 0]
+            tr["entries"].insert(
+                0, dict(tick=1, kind="set", pos=[3, 4, 1], state=v.STONE)
+            )
+            with self.assertRaisesRegex(ValueError, "outside box"):
+                glide.grade(f, frames, tr)
