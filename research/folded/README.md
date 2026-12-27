@@ -32,7 +32,7 @@ Coordinates are zero-based and all components have Z = 0. In the four-control ri
 
 The checks use TickWright targeting Java 26.3. After 140 warmup ticks with placement and removal of scaffolding, require the complete initial layout. Each of four 75-tick cycles checks all nine stone cells on ticks 30 through 33, then checks every cell against the initial layout at tick 75. Other sampled ticks check a fixed stone beside the feeder. These endpoint checks allow intermediate bounce and do not establish physical reach or a manual operating procedure.
 
-The archived [three-control](three/matrix.json) and [four-control](four/matrix.json) results are **simulator only**. Each covers the eight transforms at (0, 100, 0) and (15, 100, −1). Keep any independent Minecraft evidence separate.
+The archived [three-control](three/matrix.json) and [four-control](four/matrix.json) results are **simulator only**. Each covers the eight transforms at (0, 100, 0) and (15, 100, −1). The separate [three-control Java archive](../../evidence/planar-three.zip) and [four-control Java archive](../../evidence/planar-four.zip) each match all sixteen trials and all ordered events in the corresponding server run. That gives 64 cycles per design. Both require several timed switches. The fixtures use a single input schedule per design and have no reload coverage.
 
 Run in the repository root with fresh output paths.
 

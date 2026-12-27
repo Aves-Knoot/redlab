@@ -4,7 +4,7 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
-The [7×7 piston mechanism](docs/PLANAR_DRIVES.md) cycled 24 times on the vanilla server using twelve external controls. The rig needs 7×7×3 with controls. Fitting automatic wiring into the single layer remains unsolved. The [smaller single-input prototype](docs/FOLDED.md) passed 384 cycles at volume 189 with exposed backing. See the [category and version review](docs/THREE_RECORDS.md).
+Two [single-layer mechanisms](research/folded/README.md) ran in vanilla with three and four timed levers. The [7×7 piston mechanism](docs/PLANAR_DRIVES.md) cycled 24 times on the vanilla server using twelve external controls. The rig needs 7×7×3 with controls. Fitting automatic wiring into the single layer remains unsolved. The [smaller single-input prototype](docs/FOLDED.md) passed 384 cycles at volume 189 with exposed backing. See the [category and version review](docs/THREE_RECORDS.md).
 
 The [one-lever 3×3 prototype](docs/PLAIN_AUDIT.md) completed 384 cycles on Java 26.3. Its 7×9×4 box and exposed adhesive backing leave the compact, seamless challenge open. Read [how the search narrows candidates](docs/THREE_GENERATOR.md#which-selection-method-finds-a-working-timing).
 
