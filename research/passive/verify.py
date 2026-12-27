@@ -1,0 +1,360 @@
+"""Capture or replay two external-control experiments on the 7×7 exchange."""
+
+import argparse
+from itertools import product
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import sys
+from zipfile import ZipFile, ZIP_DEFLATED
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "drives"))
+import opposed  # noqa: E402
+from rig import c, ORIGINS, BINARY, monitor, require, PANEL, RING  # noqa: E402
+
+DRIVE = json.loads((HERE / "drive.json").read_bytes())
+REAR = {
+    (6, 0): ((6, 1, 1), (5, 1, 1), "wall", "east"),
+    (6, 5): ((6, 4, 1), (6, 3, 1), "floor", "east"),
+    (5, 6): ((4, 6, 1), (5, 6, 1), "wall", "west"),
+}
+SHARED = (3, 6, 1)
+STONE = "minecraft:stone"
+AIR = "minecraft:air"
+
+
+def lever(face, facing, active):
+    return f"minecraft:lever[face={face},facing={facing},powered={str(active).lower()}]"
+
+
+def build(site, h, late=None):
+    d = DRIVE
+    bank = late is not None
+    g = {(x, y, 0): b for x, y, b in d["states"][0]}
+    controls = {}
+    g[6, 5, 0] = "minecraft:observer[facing=up,powered=false]"
+    for (x, y), _, active in d["ports"]:
+        mount = d["levers"].get(f"{x},{y}")
+        if mount:
+            q = (x, y, 0)
+            face, side = (
+                (mount, "east") if mount in ("floor", "ceiling") else ("wall", mount)
+            )
+        else:
+            q, pad, face, side = REAR[x, y]
+            g[pad] = "minecraft:glass"
+        controls[x, y] = q
+        g[q] = lever(face, side, active)
+    if bank:
+        for p in [(0, 0, 0), (0, 6, 0), (5, 6, 1)]:
+            del g[p]
+        # Choose the timing of the left bank or the last top piston for all five.
+        for key in [(0, 1), (0, 5), (2, 6), (5, 6)]:
+            del g[controls[key]]
+            controls[key] = SHARED if key == ((5, 6) if late else (0, 5)) else None
+        g[4, 6, 1] = STONE
+        g[SHARED] = lever("wall", "west", True)
+        g[1, 5, 0] = "minecraft:target[power=0]"
+        for x, y in [(0, 4), (1, 5), (2, 6)]:
+            east = "up" if x < 2 else "side"
+            north = "side" if x == 1 else "none"
+            g[x, y, 1] = (
+                f"minecraft:redstone_wire[east={east},north={north},power={13 + x},south=none,west=side]"
+            )
+            g[x, y - 1, 1] = STONE
+    blocks = sorted([*p, v] for p, v in g.items())
+    events = []
+    frames = []
+    t = 1
+    for _ in range(3):
+        for i, (step, duration) in enumerate(
+            zip(d["steps"], d["durations"], strict=True), 1
+        ):
+            for p, op in step:
+                q = controls[tuple(p)]
+                if q is None:
+                    continue
+                events.append(dict(tick=t, pos=list(q), action="use"))
+                require(("powered=true" in g[q]) == (op == "-"), "switch polarity")
+                if op == "!":
+                    events.append(dict(tick=t + 1, pos=list(q), action="use"))
+                else:
+                    g[q] = (
+                        g[q].split("powered=")[0]
+                        + "powered="
+                        + str(op == "+").lower()
+                        + "]"
+                    )
+            t += h if duration == 8 else duration
+            if i not in d["checkpoints"]:
+                continue
+            expected = {(x, y, 0): b for x, y, b in d["states"][i]}
+            for p in (
+                set(controls.values()) | {(6, 5, 0)} | {p for p in g if p[2] == 1}
+            ) - {None}:
+                expected[p] = g[p]
+            if bank:
+                for p in [(0, 0, 0), (0, 6, 0)]:
+                    del expected[p]
+                expected[1, 5, 0] = g[1, 5, 0]
+                powered = "powered=true" in g[SHARED]
+                template = {
+                    (x, y, 0): b for x, y, b in d["states"][0 if powered else 15]
+                }
+                # Three west pistons and two top pistons now move together.
+                for a in range(3):
+                    for p in [(a, y, 0) for y in (2, 3, 4)] + [
+                        (x, 6 - a, 0) for x in (3, 4)
+                    ]:
+                        if p in template:
+                            expected[p] = template[p]
+                        else:
+                            expected.pop(p, None)
+                if not powered:
+                    for x in range(3):
+                        p = x, x + 4, 1
+                        expected[p] = g[p].replace(f"power={13 + x}", "power=0")
+            frames.append((t - 1, i, expected))
+    name = f"bank_{site}_{h}_{late}" if bank else f"passive_{site}_{h}"
+    return dict(
+        format=1,
+        id=name + "@r0",
+        name=name,
+        transform="r0",
+        levels=c.STAGES,
+        size=[7, 7, 2],
+        origin=ORIGINS[site],
+        margin=3,
+        settle=1,
+        ticks=t - 1,
+        blocks=blocks,
+        stimuli=events,
+    ), frames
+
+
+def cases(mode):
+    if mode == "opposed":
+        yield from opposed.cases()
+        return
+    bank = mode == "bank"
+    for site, h, late in product(range(2), (7, 8, 11), range(2) if bank else [None]):
+        yield build(site, h, late)
+
+
+def observe(mode):
+    if mode == "opposed":
+        return opposed.observe()
+    s = monitor()
+    for old, new in [
+        ("origin.offset(x,y,2)", "origin.offset(x,y,0)"),
+        ("row.add(2); row.add(mask);", "row.add(0); row.add(mask);"),
+        (
+            "origin.offset(2,2,-1),origin.offset(4,4,5)",
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+        ),
+    ]:
+        require(s.count(old) == 1, "monitor drift")
+        s = s.replace(old, new)
+    return s
+
+
+def score(f, frames, tr):
+    require(
+        "unsupported" not in tr
+        and tr["fixture"] == f["id"]
+        and tr["origin"] == f["origin"]
+        and tr["ticks"] == f["ticks"],
+        "trace identity",
+    )
+    require(sorted(tr["initial"]) == f["blocks"], "setup")
+    grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
+    initial = grid.copy()
+    split = f["size"] == [6, 9, 2]
+    plane = int(split)
+    opening = opposed.HOLE if split else PANEL
+    rim = {(x - 1, y + 1) for x, y in RING} if split else RING
+    late = []
+    it = iter(frames)
+    frame = next(it)
+    clicks = []
+    uses = [(e["tick"], e["pos"]) for e in f["stimuli"]]
+    writes = 0
+    observer = []
+    opens = []
+    last = 0
+    for e in tr["entries"] + [{"tick": f["ticks"] + 1, "kind": "end"}]:
+        tick = e["tick"]
+        require(last <= tick <= f["ticks"] + 1, "nonmonotone")
+        last = tick
+        while frame and tick > frame[0]:
+            t, i, target = frame
+            if target != grid:
+                delta = [
+                    p
+                    for p in sorted(set(grid) | set(target))
+                    if grid.get(p) != target.get(p)
+                ]
+                if split and i not in (15, 24):
+                    late.append(t)
+                else:
+                    raise ValueError(f"{f['name']} stage {i} differs at {delta}")
+            if i == 15:
+                require(
+                    all(p[:2] not in opening for p in grid)
+                    and all(grid.get((*p, plane)) == STONE for p in rim),
+                    "aperture or rim",
+                )
+                opens.append(t)
+            if i == (24 if split else 20):
+                require(
+                    grid == initial
+                    and all(grid.get((*p, plane)) == STONE for p in opening),
+                    "reset",
+                )
+            frame = next(it, None)
+        if e["kind"] == "set":
+            p = tuple(e["pos"])
+            require(
+                all(0 <= a < b for a, b in zip(p, f["size"], strict=True)),
+                "write outside box",
+            )
+            writes += 1
+            if e["state"].startswith("minecraft:lever["):
+                clicks.append((tick, list(p)))
+            if p == (4, 0, 0) and "powered=true" in e["state"]:
+                observer.append(tick)
+            if e["state"] == AIR:
+                grid.pop(p, None)
+            else:
+                grid[p] = e["state"]
+    require(
+        clicks == uses
+        and len(opens) == 3
+        and grid == initial
+        and frame is None
+        and (split or observer),
+        "incomplete",
+    )
+    return dict(
+        uses=len(uses),
+        stages=len(frames),
+        opens=opens,
+        events=len(tr["entries"]),
+        writes=writes,
+        **({"late": late} if split else {"observer": observer}),
+    )
+
+
+def analyze(root, mode):
+    report = {}
+    for f, frames in cases(mode):
+        name = f["id"] + ".json"
+        require(f == c.read(root / "fixtures" / name), "fixture drift")
+        java = c.read(root / "vanilla" / name)
+        sim = c.read(root / "engine" / name)
+        require(
+            java["mc_version"] == "26.3"
+            and java["source"] == "vanilla"
+            and java["levels"] == c.STAGES,
+            "capture identity",
+        )
+        probe = java["probe"]
+        require(
+            probe["settle"] == 1
+            and not probe["static_issues"]
+            and len(probe["entities"]) == f["ticks"] + 1
+            and not any(probe["entities"]),
+            "invalid setup",
+        )
+        require(
+            java["entries"] == sim["entries"] and probe["powers"] == sim["powers"],
+            "ordered trace or power mismatch",
+        )
+        row = score(f, frames, java)
+        require(row == score(f, frames, sim), "score mismatch")
+        require(
+            all(t in probe["flips"] or t in row.get("late", []) for t, _, _ in frames)
+            and all(probe["walkable"][t] for t in row["opens"]),
+            "unsettled or blocked",
+        )
+        report[f["name"]] = row
+    return report
+
+
+def members(mode):
+    return {
+        f"{kind}/{f['id']}.json"
+        for f, _ in cases(mode)
+        for kind in ("fixtures", "vanilla")
+    }
+
+
+def save(root, mode, path, report):
+    with ZipFile(path, "x", ZIP_DEFLATED, compresslevel=9) as z:
+        hashes = {}
+        for name in sorted(members(mode) | {"report.json"}):
+            data = (
+                json.dumps(report, indent=2).encode()
+                if name == "report.json"
+                else (root / name).read_bytes()
+            )
+            z.writestr(name, data)
+            hashes[name] = sha256(data).hexdigest()
+        z.writestr("sha256.json", json.dumps(hashes, sort_keys=True, indent=2))
+
+
+def restore(root, mode, path):
+    with ZipFile(path) as z:
+        names = members(mode) | {"report.json"}
+        require(
+            set(z.namelist()) == names | {"sha256.json"}
+            and len(z.namelist()) == len(names) + 1,
+            "archive manifest",
+        )
+        require(all(i.file_size < 8_000_000 for i in z.infolist()), "oversized member")
+        hashes = json.loads(z.read("sha256.json"))
+        require(set(hashes) == names, "manifest incomplete")
+        (root / "vanilla").mkdir()
+        for name in sorted(names):
+            data = z.read(name)
+            require(sha256(data).hexdigest() == hashes[name], "capture digest")
+            if name.startswith("vanilla/"):
+                (root / name).write_bytes(data)
+            elif name.startswith("fixtures/"):
+                require(data == (root / name).read_bytes(), "fixture changed")
+        return json.loads(z.read("report.json"))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--mode", choices=["live", "bank", "opposed"], default="live")
+    g = parser.add_mutually_exclusive_group()
+    g.add_argument("--replay", type=Path)
+    g.add_argument("--archive", type=Path)
+    args = parser.parse_args()
+    root = args.out.resolve()
+    (root / "fixtures").mkdir(parents=True)
+    for f, _ in cases(args.mode):
+        c.dump(root / "fixtures" / (f["id"] + ".json"), f)
+    if args.replay:
+        expected = restore(root, args.mode, args.replay)
+    else:
+        require(c.capture(root, observe(args.mode)) == 0, "capture failed")
+    subprocess.run(
+        [BINARY.with_name("control_trace"), root / "fixtures", root / "engine"],
+        check=True,
+    )
+    report = analyze(root, args.mode)
+    if args.replay:
+        require(expected == report, "archived score changed")
+    c.dump(root / "report.json", report)
+    if args.archive:
+        save(root, args.mode, args.archive, report)
+    print(len(report), "cases,", sum(r["events"] for r in report.values()), "events")
+
+
+if __name__ == "__main__":
+    main()

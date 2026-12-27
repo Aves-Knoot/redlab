@@ -26,3 +26,5 @@
 - Added the one-lever relay sweep, enclosed Java matrices, event replay and settled restart checks.
 - Shared the two conflicting 7×7 power positions and tested supported levers with explicit moving stages.
 - Compared both imported 3×3 designs in a hallway and measured the one-cart relay's failure to reset.
+- Added bounded lever sequence search and repeated Java checks of two-layer 7×7 and 6×9 mechanisms.
+- Preserved all 40 cart discrepancies and the reusable impulse and clear incline cases.

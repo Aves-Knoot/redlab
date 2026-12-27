@@ -4,9 +4,9 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
-The [7×7 exchange](docs/PLANAR3.md) now fits every power position inside one plane in simulation. Six levers and four artificially driven observer outputs operate the mechanism. Wiring a single input into that space remains unsolved. The [separate one-lever door](docs/RELAY.md) passed 128 Java cycles in a stone hallway plus eight cycles across two restarts at 9×11×6. No qualifying record has been found.
+The [7×7 exchange](docs/PASSIVE.md) passed 36 Java cycles with six precisely timed levers. The 7×7×2 rig includes a three-step dust line that drives five pistons with one switch. The [6×9 mechanism](docs/ALTERNATIVE.md) also operates with an extra control layer. Neither design has automatic wiring inside the target volume. The [separate one-lever door](docs/RELAY.md) passed 128 Java cycles in a stone hallway plus eight cycles across two restarts at 9×11×6. No qualifying record has been found.
 
-See the [two imported controls in a hallway](docs/THREE_HALL.md), [one-cart reset failure](docs/CART.md), [category review](docs/THREE_RECORDS.md) and [earlier 7×7 vanilla test with external controls](docs/PLANAR_DRIVES.md).
+See the [two imported controls in a hallway](docs/THREE_HALL.md), [automatic minecart return and simulator discrepancy](docs/CART_RETURN.md), [category review](docs/THREE_RECORDS.md) and [earlier 7×7 vanilla test with external controls](docs/PLANAR_DRIVES.md).
 
 The [one-lever 3×3 prototype](docs/PLAIN_AUDIT.md) completed 384 cycles on Java 26.3. Its 7×9×4 box and exposed adhesive backing leave the compact, seamless challenge open. Read [how the search narrows candidates](docs/THREE_GENERATOR.md#which-selection-method-finds-a-working-timing).
 

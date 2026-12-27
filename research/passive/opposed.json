@@ -1,0 +1,160 @@
+{
+  "opposed_0_4_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      60,
+      156,
+      252
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_0_4_2": {
+    "events": 18588,
+    "late": [
+      64,
+      68,
+      160,
+      164,
+      256,
+      260
+    ],
+    "opens": [
+      60,
+      156,
+      252
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_0_6_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      90,
+      234,
+      378
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_0_6_2": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      90,
+      234,
+      378
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_0_8_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      120,
+      312,
+      504
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_0_8_2": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      120,
+      312,
+      504
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_4_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      60,
+      156,
+      252
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_4_2": {
+    "events": 18588,
+    "late": [
+      64,
+      68,
+      160,
+      164,
+      256,
+      260
+    ],
+    "opens": [
+      60,
+      156,
+      252
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_6_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      90,
+      234,
+      378
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_6_2": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      90,
+      234,
+      378
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_8_1": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      120,
+      312,
+      504
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  },
+  "opposed_1_8_2": {
+    "events": 18591,
+    "late": [],
+    "opens": [
+      120,
+      312,
+      504
+    ],
+    "stages": 72,
+    "uses": 192,
+    "writes": 1107
+  }
+}

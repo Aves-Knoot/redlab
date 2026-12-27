@@ -49,3 +49,7 @@ The [folded route study](docs/EXTENDERS.md) generated 440 layouts and tested two
 ### Single-input relay and planar timing
 
 Four workers tested 256 [relay settings](docs/RELAY.md) in 3.86 seconds, including export of the reference. Four passed two constructed cycles in simulation. No cases were unsupported. The two 16-case Java matrices for the enclosed build took 252.9 seconds combined with one JVM at a time, a 2 GiB heap limit and two active processors. The [separate planar sweep](docs/PLANAR3.md) screened 5,376 programmed timing choices. Its 72 passes use forced signals and have no complete-build success rate.
+
+### Passive pulse search
+
+The [bounded routes](research/passive/routes.json) explored 5,500 simulated transitions from 395 dequeued states. Paths were replayed from the original closed state. The timing sweep independently evaluated 1,680 settings across three cycles with early rejection. It matched 90, missed an expected state in 1,508 and rejected 82 for motion beyond 7×7. These trials still used three software outputs. The physical rigs use separate levers behind the mechanism. Their [server counts and limitations](docs/PASSIVE.md) are separate from the timing sweep.
