@@ -99,6 +99,29 @@ dependencies = [
  "anyhow",
  "serde",
  "serde_json",
+ "tickwright-engine",
+ "tickwright-trace",
+]
+
+[[package]]
+name = "tickwright-engine"
+version = "0.1.0"
+source = "git+https://github.com/httptim/tickwright?rev=5ad71da4b5449da3605185c91049beb7459fe28a#5ad71da4b5449da3605185c91049beb7459fe28a"
+dependencies = [
+ "anyhow",
+ "serde",
+ "serde_json",
+ "tickwright-trace",
+]
+
+[[package]]
+name = "tickwright-trace"
+version = "0.1.0"
+source = "git+https://github.com/httptim/tickwright?rev=5ad71da4b5449da3605185c91049beb7459fe28a#5ad71da4b5449da3605185c91049beb7459fe28a"
+dependencies = [
+ "anyhow",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

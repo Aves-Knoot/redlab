@@ -1,4 +1,5 @@
 mod motion;
+mod ports;
 use anyhow::{Context, Result, ensure};
 use motion::{Grid, LENGTH, Outcome, WIDTH, adhesive, closed, cycle, payload, toggle};
 use serde::{Deserialize, Serialize};
@@ -178,13 +179,13 @@ struct Counts {
     stone_frame_cycles: usize,
 }
 
-fn search(config: &Config) -> Result<Value> {
+fn search(config: &Config, mut visit: impl FnMut(&Witness) -> Result<()>) -> Result<Value> {
     let mut counts = Counts::default();
     let mut fewest: Option<Witness> = None;
     let mut smooth: Option<Witness> = None;
     let light = |p: &Witness| (p.pistons, p.path.len(), p.sticky_payload, p.sticky_frame);
     let covered = |p: &Witness| (p.sticky_frame, p.sticky_payload, p.pistons, p.path.len());
-    let mut evaluate = |initial, start| {
+    let mut evaluate = |initial, start| -> Result<()> {
         let (result, n) = cycle(
             initial,
             start,
@@ -198,6 +199,7 @@ fn search(config: &Config) -> Result<Value> {
             Outcome::Exhausted => counts.exhausted_within_bound += 1,
             Outcome::Witness(path) => {
                 let w = Witness::new(initial, start, path);
+                visit(&w)?;
                 counts.cycles += 1;
                 counts.all_stone_cycles += usize::from(w.sticky_payload == 0);
                 counts.stone_frame_cycles += usize::from(w.sticky_frame == 0);
@@ -209,6 +211,7 @@ fn search(config: &Config) -> Result<Value> {
                 }
             }
         }
+        Ok(())
     };
     let row_count = config.rows.len();
     for low in [1, 2] {
@@ -227,7 +230,7 @@ fn search(config: &Config) -> Result<Value> {
                         code % row_count,
                     ]
                     .map(|i| config.rows[i].as_str());
-                    evaluate(layout(low, drives, rows), low * 2);
+                    evaluate(layout(low, drives, rows), low * 2)?;
                 }
             }
         }
@@ -251,7 +254,7 @@ fn run(config: &Config) -> Result<Value> {
             continue;
         }
         if common.is_none() {
-            common = Some(search(config)?);
+            common = Some(search(config, |_| Ok(()))?);
         }
         let x = (w - WIDTH) / 2;
         let y = (h - LENGTH) / 2;
@@ -278,7 +281,17 @@ fn main() -> Result<()> {
         .nth(1)
         .context("usage: three-motion <config.json>")?;
     let config: Config = serde_json::from_str(&fs::read_to_string(path)?)?;
-    println!("{}", serde_json::to_string_pretty(&run(&config)?)?);
+    let result = match env::args().nth(2) {
+        Some(mode) if mode == "--ports" => {
+            let dir = env::args()
+                .nth(3)
+                .context("expected a fresh directory after --ports")?;
+            ports::analyze(&config, std::path::Path::new(&dir))?
+        }
+        None => run(&config)?,
+        _ => anyhow::bail!("usage: three-motion <config.json> [--ports directory]"),
+    };
+    println!("{}", serde_json::to_string_pretty(&result)?);
     Ok(())
 }
 

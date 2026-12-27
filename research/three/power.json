@@ -1,0 +1,1164 @@
+{
+  "boxes_with_planar_lane": [
+    {
+      "box": [
+        5,
+        11,
+        1
+      ],
+      "counts": {
+        "direct": 288,
+        "forbidden_strokes": 56,
+        "immediate": 0,
+        "legal_replays": 652,
+        "queued_extra_address": 28,
+        "settled": 144,
+        "settled_pass": 144,
+        "simulated_fail": 28,
+        "simulated_pass": 260,
+        "stone_frame_settled": 0
+      }
+    },
+    {
+      "box": [
+        6,
+        9,
+        1
+      ],
+      "counts": {
+        "direct": 272,
+        "forbidden_strokes": 0,
+        "immediate": 0,
+        "legal_replays": 652,
+        "queued_extra_address": 68,
+        "settled": 136,
+        "settled_pass": 136,
+        "simulated_fail": 0,
+        "simulated_pass": 272,
+        "stone_frame_settled": 0
+      }
+    },
+    {
+      "box": [
+        4,
+        13,
+        1
+      ],
+      "counts": {
+        "direct": 192,
+        "forbidden_strokes": 110,
+        "immediate": 0,
+        "legal_replays": 652,
+        "queued_extra_address": 50,
+        "settled": 96,
+        "settled_pass": 96,
+        "simulated_fail": 38,
+        "simulated_pass": 154,
+        "stone_frame_settled": 2
+      }
+    },
+    {
+      "box": [
+        5,
+        10,
+        1
+      ],
+      "counts": {
+        "direct": 280,
+        "forbidden_strokes": 56,
+        "immediate": 0,
+        "legal_replays": 652,
+        "queued_extra_address": 86,
+        "settled": 136,
+        "settled_pass": 136,
+        "simulated_fail": 28,
+        "simulated_pass": 252,
+        "stone_frame_settled": 0
+      }
+    }
+  ],
+  "config": {
+    "boxes": [
+      [
+        5,
+        11,
+        1
+      ],
+      [
+        6,
+        9,
+        1
+      ],
+      [
+        4,
+        13,
+        1
+      ],
+      [
+        5,
+        10,
+        1
+      ],
+      [
+        5,
+        5,
+        2
+      ],
+      [
+        7,
+        7,
+        1
+      ]
+    ],
+    "double_stage_masks": [
+      1,
+      2,
+      4
+    ],
+    "max_states_per_layout": 4096,
+    "max_strokes": 12,
+    "replays": 4,
+    "rows": [
+      "SSS",
+      "SLS",
+      "SHS",
+      "LSL",
+      "HSH",
+      "LLL",
+      "HHH"
+    ],
+    "single_stage_masks": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  "examples": {
+    "direct": {
+      "aperture": [
+        1,
+        4
+      ],
+      "initial_rows": [
+        "^..",
+        "^..",
+        "LLL",
+        "SSS",
+        "...",
+        "...",
+        "...",
+        "SLS",
+        ".v."
+      ],
+      "sequence": [
+        {
+          "base": [
+            1,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": true,
+          "support": [
+            0,
+            1
+          ],
+          "tick": 1
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": true,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 7
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": true,
+          "lever": [
+            0,
+            8
+          ],
+          "power": true,
+          "support": [
+            1,
+            8
+          ],
+          "tick": 13
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": false,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 19
+        },
+        {
+          "base": [
+            1,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": false,
+          "support": [
+            0,
+            1
+          ],
+          "tick": 25
+        },
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            1
+          ],
+          "power": true,
+          "support": [
+            3,
+            1
+          ],
+          "tick": 31
+        },
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            1
+          ],
+          "power": false,
+          "support": [
+            3,
+            1
+          ],
+          "tick": 37
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": false,
+          "support": [
+            1,
+            8
+          ],
+          "tick": 43
+        }
+      ],
+      "size": [
+        5,
+        10,
+        1
+      ],
+      "trial": {
+        "extra_queues": 1,
+        "first_mismatch": null,
+        "forbidden": 0,
+        "missed": 0
+      }
+    },
+    "failed": {
+      "aperture": [
+        1,
+        5
+      ],
+      "initial_rows": [
+        "^..",
+        "^..",
+        "LSL",
+        "LLL",
+        "...",
+        "...",
+        "...",
+        "HSH",
+        "vvv"
+      ],
+      "sequence": [
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": true,
+          "support": [
+            1,
+            0
+          ],
+          "tick": 1
+        },
+        {
+          "base": [
+            1,
+            3
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": true,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 7
+        },
+        {
+          "base": [
+            1,
+            9
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": true,
+          "support": [
+            0,
+            9
+          ],
+          "tick": 13
+        },
+        {
+          "base": [
+            3,
+            9
+          ],
+          "closed": true,
+          "lever": [
+            3,
+            10
+          ],
+          "power": true,
+          "support": [
+            4,
+            10
+          ],
+          "tick": 19
+        },
+        {
+          "base": [
+            1,
+            9
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": false,
+          "support": [
+            0,
+            9
+          ],
+          "tick": 25
+        },
+        {
+          "base": [
+            1,
+            3
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": false,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 31
+        },
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": false,
+          "support": [
+            1,
+            0
+          ],
+          "tick": 37
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            2
+          ],
+          "power": true,
+          "support": [
+            3,
+            2
+          ],
+          "tick": 43
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            2
+          ],
+          "power": false,
+          "support": [
+            3,
+            2
+          ],
+          "tick": 49
+        },
+        {
+          "base": [
+            3,
+            9
+          ],
+          "closed": false,
+          "lever": [
+            3,
+            10
+          ],
+          "power": false,
+          "support": [
+            4,
+            10
+          ],
+          "tick": 55
+        }
+      ],
+      "size": [
+        5,
+        11,
+        1
+      ],
+      "trial": {
+        "extra_queues": 2,
+        "first_mismatch": "tick 24 at [2, 8, 0] expected minecraft:air, got minecraft:piston_head[facing=down,short=false,type=sticky]",
+        "forbidden": 2,
+        "missed": 0
+      }
+    },
+    "settled": {
+      "aperture": [
+        1,
+        2
+      ],
+      "initial_rows": [
+        ".^.",
+        "SLS",
+        "...",
+        "...",
+        "...",
+        "SSS",
+        "LLL",
+        "v..",
+        "v.."
+      ],
+      "sequence": [
+        {
+          "base": [
+            2,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": true,
+          "support": [
+            1,
+            0
+          ],
+          "tick": 1
+        },
+        {
+          "base": [
+            1,
+            8
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": true,
+          "support": [
+            0,
+            9
+          ],
+          "tick": 7
+        },
+        {
+          "base": [
+            1,
+            6
+          ],
+          "closed": true,
+          "lever": [
+            0,
+            5
+          ],
+          "power": true,
+          "support": [
+            0,
+            6
+          ],
+          "tick": 13
+        },
+        {
+          "base": [
+            1,
+            6
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            5
+          ],
+          "power": false,
+          "support": [
+            0,
+            6
+          ],
+          "tick": 19
+        },
+        {
+          "base": [
+            2,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": false,
+          "support": [
+            1,
+            0
+          ],
+          "tick": 25
+        },
+        {
+          "base": [
+            1,
+            8
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": false,
+          "support": [
+            0,
+            9
+          ],
+          "tick": 31
+        },
+        {
+          "base": [
+            1,
+            7
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            7
+          ],
+          "power": true,
+          "support": [
+            3,
+            7
+          ],
+          "tick": 37
+        },
+        {
+          "base": [
+            1,
+            7
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            7
+          ],
+          "power": false,
+          "support": [
+            3,
+            7
+          ],
+          "tick": 43
+        }
+      ],
+      "size": [
+        5,
+        10,
+        1
+      ],
+      "trial": {
+        "extra_queues": 0,
+        "first_mismatch": null,
+        "forbidden": 0,
+        "missed": 0
+      }
+    },
+    "stone_frame": {
+      "aperture": [
+        0,
+        4
+      ],
+      "initial_rows": [
+        "^^^",
+        "SSS",
+        "...",
+        "...",
+        "...",
+        "SSS",
+        "LLL",
+        "..v",
+        "..v"
+      ],
+      "sequence": [
+        {
+          "base": [
+            0,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": true,
+          "support": [
+            0,
+            1
+          ],
+          "tick": 1
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            1,
+            0
+          ],
+          "power": true,
+          "support": [
+            1,
+            1
+          ],
+          "tick": 7
+        },
+        {
+          "base": [
+            2,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            0
+          ],
+          "power": true,
+          "support": [
+            2,
+            1
+          ],
+          "tick": 13
+        },
+        {
+          "base": [
+            2,
+            10
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            10
+          ],
+          "power": true,
+          "support": [
+            1,
+            10
+          ],
+          "tick": 19
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": true,
+          "lever": [
+            3,
+            7
+          ],
+          "power": true,
+          "support": [
+            3,
+            8
+          ],
+          "tick": 25
+        },
+        {
+          "base": [
+            0,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            0
+          ],
+          "power": false,
+          "support": [
+            0,
+            1
+          ],
+          "tick": 31
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            1,
+            0
+          ],
+          "power": false,
+          "support": [
+            1,
+            1
+          ],
+          "tick": 37
+        },
+        {
+          "base": [
+            2,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            0
+          ],
+          "power": false,
+          "support": [
+            2,
+            1
+          ],
+          "tick": 43
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": false,
+          "lever": [
+            3,
+            7
+          ],
+          "power": false,
+          "support": [
+            3,
+            8
+          ],
+          "tick": 49
+        },
+        {
+          "base": [
+            2,
+            10
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            10
+          ],
+          "power": false,
+          "support": [
+            1,
+            10
+          ],
+          "tick": 55
+        },
+        {
+          "base": [
+            2,
+            9
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            9
+          ],
+          "power": true,
+          "support": [
+            1,
+            9
+          ],
+          "tick": 61
+        },
+        {
+          "base": [
+            2,
+            9
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            9
+          ],
+          "power": false,
+          "support": [
+            1,
+            9
+          ],
+          "tick": 67
+        }
+      ],
+      "size": [
+        4,
+        13,
+        1
+      ],
+      "trial": {
+        "extra_queues": 0,
+        "first_mismatch": null,
+        "forbidden": 0,
+        "missed": 0
+      }
+    },
+    "swapped": {
+      "aperture": [
+        1,
+        4
+      ],
+      "initial_rows": [
+        "^..",
+        "^..",
+        "LLL",
+        "SSS",
+        "...",
+        "...",
+        "...",
+        "SLS",
+        ".v."
+      ],
+      "sequence": [
+        {
+          "base": [
+            1,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            1
+          ],
+          "power": true,
+          "support": [
+            0,
+            0
+          ],
+          "tick": 1
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": true,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 7
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": true,
+          "lever": [
+            0,
+            8
+          ],
+          "power": true,
+          "support": [
+            1,
+            8
+          ],
+          "tick": 13
+        },
+        {
+          "base": [
+            1,
+            2
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            2
+          ],
+          "power": false,
+          "support": [
+            0,
+            3
+          ],
+          "tick": 19
+        },
+        {
+          "base": [
+            1,
+            0
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            1
+          ],
+          "power": false,
+          "support": [
+            0,
+            0
+          ],
+          "tick": 25
+        },
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            1
+          ],
+          "power": true,
+          "support": [
+            3,
+            1
+          ],
+          "tick": 31
+        },
+        {
+          "base": [
+            1,
+            1
+          ],
+          "closed": false,
+          "lever": [
+            2,
+            1
+          ],
+          "power": false,
+          "support": [
+            3,
+            1
+          ],
+          "tick": 37
+        },
+        {
+          "base": [
+            2,
+            8
+          ],
+          "closed": false,
+          "lever": [
+            0,
+            8
+          ],
+          "power": false,
+          "support": [
+            1,
+            8
+          ],
+          "tick": 43
+        }
+      ],
+      "size": [
+        5,
+        10,
+        1
+      ],
+      "trial": {
+        "extra_queues": 4,
+        "first_mismatch": "tick 6 at [1, 0, 0] expected minecraft:sticky_piston[extended=true,facing=up], got minecraft:sticky_piston[extended=false,facing=up]",
+        "forbidden": 2,
+        "missed": 4
+      }
+    }
+  },
+  "layouts_in_any_box": {
+    "direct": 336,
+    "settled": 168,
+    "simulated_pass": 304
+  },
+  "model": "independent_obsidian_levers_v1",
+  "no_assignment": {
+    "box": [
+      4,
+      13,
+      1
+    ],
+    "domains": [
+      {
+        "address": [
+          0,
+          2
+        ],
+        "possible_pairs": 8
+      },
+      {
+        "address": [
+          0,
+          8
+        ],
+        "possible_pairs": 0
+      },
+      {
+        "address": [
+          0,
+          9
+        ],
+        "possible_pairs": 2
+      },
+      {
+        "address": [
+          0,
+          10
+        ],
+        "possible_pairs": 10
+      }
+    ],
+    "rows": [
+      "^..",
+      "LLL",
+      "...",
+      "...",
+      "...",
+      "SSS",
+      "LLL",
+      "v..",
+      "v.."
+    ],
+    "stroke_sites": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        9
+      ]
+    ]
+  },
+  "proposed": 652,
+  "replayed": 652,
+  "single_input_wired": 0,
+  "ticks_per_stroke": 6,
+  "vanilla_trials_this_run": 0
+}
