@@ -1,10 +1,11 @@
 //! Redstonepedia test protocol on the pinned Tickwright Level API.
+#[path = "control_trace/setup.rs"]
+mod setup;
 use anyhow::{Result, ensure};
 use std::{fs, path::PathBuf};
 use tickwright_engine::{
-    Dir, Level, Pos, Rules,
+    Dir, Level, Pos,
     blocks::{self, Kind},
-    level::flags,
     record::{Recorder, TraceRecorder},
     run,
 };
@@ -32,32 +33,7 @@ fn execute(f: &ResolvedFixture, wait: u64) -> Result<serde_json::Value> {
     let [x, y, z] = f.origin;
     let [sx, sy, sz] = f.size;
     let m = f.margin;
-    let mut level = Level::new(Rules::for_version("26.3")?);
-    let mut positions = Vec::new();
-    const RAW: i32 = flags::CLIENTS
-        | flags::KNOWN_SHAPE
-        | flags::SUPPRESS_DROPS
-        | flags::SKIP_BLOCK_ENTITY_SIDEEFFECTS
-        | flags::SKIP_ON_PLACE;
-    for (dx, dy, dz, s) in &f.blocks {
-        let p = Pos::new(x + dx, y + dy, z + dz);
-        let state = level.reg.parse(s)?;
-        ensure!(level.kind(state) != Kind::Other, "unsupported {s}");
-        level.set_block(p, state, RAW);
-        positions.push(p);
-    }
-    for &p in &positions {
-        if level.kind_at(p) == Kind::RedstoneWire {
-            let updated = level.update_from_neighbour_shapes(level.get(p), p);
-            level.set_block(p, updated, RAW);
-        }
-    }
-    for p in positions {
-        level.neighbor_changed(p, level.block(level.get(p)));
-    }
-    for _ in 0..wait {
-        level.tick();
-    }
+    let mut level = setup::place(f, wait)?;
     let mut initial: Vec<_> = level
         .non_air()
         .map(|(p, s)| (p.x - x, p.y - y, p.z - z, level.reg.format(s)))

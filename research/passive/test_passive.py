@@ -71,6 +71,77 @@ class Passive(unittest.TestCase):
         self.assertEqual(early["status"], "mismatch")
         self.assertEqual(early["diff"][0], [[4, 4], v.STONE, v.AIR])
 
+    def test_generated_triplet(self):
+        import branch
+        import triplet
+
+        for mode, layout, uses in (("triplet", triplet, 36), ("branch", branch, 30)):
+            with self.subTest(mode=mode):
+                f, frames, tr = self.load(mode)
+                row = layout.grade(f, frames, tr, v.score)
+                self.assertEqual(
+                    row, json.loads((v.HERE / f"{mode}.json").read_bytes())[f["name"]]
+                )
+                self.assertEqual(row["uses"], uses)
+                event = next(
+                    e
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and tuple(e["pos"]) == triplet.REAR
+                )
+                event["state"] = event["state"].replace("powered=true", "powered=false")
+                with self.assertRaisesRegex(ValueError, "delayed pulses"):
+                    layout.grade(f, frames, tr, v.score)
+
+    def test_3d_prescreen(self):
+        import branch
+        import branch_search as search
+        import sequencer
+
+        bad = branch.case(v.build, v.lever, 175, 0, 0, delay=3, cycles=1)
+        good = branch.case(v.build, v.lever, 175, 0, 0, cycles=1)
+        broken = sequencer.case(v.build, v.lever, 0, 0, cycles=1, high=(41, 52, 88, 89))
+        timed = sequencer.case(v.build, v.lever, 0, 0, cycles=1)
+        a, b, c, d = search.batch([bad, good, broken, timed])
+        self.assertEqual(
+            [x["status"] for x in (a, b, c, d)],
+            ["mismatch", "matched", "mismatch", "matched"],
+        )
+        self.assertEqual([a["tick"], c["tick"]], [240, 240])
+        self.assertEqual([b["checked"], d["checked"]], [2, 2])
+        f, frames = good
+        f["stimuli"][1]["tick"] = 1
+        self.assertEqual(search.batch([(f, frames)])[0]["reason"], "bad clicks")
+
+    def test_sequencer(self):
+        import sequencer
+
+        f, frames, tr = self.load("passage", 1)
+        row = sequencer.grade_passage(f, frames, tr, v.score)
+        self.assertEqual(
+            row, json.loads((v.HERE / "passage.json").read_bytes())[f["name"]]
+        )
+        self.assertEqual((row["uses"], row["wall_cells"]), (6, 336))
+        self.assertEqual(len(f["blocks"]), 1034)
+        event = next(
+            e
+            for e in tr["entries"]
+            if e["kind"] == "set" and e["pos"] == [21, 7, sequencer.GATE]
+        )
+        event["state"] = event["state"].replace("powered=true", "powered=false")
+        with self.assertRaisesRegex(ValueError, "timing at"):
+            sequencer.grade_passage(f, frames, tr, v.score)
+
+    def test_noise_displaces_panel(self):
+        import sequencer
+
+        f, frames, tr = self.load("passage_noise")
+        row = sequencer.grade_noise(f, frames, tr)
+        self.assertFalse(row["stable_closed"])
+        self.assertEqual(row["displaced"], [[3, 4, 0], [4, 4, 0]])
+        tr["entries"].append(dict(tick=240, kind="set", pos=[4, 4, 0], state=v.STONE))
+        with self.assertRaisesRegex(ValueError, "disturbance outcome"):
+            sequencer.grade_noise(f, frames, tr)
+
     def test_routes(self):
         d, r = routes.solve()
         saved = json.loads((routes.HERE / "routes.json").read_bytes())

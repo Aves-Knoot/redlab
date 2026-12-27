@@ -1,0 +1,59 @@
+{
+  "passage_noise_1_4_2": {
+    "displaced": [
+      [
+        3,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ]
+    ],
+    "events": 528,
+    "sensor": [
+      2
+    ],
+    "stable_closed": false
+  },
+  "passage_noise_8_3_4": {
+    "displaced": [
+      [
+        3,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ]
+    ],
+    "events": 528,
+    "sensor": [
+      7
+    ],
+    "stable_closed": false
+  },
+  "passage_noise_9_3_3": {
+    "displaced": [
+      [
+        3,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ]
+    ],
+    "events": 528,
+    "sensor": [
+      7
+    ],
+    "stable_closed": false
+  }
+}

@@ -11,6 +11,8 @@
 
 ## Unreleased
 
+- Wired the sliding-floor 3×3 to one lever. Added a 3D timing screen, three schematic formats and Java evidence for full cycles and failed disturbance tests.
+
 - Added a sculk-driven floor, two physical delay lines and a shared pulse sequence for the 3×3 tests. Extended bounded route search to 9×10 and archived 96 Java cycles.
 
 - Linked research-driven goal updates while preserving the original brief.

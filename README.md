@@ -4,9 +4,11 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
+The [sliding-floor door now runs on one lever](docs/SEQUENCER.md). The [downloadable version with stone walls](discoveries/three-sequencer/README.md) passed six cycles in Java 26.3. The controller occupies a 24×10×29 box with the door. In three tests, an unconnected lever dislodged a closed panel. This build is experimental and well above record size.
+
 The [one-click perimeter circuit](docs/PERIMETER.md) clears eight panels, fills the twelve frame positions and resets from a second click in Java. It uses no vibration sensors. The center stone still blocks the opening. A [separate sliding piston with observer feedback](docs/GLIDE.md) clears the ninth stone. The [two-switch version](docs/CASCADE.md) uses torches to filter short pulses and needs 40 scripted clicks per cycle. It passed 12 Java cycles at 7×9×1. Eight ways to copy the same closing signal to both switches passed another 24 cycles. Opening still needs independent signals in the tested layouts.
 
-The [single-layer delay line](docs/VALVE.md) carries a floor signal to the ceiling and a sensor controls the left floor pistons. In a 9×10×1 test box the two remaining levers take 15 clicks to open and seven to close. Three pulses on the right are identical in both directions. The four related experiments passed 96 cycles in Java. Generating the remaining timing from one action is still open.
+The [single-layer delay line](docs/VALVE.md) carries a floor signal to the ceiling and a sensor controls the left floor pistons. In a 9×10×1 test box the two remaining levers take 15 clicks to open and seven to close. Three pulses on the right are identical in both directions. The four related experiments passed 96 cycles in Java. The [larger controller](docs/SEQUENCER.md) supplies those timings.
 
 The [combined ceiling and floor mechanism](docs/CROSSFEED.md) clears all nine cells. Three levers can follow the same sequence with delays of two and ten game ticks, reversing order to close. The fourth lever needs separate timing. The 7×8×1 rig still relies on scripted clicks. All three layouts and the timing experiments passed 84 Java cycles in total.
 

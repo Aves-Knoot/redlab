@@ -185,6 +185,31 @@ def cases(mode):
 
         yield from crossfeed.cases(build, lever, mode)
         return
+    if mode == "passage_noise":
+        import sequencer
+
+        yield from sequencer.disturbance(build, lever)
+        return
+    if mode == "passage":
+        import sequencer
+
+        yield from sequencer.passages(build, lever)
+        return
+    if mode == "sequencer":
+        import sequencer
+
+        yield from sequencer.cases(build, lever)
+        return
+    if mode == "branch":
+        import branch
+
+        yield from branch.cases(build, lever)
+        return
+    if mode == "triplet":
+        import triplet
+
+        yield from triplet.cases(build, lever)
+        return
     if mode in ("outline", "burst"):
         import outline
 
@@ -349,11 +374,26 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
         )
-    if mode in ("outline", "burst"):
+    if mode in ("sequencer", "passage", "passage_noise"):
+        s = s.replace("origin.offset(width+1,10,2)", "origin.offset(width+1,10,30)")
+    if mode in ("triplet", "branch"):
+        s = s.replace("origin.offset(width+1,10,2)", "origin.offset(width+1,10,7)")
+    if mode in (
+        "outline",
+        "burst",
+        "triplet",
+        "branch",
+        "sequencer",
+        "passage",
+        "passage_noise",
+    ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(4,4,-3),origin.offset(6,6,3)",
         )
+    if mode in ("passage", "passage_noise"):
+        require(s.count("origin.offset(6,6,3)") == 1, "hallway bounds")
+        s = s.replace("origin.offset(6,6,3)", "origin.offset(6,6,31)")
     return s
 
 
@@ -450,6 +490,10 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
+    if mode == "passage_noise":
+        import sequencer
+
+        grade = sequencer.grade_noise
     if mode in ("crossfeed", "crossfeedsolid", "floorcopy", "roofcopy", "valve"):
         grade = bind(score, floor_offset=0)
     if mode == "perimeter":
@@ -464,6 +508,22 @@ def analyze(root, mode):
         import glide
 
         grade = glide.grade
+    if mode == "passage":
+        import sequencer
+
+        grade = bind(sequencer.grade_passage, score=score)
+    if mode == "sequencer":
+        import sequencer
+
+        grade = bind(sequencer.grade, score=score)
+    if mode == "branch":
+        import branch
+
+        grade = bind(branch.grade, score=score)
+    if mode == "triplet":
+        import triplet
+
+        grade = bind(triplet.grade, score=score)
     if mode in ("outline", "burst"):
         import outline
 
@@ -537,6 +597,10 @@ def analyze(root, mode):
         )
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
+        if mode == "passage_noise":
+            require(f["ticks"] in probe["flips"], "unsettled disturbance")
+            report[f["name"]] = row
+            continue
         if mode in ("perimeter", "pitch"):
             require(
                 not any(probe["walkable"])
@@ -592,7 +656,8 @@ def restore(root, mode, path):
             and len(z.namelist()) == len(names) + 1,
             "archive manifest",
         )
-        require(all(i.file_size < 8_000_000 for i in z.infolist()), "oversized member")
+        limit = 40_000_000 if mode in ("sequencer", "passage") else 8_000_000
+        require(all(i.file_size < limit for i in z.infolist()), "oversized member")
         hashes = json.loads(z.read("sha256.json"))
         require(set(hashes) == names, "manifest incomplete")
         (root / "vanilla").mkdir()
@@ -630,6 +695,11 @@ def main():
             "riser",
             "outline",
             "burst",
+            "triplet",
+            "branch",
+            "sequencer",
+            "passage",
+            "passage_noise",
             "perimeter",
             "pocket",
             "pitch",
