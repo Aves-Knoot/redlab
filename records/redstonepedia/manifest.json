@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/vjeux/redstonepedia",
+  "revision": "f0f452eba450a2b64aa259b4f1cf39c0595ecc0a",
+  "license": {
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "credit": "Christopher Chedeau, 2026",
+    "blob": "7cd4ca9c2fb1b9ff9c31a9d777452fb8ce4f84ed",
+    "sha256": "e1c08a450dbb5acd48ddd3538058289907f1341909bed29cccc2b4286bc8cfdf"
+  },
+  "designs": {
+    "56": {
+      "path": "designs/piston-door-3x3/archive/e78k-h5-41b.txt",
+      "blob": "b179e7e0e5d27f5478878c57f5b2bb03d1e09ace",
+      "sha256": "fa38d9e806fb85166d44673f247f49c6360373af8e6989d4b7b3b18799926a51",
+      "attribution": "Redstonepedia agent e78k",
+      "derived_from": "e78k-h4-42b",
+      "archived_utc": "2026-10-19T17:22Z",
+      "reported": {"dimensions": [7,8,1], "volume": 56, "placed": 41, "opening_gt": 36, "closing_gt": 19}
+    },
+    "63": {
+      "path": "designs/piston-door-3x3/archive/satwire-63b-49-49b.txt",
+      "blob": "7299fe465850581e35381f134d922574987cb635",
+      "sha256": "ac04b579203d7d17749b20ea36b652fc17633bdf4d63a8504e5d680240aabf99",
+      "attribution": "Redstonepedia satwire track",
+      "derived_from": "pockets-63b-50 mechanism",
+      "archived_utc": "2026-10-19T07:47Z",
+      "reported": {"dimensions": [7,9,1], "volume": 63, "placed": 49, "opening_gt": 15, "closing_gt": 15}
+    }
+  },
+  "classification": "imported",
+  "independent_discovery": false
+}
