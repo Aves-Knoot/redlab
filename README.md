@@ -4,7 +4,7 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
-The [one-click perimeter circuit](docs/PERIMETER.md) clears eight panels, fills the twelve frame positions and resets from a second click in Java. It uses no vibration sensors. The center stone still blocks the opening. A [separate sliding piston with observer feedback](docs/GLIDE.md) clears the ninth stone. Its 7×9×1 rig still needs five test levers and 38 scripted clicks per cycle.
+The [one-click perimeter circuit](docs/PERIMETER.md) clears eight panels, fills the twelve frame positions and resets from a second click in Java. It uses no vibration sensors. The center stone still blocks the opening. A [separate sliding piston with observer feedback](docs/GLIDE.md) clears the ninth stone. The [two-switch version](docs/CASCADE.md) uses torches to filter short pulses and needs 40 scripted clicks per cycle. It passed 12 Java cycles at 7×9×1. Eight ways to copy the same closing signal to both switches passed another 24 cycles. Opening still needs independent signals in the tested layouts.
 
 The [7×7×1 test rig](docs/SHUTTLE.md) fits the entire mechanism and all five test levers in 49 cells. It cleared the passage and reset in 12 Java cycles. Its 18 opening clicks and 10 closing clicks disqualify it under the [single-input rule](docs/THREE_RECORDS.md).
 

@@ -1,0 +1,880 @@
+[
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2372,
+    "escapes": 0,
+    "evaluations": 5751,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10
+    ],
+    "closest": 2,
+    "depth": 34,
+    "dropped": 2131,
+    "escapes": 0,
+    "evaluations": 5590,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      8
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2349,
+    "escapes": 0,
+    "evaluations": 5842,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10,
+      17,
+      22
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2103,
+    "escapes": 0,
+    "evaluations": 5684,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2261,
+    "escapes": 20,
+    "evaluations": 5768,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2339,
+    "escapes": 0,
+    "evaluations": 5761,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10
+    ],
+    "closest": 2,
+    "depth": 34,
+    "dropped": 2160,
+    "escapes": 10,
+    "evaluations": 5582,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      8
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2422,
+    "escapes": 0,
+    "evaluations": 5873,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10
+    ],
+    "closest": 8,
+    "depth": 34,
+    "dropped": 2140,
+    "escapes": 10,
+    "evaluations": 5672,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      8,
+      17,
+      22
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2180,
+    "escapes": 27,
+    "evaluations": 5681,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2381,
+    "escapes": 0,
+    "evaluations": 5806,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      11
+    ],
+    "closest": 2,
+    "depth": 34,
+    "dropped": 2227,
+    "escapes": 24,
+    "evaluations": 5653,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9,
+      12,
+      13
+    ],
+    "closest": 7,
+    "depth": 34,
+    "dropped": 2012,
+    "escapes": 0,
+    "evaluations": 5380,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      11
+    ],
+    "closest": 8,
+    "depth": 34,
+    "dropped": 2182,
+    "escapes": 39,
+    "evaluations": 5646,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 30,
+    "depth": 34,
+    "dropped": 1755,
+    "escapes": 122,
+    "evaluations": 5362,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2343,
+    "escapes": 0,
+    "evaluations": 5851,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      14
+    ],
+    "closest": 2,
+    "depth": 34,
+    "dropped": 2317,
+    "escapes": 0,
+    "evaluations": 5820,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 30,
+    "depth": 34,
+    "dropped": 2151,
+    "escapes": 0,
+    "evaluations": 5459,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      14
+    ],
+    "closest": 8,
+    "depth": 34,
+    "dropped": 2321,
+    "escapes": 0,
+    "evaluations": 5819,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      12,
+      15,
+      17
+    ],
+    "closest": 14,
+    "depth": 34,
+    "dropped": 1941,
+    "escapes": 62,
+    "evaluations": 5370,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2372,
+    "escapes": 0,
+    "evaluations": 5751,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10
+    ],
+    "closest": 2,
+    "depth": 34,
+    "dropped": 2132,
+    "escapes": 0,
+    "evaluations": 5590,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      8
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2349,
+    "escapes": 0,
+    "evaluations": 5842,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      10,
+      17,
+      22
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2103,
+    "escapes": 0,
+    "evaluations": 5684,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2263,
+    "escapes": 20,
+    "evaluations": 5768,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2372,
+    "escapes": 0,
+    "evaluations": 5783,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9
+    ],
+    "closest": 3,
+    "depth": 34,
+    "dropped": 1819,
+    "escapes": 4,
+    "evaluations": 5309,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9,
+      17,
+      18
+    ],
+    "closest": 5,
+    "depth": 34,
+    "dropped": 2101,
+    "escapes": 0,
+    "evaluations": 5529,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      9,
+      16,
+      17
+    ],
+    "closest": 3,
+    "depth": 34,
+    "dropped": 2157,
+    "escapes": 18,
+    "evaluations": 5614,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      11
+    ],
+    "closest": 6,
+    "depth": 34,
+    "dropped": 2241,
+    "escapes": 17,
+    "evaluations": 5747,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2481,
+    "escapes": 0,
+    "evaluations": 5827,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 27,
+    "depth": 34,
+    "dropped": 1736,
+    "escapes": 0,
+    "evaluations": 4831,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 29,
+    "depth": 17,
+    "dropped": 818,
+    "escapes": 0,
+    "evaluations": 2236,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 29,
+    "depth": 34,
+    "dropped": 1645,
+    "escapes": 0,
+    "evaluations": 4813,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      15
+    ],
+    "closest": 4,
+    "depth": 31,
+    "dropped": 2064,
+    "escapes": 0,
+    "evaluations": 5254,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2336,
+    "escapes": 0,
+    "evaluations": 5743,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      0,
+      9
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 30,
+    "depth": 34,
+    "dropped": 1904,
+    "escapes": 0,
+    "evaluations": 4928,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      9,
+      10
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 30,
+    "depth": 18,
+    "dropped": 1008,
+    "escapes": 0,
+    "evaluations": 2456,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      10,
+      13
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 29,
+    "depth": 34,
+    "dropped": 1843,
+    "escapes": 0,
+    "evaluations": 4895,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      13,
+      20
+    ],
+    "status": "miss"
+  },
+  {
+    "best": [
+      1,
+      14
+    ],
+    "closest": 4,
+    "depth": 34,
+    "dropped": 2433,
+    "escapes": 0,
+    "evaluations": 5875,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 110,
+    "segment": [
+      20,
+      28
+    ],
+    "status": "miss"
+  }
+]

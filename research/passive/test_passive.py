@@ -1059,3 +1059,91 @@ class Passive(unittest.TestCase):
             )
             with self.assertRaisesRegex(ValueError, "outside box"):
                 glide.grade(f, frames, tr)
+
+    def test_cascade_and_twin_java(self):
+        import cascade
+        import glide
+
+        for mode, count, clicks, stages in (("cascade", 3, 46, 9), ("twin", 2, 40, 7)):
+            report = v.c.read(v.HERE / f"{mode}.json")
+            self.assertEqual(len(report), 4)
+            for i in range(4):
+                f, frames, tr = self.load(mode, i)
+                row = glide.grade(f, frames, tr)
+                self.assertEqual(row, report[f["name"]])
+                self.assertEqual(f["size"], [7, 9, 1])
+                self.assertEqual(row["uses"], 3 * clicks)
+                self.assertEqual(row["stages"], 3 * stages)
+                self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), count)
+                self.assertEqual(len({e["tick"] for e in f["stimuli"]}), row["uses"])
+                self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+                self.assertTrue(all(tr["probe"]["walkable"][t] for t in row["opens"]))
+                self.assertFalse(any(tr["probe"]["walkable"][t] for t in row["resets"]))
+                self.assertFalse(any("sculk" in b for x, y, z, b in f["blocks"]))
+                if mode == "twin":
+                    gap = int(f["name"].split("_")[-1])
+                    left = [
+                        e["tick"]
+                        for e in f["stimuli"]
+                        if tuple(e["pos"][:2]) == cascade.LEFT
+                        and e["tick"] <= row["resets"][0]
+                    ]
+                    edges = [
+                        e["tick"]
+                        for e in tr["entries"]
+                        if e["kind"] == "set"
+                        and e["pos"] == [1, 8, 0]
+                        and e["tick"] <= row["resets"][0]
+                    ]
+                    self.assertEqual(len(left), 18)
+                    self.assertEqual(edges, [t + 3 for t in (left[0], *left[-3:])])
+                    self.assertEqual(row["opens"][0], 218 + 6 * (gap - 24))
+                wrong = next(g for t, o, g in frames if o)
+                wrong[3, 4, 0] = v.STONE
+                with self.assertRaisesRegex(ValueError, "differs"):
+                    glide.grade(f, frames, tr)
+
+    def test_echo_clocked_search(self):
+        import cascade_search as search
+
+        rows = v.c.read(v.HERE / "cascade_search.json")
+        self.assertEqual(len(rows), 18)
+        self.assertEqual(sum(r["status"] == "reached" for r in rows), 8)
+        # Replay one hit and one miss with the same width and horizon.
+        for r in (rows[2], rows[3]):
+            lead = tuple(r["lead"])
+            result = search.batch([search.request(lead, r["lag"])])[0]
+            self.assertEqual(dict(lead=list(lead), lag=r["lag"], **result), r)
+
+    def test_echo_java(self):
+        import cascade
+        import glide
+
+        report = v.c.read(v.HERE / "echo.json")
+        self.assertEqual(len(report), 8)
+        for i in range(8):
+            f, frames, tr = self.load("echo", i)
+            row = glide.grade(f, frames, tr)
+            self.assertEqual(row, report[f["name"]])
+            _, column, lag = f["name"].split("_")
+            a, b = (
+                (cascade.LEFT, cascade.FLOOR)
+                if column == "0"
+                else (cascade.FLOOR, cascade.LEFT)
+            )
+            for start, end in zip(row["opens"], row["resets"], strict=True):
+
+                def times(p):
+                    return [
+                        e["tick"] - start
+                        for e in f["stimuli"]
+                        if start < e["tick"] <= end and tuple(e["pos"][:2]) == p
+                    ]
+
+                self.assertIn(len(times(a)), (5, 7))
+                self.assertEqual([t + int(lag) for t in times(a)], times(b))
+                self.assertTrue(tr["probe"]["walkable"][start])
+                self.assertFalse(tr["probe"]["walkable"][end])
+            f["stimuli"].pop()
+            with self.assertRaisesRegex(ValueError, "lever drift"):
+                glide.grade(f, frames, tr)

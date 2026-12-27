@@ -137,3 +137,7 @@ The [perimeter tests](docs/PERIMETER.md) show that the two lower pulse paths can
 ## 2026-12-27 UTC · Observer feedback for the center
 
 The [moving piston experiment](docs/GLIDE.md) removed one side piston and used three observers to trigger the center pull from the floor piston. The mechanism and its five test levers now fit in a single 7×9 plane. All 12 Java cycles opened and reset, with matching simulator traces over 92,880 events. The input script still needs 32 clicks to open and six to close. The next routing problem is to generate those movements from the two input edges while shrinking the box.
+
+## 2026-12-27 UTC · Two controls for the sliding piston layout
+
+[Observer feedback and a two-torch ceiling input](docs/CASCADE.md) reduced the sliding piston rig from five switches to three and then two, without vibration sensors. The two-switch rig passed 12 Java cycles. Replaying a timed signal at both levers closed it in 24 additional cycles. None of the 40 bounded searches reproduced the five tested opening segments with those same delays. Across all three experiments Java and Tickwright matched on 835,869 events. The rig measures 7×9×1 and lacks a single-action controller.

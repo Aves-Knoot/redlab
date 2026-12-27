@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "echo":
+        import cascade_search
+
+        yield from cascade_search.cases(lever)
+        return
+    if mode in ("cascade", "twin"):
+        import cascade
+
+        yield from cascade.cases(lever, mode == "twin")
+        return
     if mode == "glide":
         import glide
 
@@ -306,7 +316,7 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
         )
-    if mode in ("corner", "cornerfast", "glide"):
+    if mode in ("corner", "cornerfast", "glide", "cascade", "twin", "echo"):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
@@ -415,7 +425,7 @@ def analyze(root, mode):
         import pocket
 
         grade = pocket.grade
-    if mode == "glide":
+    if mode in ("glide", "cascade", "twin", "echo"):
         import glide
 
         grade = glide.grade
@@ -568,6 +578,9 @@ def main():
             "perimeter",
             "pocket",
             "glide",
+            "cascade",
+            "twin",
+            "echo",
             "handoff",
             "six",
             "trim",

@@ -1,0 +1,344 @@
+[
+  {
+    "clicks": [
+      1,
+      8,
+      13,
+      16,
+      26,
+      30,
+      31
+    ],
+    "depth": 39,
+    "dropped": 1809,
+    "escapes": 57,
+    "evaluations": 7270,
+    "lag": 0,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "clicks": [
+      1,
+      8,
+      13,
+      16,
+      21,
+      22,
+      27
+    ],
+    "depth": 38,
+    "dropped": 1817,
+    "escapes": 86,
+    "evaluations": 7439,
+    "lag": 1,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "clicks": [
+      1,
+      9,
+      12,
+      13,
+      17
+    ],
+    "depth": 28,
+    "dropped": 1717,
+    "escapes": 37,
+    "evaluations": 5431,
+    "lag": 2,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2135,
+    "escapes": 83,
+    "evaluations": 8179,
+    "lag": 3,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2046,
+    "escapes": 81,
+    "evaluations": 8307,
+    "lag": 4,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "clicks": [
+      1,
+      10,
+      13,
+      14,
+      26
+    ],
+    "depth": 40,
+    "dropped": 2223,
+    "escapes": 0,
+    "evaluations": 7847,
+    "lag": 5,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2423,
+    "escapes": 32,
+    "evaluations": 8158,
+    "lag": 6,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2558,
+    "escapes": 0,
+    "evaluations": 8429,
+    "lag": 7,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2733,
+    "escapes": 0,
+    "evaluations": 8820,
+    "lag": 8,
+    "lead": [
+      0,
+      5
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "clicks": [
+      1,
+      8,
+      13,
+      16,
+      26,
+      30,
+      31
+    ],
+    "depth": 39,
+    "dropped": 1809,
+    "escapes": 57,
+    "evaluations": 7270,
+    "lag": 0,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 1854,
+    "escapes": 37,
+    "evaluations": 7944,
+    "lag": 1,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "clicks": [
+      1,
+      9,
+      13,
+      14,
+      24,
+      28,
+      29
+    ],
+    "depth": 37,
+    "dropped": 1778,
+    "escapes": 40,
+    "evaluations": 7306,
+    "lag": 2,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2048,
+    "escapes": 69,
+    "evaluations": 8359,
+    "lag": 3,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "clicks": [
+      1,
+      10,
+      14,
+      15,
+      23,
+      28,
+      29
+    ],
+    "depth": 38,
+    "dropped": 1936,
+    "escapes": 62,
+    "evaluations": 7644,
+    "lag": 4,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "clicks": [
+      1,
+      11,
+      15,
+      16,
+      24,
+      29,
+      30
+    ],
+    "depth": 40,
+    "dropped": 1688,
+    "escapes": 52,
+    "evaluations": 7183,
+    "lag": 5,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "reached"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 1983,
+    "escapes": 54,
+    "evaluations": 7796,
+    "lag": 6,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2217,
+    "escapes": 60,
+    "evaluations": 8019,
+    "lag": 7,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "miss"
+  },
+  {
+    "best": [
+      1
+    ],
+    "closest": 2,
+    "depth": 42,
+    "dropped": 2446,
+    "escapes": 67,
+    "evaluations": 8205,
+    "lag": 8,
+    "lead": [
+      4,
+      1
+    ],
+    "peak": 160,
+    "status": "miss"
+  }
+]
