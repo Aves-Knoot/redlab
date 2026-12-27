@@ -1,0 +1,276 @@
+{
+  "controls": {
+    "no_sensor": {
+      "completed": 12,
+      "cycle": 1,
+      "diff": [
+        [
+          [
+            3,
+            6
+          ],
+          "minecraft:stone",
+          "minecraft:air"
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          "air",
+          "minecraft:stone"
+        ]
+      ],
+      "pending": 0,
+      "stage": 13,
+      "status": "mismatch"
+    },
+    "one_click": {
+      "completed": 2,
+      "cycle": 1,
+      "diff": [
+        [
+          [
+            2,
+            6
+          ],
+          "minecraft:stone",
+          "minecraft:air"
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          "minecraft:sticky_piston[extended=false,facing=down]",
+          "minecraft:air"
+        ],
+        [
+          [
+            3,
+            6
+          ],
+          "minecraft:stone",
+          "minecraft:sticky_piston[extended=false,facing=down]"
+        ],
+        [
+          [
+            2,
+            4,
+            0
+          ],
+          "air",
+          "minecraft:stone"
+        ],
+        [
+          [
+            2,
+            5,
+            0
+          ],
+          "air",
+          "minecraft:stone"
+        ]
+      ],
+      "pending": 0,
+      "stage": 3,
+      "status": "mismatch"
+    },
+    "single_close": {
+      "completed": 15,
+      "cycle": 1,
+      "diff": [
+        [
+          [
+            2,
+            4
+          ],
+          "minecraft:stone",
+          "minecraft:air"
+        ],
+        [
+          [
+            3,
+            6
+          ],
+          "minecraft:piston_head[facing=west,short=false,type=sticky]",
+          "minecraft:stone"
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          "minecraft:sticky_piston[extended=true,facing=west]",
+          "minecraft:sticky_piston[extended=false,facing=west]"
+        ]
+      ],
+      "pending": 0,
+      "stage": 16,
+      "status": "mismatch"
+    }
+  },
+  "trials": [
+    {
+      "delay": 1,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 1,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 2,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 2,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 3,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 3,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 4,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 4,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 1,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 1,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 2,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 2,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 3,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 3,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 5
+    },
+    {
+      "delay": 4,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 4
+    },
+    {
+      "delay": 4,
+      "result": {
+        "checked": 6,
+        "completed": 54,
+        "status": "matched"
+      },
+      "sensor": "calibrated_sculk_sensor",
+      "x": 5
+    }
+  ]
+}
