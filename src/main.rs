@@ -3,6 +3,7 @@ mod door;
 mod logic;
 mod protocol;
 mod search;
+mod synthesis;
 use anyhow::{Context, Result, ensure};
 use clap::{Parser, Subcommand};
 use protocol::{Protocol, Trial};
@@ -25,6 +26,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Derive, wire, construct and screen two-column doors
+    Synthesize { config: PathBuf, out: PathBuf },
     /// Compare generated circuits on four logic protocols
     LogicStudy { out: PathBuf },
     /// Compare optimizers on the Nucleation-derived two-by-two door
@@ -80,6 +83,7 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,
         Cmd::Search { config, out } => search::run(Some(&config), &out)?,
