@@ -1,6 +1,7 @@
 mod construction;
 mod door;
 mod extenders;
+mod folded;
 mod logic;
 mod protocol;
 mod search;
@@ -43,6 +44,8 @@ enum Cmd {
     ExtenderStudy { out: PathBuf },
     /// Generate a three-row stone door and search timing and carrier splits
     ThreeStudy { out: PathBuf },
+    /// Compare narrower and shallower wiring for the upright 3×3
+    FoldedStudy { out: PathBuf },
     /// Generate opposed 2×2 floor hatches
     TrapdoorStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
@@ -101,6 +104,7 @@ fn main() -> Result<()> {
         Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::ExtenderStudy { out } => extenders::run(&out)?,
+        Cmd::FoldedStudy { out } => folded::run(&out)?,
         Cmd::ThreeStudy { out } => three::run(&out)?,
         Cmd::TrapdoorStudy { out } => trapdoors::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,

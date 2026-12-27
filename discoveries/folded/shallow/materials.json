@@ -1,0 +1,117 @@
+{
+  "items": [
+    {
+      "item": "minecraft:stone",
+      "count": 28,
+      "from_blocks": 28,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 28
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 22,
+      "from_blocks": 22,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 22
+    },
+    {
+      "item": "minecraft:obsidian",
+      "count": 7,
+      "from_blocks": 7,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 7
+    },
+    {
+      "item": "minecraft:sticky_piston",
+      "count": 7,
+      "from_blocks": 7,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 7
+    },
+    {
+      "item": "minecraft:slime_block",
+      "count": 4,
+      "from_blocks": 4,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 4
+    },
+    {
+      "item": "minecraft:honey_block",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:observer",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:redstone_lamp",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:repeater",
+      "count": 2,
+      "from_blocks": 2,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 2
+    },
+    {
+      "item": "minecraft:lever",
+      "count": 1,
+      "from_blocks": 1,
+      "from_containers": 0,
+      "stack_size": 64,
+      "slots": 1,
+      "shulker_boxes": 0,
+      "stacks": 0,
+      "extra": 1
+    }
+  ],
+  "slots": 10,
+  "shulker_boxes": 1,
+  "unknown_blocks": []
+}
