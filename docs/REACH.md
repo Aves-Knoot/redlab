@@ -29,3 +29,14 @@ cargo build --release --locked -j 1 --example planar_drive --example control_tra
 python3 -B research/reach/reach.py .runs/reach
 python3 -B -m unittest discover -s research/reach
 ```
+
+## Independent Java replay
+
+The [server test](../research/passive/extract.py) forces the same two starting waits in Java 26.3 and the simulator. At each of two origins the eight-tick setup passed all six partial endpoints. With a one-tick setup the first opening left stone at (2,4) and air at (3,6) in both locations. Every later endpoint matched. The initial block grids were identical. Both engines agreed on all 83,258 ordered events and all piston power masks. The setup sensitivity remains a failure. The lower correction hardware also occupies space needed to operate the earlier lower assembly.
+
+[Replay archive](../evidence/exchange-extract.zip) · [Discrepancies by trial](../research/passive/extract.json)
+
+```sh
+python3 -B research/passive/verify.py .runs/replay-extract --mode extract --replay evidence/exchange-extract.zip
+cmp .runs/replay-extract/report.json research/passive/extract.json
+```

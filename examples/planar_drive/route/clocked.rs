@@ -4,7 +4,7 @@ use super::*;
 use std::hash::{DefaultHasher, Hash, Hasher};
 use tickwright_engine::blocks::BlockEntity;
 
-fn signature(w: &Level, width: usize) -> u64 {
+pub(super) fn signature(w: &Level, width: usize) -> u64 {
     let mut hash = DefaultHasher::new();
     fingerprint(w, width).hash(&mut hash);
     for (p, block, trigger, priority) in w.pending_block_ticks() {

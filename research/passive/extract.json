@@ -1,0 +1,206 @@
+{
+  "extract_0_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "deltas": [
+        [
+          [
+            2,
+            4,
+            0,
+            null,
+            "minecraft:stone"
+          ],
+          [
+            3,
+            6,
+            0,
+            "minecraft:stone",
+            null
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 21250,
+      "initial": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "deltas": [
+        [
+          [
+            2,
+            4,
+            0,
+            null,
+            "minecraft:stone"
+          ],
+          [
+            3,
+            6,
+            0,
+            "minecraft:stone",
+            null
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 21250,
+      "initial": true
+    }
+  },
+  "extract_0_8": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "deltas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 20379,
+      "initial": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "deltas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 20379,
+      "initial": true
+    }
+  },
+  "extract_1_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "deltas": [
+        [
+          [
+            2,
+            4,
+            0,
+            null,
+            "minecraft:stone"
+          ],
+          [
+            3,
+            6,
+            0,
+            "minecraft:stone",
+            null
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 21250,
+      "initial": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "deltas": [
+        [
+          [
+            2,
+            4,
+            0,
+            null,
+            "minecraft:stone"
+          ],
+          [
+            3,
+            6,
+            0,
+            "minecraft:stone",
+            null
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 21250,
+      "initial": true
+    }
+  },
+  "extract_1_8": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "deltas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 20379,
+      "initial": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "deltas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": 20379,
+      "initial": true
+    }
+  }
+}

@@ -13,6 +13,7 @@ python3 -B -m unittest discover -s research/alternative
 python3 -B -m unittest discover -s research/passive
 python3 -B -m unittest discover -s research/through
 python3 -B -m unittest discover -s research/upper
+python3 -B -m unittest discover -s research/reach
 python3 -B scripts/three_hall_test.py
 python3 -B research/cart/test_cart.py
 python3 -B research/cart_return/test_return.py

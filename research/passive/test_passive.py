@@ -484,3 +484,94 @@ class Passive(unittest.TestCase):
         self.assertEqual(sum(report["histogram"].values()), report["states"])
         self.assertEqual(report["never_empty"], [[1, 4], [2, 4]])
         self.assertEqual(max(map(int, report["histogram"])), 7)
+
+    def test_transfer_initialization(self):
+        import extract
+
+        saved = v.c.read(v.HERE / "extract.json")
+        for i in range(4):
+            f, _, tr = self.load("extract", i)
+            r = saved[f["name"]]
+            self.assertEqual(extract.grade(f, tr), r["java"])
+            self.assertEqual(r["simulation"], r["java"])
+            self.assertTrue(
+                r["events_equal"] and r["masks_equal"] and r["java"]["initial"]
+            )
+            self.assertEqual(tr["probe"]["settle"], f["settle"])
+            first = (
+                []
+                if f["settle"] == 8
+                else [
+                    [2, 4, 0, None, "minecraft:stone"],
+                    [3, 6, 0, "minecraft:stone", None],
+                ]
+            )
+            self.assertEqual(r["java"]["deltas"], [first] + [[]] * 5)
+
+    def test_dual_routes(self):
+        import swap_search as s
+
+        def cells(i):
+            return [
+                [1, 0, "minecraft:sticky_piston[extended=false,facing=up]"],
+                [2, 0, "minecraft:observer[facing=east,powered=false]"],
+                [3, 1, "minecraft:stone"],
+                [1, i, "minecraft:stone"],
+            ]
+
+        p = [3, 0]
+        d = dict(
+            states=[cells(2), cells(1), cells(2)],
+            steps=[[], []],
+            ports=[[p, [3, 1], False]],
+            levers={"3,0": "ceiling"},
+            delay=8,
+            pulse=1,
+            bounds=[6, 9],
+            cycles=3,
+        )
+        for i in (0, 1):
+            route = {
+                "from": i,
+                "to": i + 1,
+                "swap": True,
+                "controls": [p],
+                "depth": 6,
+                "limit": 40,
+                "clocked": 20,
+            }
+            result = s.batch([dict(d, route=route)])[0]
+            self.assertEqual(result["status"], "reached")
+            self.assertEqual(result["clicks"], [[1, 1], [4, 1]])
+        d.update(
+            states=[cells(2), [], cells(1), [], cells(2)],
+            steps=[[[p, "+"]], [[p, "-"]]] * 2,
+            durations=[3, 10] * 2,
+            checkpoints=[2, 4],
+        )
+        self.assertEqual(s.batch([d])[0]["checked"], 6)
+        self.assertEqual(s.batch([s.query(2101, 6)])[0]["status"], "error")
+        self.assertEqual(s.batch([s.replay(s.SAME, s.SAME)])[0]["checked"], 6)
+        self.assertEqual(s.batch([s.replay(s.q.LOW_OPEN, s.RETIME)])[0]["checked"], 6)
+        self.assertEqual(
+            s.batch([s.replay(s.q.LOW_OPEN, s.q.LOW_OPEN)])[0]["status"], "mismatch"
+        )
+
+    def test_repeated_lower_program(self):
+        import swap
+
+        saved = v.c.read(v.HERE / "swap.json")
+        for i in range(8):
+            f, frames, tr = self.load("swap", i)
+            r = v.score(f, frames, tr)
+            self.assertEqual(saved[f["name"]], r)
+            self.assertEqual(r["uses"], 162 if i < 4 else 114)
+            self.assertEqual(len(r["opens"]), 3)
+            ticks = [e["tick"] for e in f["stimuli"] if e["pos"] == [4, 0, 0]]
+            a, b = (swap.SAME, swap.SAME) if i < 4 else (swap.q.LOW_OPEN, swap.RETIME)
+            for expected in (a, b) * 3:
+                self.assertEqual(
+                    [n - ticks[0] + 1 for n in ticks[: len(expected)]], expected
+                )
+                ticks = ticks[len(expected) :]
+            self.assertFalse(ticks)

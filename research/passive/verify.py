@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "extract":
+        import extract
+
+        yield from extract.cases(lever)
+        return
+    if mode == "swap":
+        import swap
+
+        yield from swap.cases(lever)
+        return
     if mode == "disturb":
         import disturb
 
@@ -212,6 +222,11 @@ def observe(mode):
     if mode == "opposed":
         return opposed.observe()
     s = monitor()
+    if mode == "extract":
+        require(s.count("} while (!idle());") == 1, "setup monitor")
+        s = s.replace(
+            "} while (!idle());", ' } while (wait < fixture.get("settle").getAsInt());'
+        )
     for old, new in [
         ("origin.offset(x,y,2)", "origin.offset(x,y,0)"),
         ("row.add(2); row.add(mask);", "row.add(0); row.add(mask);"),
@@ -233,6 +248,8 @@ def observe(mode):
         "wool",
         "forked",
         "disturb",
+        "swap",
+        "extract",
     ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -344,12 +361,17 @@ def analyze(root, mode):
         )
         probe = java["probe"]
         require(
-            probe["settle"] == 1
+            probe["settle"] == (f["settle"] if mode == "extract" else 1)
             and not probe["static_issues"]
             and len(probe["entities"]) == f["ticks"] + 1
             and not any(probe["entities"]),
             "invalid setup",
         )
+        if mode == "extract":
+            import extract
+
+            report[f["name"]] = extract.compare(f, java, sim)
+            continue
         if mode == "disturb":
             import disturb
 
@@ -457,6 +479,8 @@ def main():
             "wool",
             "forked",
             "disturb",
+            "swap",
+            "extract",
         ],
         default="live",
     )

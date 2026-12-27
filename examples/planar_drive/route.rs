@@ -2,6 +2,8 @@
 //! Deduplication is a heuristic. Always replay accepted paths from the original start.
 #[path = "route/clocked.rs"]
 mod clocked;
+#[path = "route/swap.rs"]
+mod swap;
 use super::*;
 use std::collections::{HashSet, VecDeque};
 
@@ -20,6 +22,8 @@ pub(super) struct Request {
     short: Vec<u32>,
     #[serde(default)]
     clocked: Option<u32>,
+    #[serde(default)]
+    swap: bool,
 }
 type Action = Vec<(Point, char)>;
 type Path = Vec<(Action, u32)>;
@@ -96,10 +100,15 @@ pub(super) fn find(
     face: &BTreeMap<Point, &str>,
     mut on: BTreeMap<Point, bool>,
 ) -> Result<Value> {
+    let depth_limit = if r.swap { 36 } else { 16 };
+    ensure!(
+        !r.swap || r.clocked.is_some(),
+        "swap requires clocked horizon"
+    );
     ensure!(
         r.from < r.to
             && r.to < grids.len()
-            && (1..=16).contains(&r.depth)
+            && (1..=depth_limit).contains(&r.depth)
             && (1..=4096).contains(&r.limit)
             && r.controls.len() <= 10
             && r.short.len() <= 8
@@ -131,6 +140,9 @@ pub(super) fn find(
         return Ok(json!({"status":"unstable"}));
     }
     if let Some(horizon) = r.clocked {
+        if r.swap {
+            return swap::search(w, &grids[r.from], &grids[r.to], r, t, horizon);
+        }
         return clocked::search(w, &grids[r.to], r, t, horizon);
     }
     apply(&mut w, &r.prefix, 0, t)?;

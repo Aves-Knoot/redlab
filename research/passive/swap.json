@@ -1,0 +1,98 @@
+{
+  "swap_retime_0_20_8_0": {
+    "events": 37218,
+    "late": [],
+    "opens": [
+      90,
+      250,
+      410
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2106
+  },
+  "swap_retime_0_40_8_0": {
+    "events": 37218,
+    "late": [],
+    "opens": [
+      110,
+      310,
+      510
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2106
+  },
+  "swap_retime_1_20_8_0": {
+    "events": 37218,
+    "late": [],
+    "opens": [
+      90,
+      250,
+      410
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2106
+  },
+  "swap_retime_1_40_8_0": {
+    "events": 37218,
+    "late": [],
+    "opens": [
+      110,
+      310,
+      510
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2106
+  },
+  "swap_same_0_20_8_0": {
+    "events": 48066,
+    "late": [],
+    "opens": [
+      99,
+      274,
+      449
+    ],
+    "stages": 6,
+    "uses": 162,
+    "writes": 2673
+  },
+  "swap_same_0_40_8_0": {
+    "events": 48066,
+    "late": [],
+    "opens": [
+      119,
+      334,
+      549
+    ],
+    "stages": 6,
+    "uses": 162,
+    "writes": 2673
+  },
+  "swap_same_1_20_8_0": {
+    "events": 48066,
+    "late": [],
+    "opens": [
+      99,
+      274,
+      449
+    ],
+    "stages": 6,
+    "uses": 162,
+    "writes": 2673
+  },
+  "swap_same_1_40_8_0": {
+    "events": 48066,
+    "late": [],
+    "opens": [
+      119,
+      334,
+      549
+    ],
+    "stages": 6,
+    "uses": 162,
+    "writes": 2673
+  }
+}
