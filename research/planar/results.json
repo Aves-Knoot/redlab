@@ -1,0 +1,4138 @@
+{
+  "counts": {
+    "stack": {
+      "gap": 52,
+      "collision": 64,
+      "individual": 4,
+      "shared": 8
+    },
+    "slider": {
+      "gap": 24,
+      "shared": 8,
+      "collision": 96
+    },
+    "exchange": {
+      "gap": 16
+    },
+    "swapped": {
+      "gap": 16
+    }
+  },
+  "cores": {
+    "slider:0:0": {
+      "states": 19,
+      "plan": null
+    },
+    "slider:0:1": {
+      "states": 80,
+      "opened": 7,
+      "plan": [
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          1,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          1,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "!"
+        ],
+        [
+          5,
+          1,
+          "!"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ]
+      ]
+    },
+    "slider:1:0": {
+      "states": 19,
+      "plan": null
+    },
+    "slider:1:1": {
+      "states": 74,
+      "opened": 7,
+      "plan": [
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "!"
+        ],
+        [
+          1,
+          1,
+          "!"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ]
+      ]
+    },
+    "stack:0:0": {
+      "states": 39,
+      "opened": 10,
+      "plan": [
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          5,
+          2,
+          "+"
+        ],
+        [
+          5,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          5,
+          2,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          5,
+          2,
+          "-"
+        ]
+      ]
+    },
+    "stack:0:1": {
+      "states": 49,
+      "opened": 10,
+      "plan": [
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          5,
+          2,
+          "+"
+        ],
+        [
+          5,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "!"
+        ],
+        [
+          5,
+          2,
+          "!"
+        ],
+        [
+          3,
+          1,
+          "!"
+        ]
+      ]
+    },
+    "stack:1:0": {
+      "states": 40,
+      "opened": 10,
+      "plan": [
+        [
+          1,
+          2,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          1,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          1,
+          2,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          1,
+          2,
+          "-"
+        ]
+      ]
+    },
+    "stack:1:1": {
+      "states": 49,
+      "opened": 10,
+      "plan": [
+        [
+          1,
+          2,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          1,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "+"
+        ],
+        [
+          3,
+          2,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          3,
+          1,
+          "!"
+        ],
+        [
+          1,
+          2,
+          "!"
+        ],
+        [
+          3,
+          1,
+          "!"
+        ]
+      ]
+    },
+    "exchange:0:0": {
+      "states": 52,
+      "plan": null
+    },
+    "exchange:0:1": {
+      "states": 1028,
+      "opened": 16,
+      "plan": [
+        [
+          0,
+          1,
+          "!"
+        ],
+        [
+          1,
+          0,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          0,
+          1,
+          "!"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "!"
+        ],
+        [
+          0,
+          1,
+          "+"
+        ],
+        [
+          0,
+          1,
+          "-"
+        ],
+        [
+          2,
+          0,
+          "+"
+        ],
+        [
+          2,
+          0,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          2,
+          0,
+          "!"
+        ],
+        [
+          3,
+          0,
+          "!"
+        ],
+        [
+          5,
+          1,
+          "!"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ]
+      ]
+    },
+    "swapped:0:0": {
+      "states": 699,
+      "plan": null
+    },
+    "swapped:0:1": {
+      "states": 4664,
+      "opened": 17,
+      "plan": [
+        [
+          0,
+          1,
+          "!"
+        ],
+        [
+          0,
+          2,
+          "+"
+        ],
+        [
+          0,
+          2,
+          "-"
+        ],
+        [
+          1,
+          0,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          0,
+          1,
+          "!"
+        ],
+        [
+          3,
+          1,
+          "+"
+        ],
+        [
+          3,
+          1,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "!"
+        ],
+        [
+          5,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ],
+        [
+          5,
+          1,
+          "!"
+        ],
+        [
+          4,
+          0,
+          "+"
+        ],
+        [
+          4,
+          0,
+          "-"
+        ],
+        [
+          0,
+          2,
+          "!"
+        ],
+        [
+          3,
+          0,
+          "!"
+        ],
+        [
+          0,
+          1,
+          "+"
+        ],
+        [
+          0,
+          1,
+          "-"
+        ],
+        [
+          3,
+          0,
+          "+"
+        ],
+        [
+          4,
+          0,
+          "!"
+        ]
+      ]
+    }
+  },
+  "screens": [
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 0,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 1,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 1,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 1,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 1,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 2,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 2,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 2,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 2,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 3,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 3,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 3,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 3,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 4,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 5,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 5,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 5,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 5,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 6,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 6,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 6,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 6,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 7,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 7,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 7,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 7,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 8,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 9,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 9,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 9,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 9,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 10,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 10,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 10,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 10,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 11,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 11,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 11,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 11,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 12,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 12,
+      "turn": 3,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 13,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 13,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 13,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 13,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 14,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 14,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 14,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 14,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 15,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 15,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 15,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": false,
+      "mask": 15,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 0,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 1,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 1,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 1,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 1,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 2,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 2,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 2,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 2,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 3,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 3,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 3,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 3,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 4,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 5,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 5,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 5,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 5,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 6,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 6,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 6,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 6,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 7,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 7,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 7,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 7,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 8,
+      "turn": 2,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 9,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 9,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 9,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 9,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 10,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 10,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 10,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 10,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 11,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 11,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 11,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 11,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 12,
+      "turn": 1,
+      "result": "shared",
+      "frame": 11,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 12,
+      "turn": 3,
+      "result": "gap",
+      "frame": 11,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 13,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 13,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 13,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 13,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 14,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 14,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 14,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 14,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 15,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 15,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 15,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "slider",
+      "reverse": true,
+      "mask": 15,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 0,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 1,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 1,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 1,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 1,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 2,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 2,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 2,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 2,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 3,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 3,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 3,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 3,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 4,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 5,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 5,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 5,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 5,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 6,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 6,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 6,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 6,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 7,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 7,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 7,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 7,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 8,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 9,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 9,
+      "turn": 1,
+      "result": "individual",
+      "frame": 12,
+      "missing": []
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 9,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 9,
+      "turn": 3,
+      "result": "individual",
+      "frame": 12,
+      "missing": []
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 10,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 10,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 10,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 10,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 11,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 11,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 11,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 11,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 12,
+      "turn": 1,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 12,
+      "turn": 3,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 13,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 13,
+      "turn": 1,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 13,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 13,
+      "turn": 3,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 14,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 14,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 14,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 14,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 15,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 15,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 15,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": false,
+      "mask": 15,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 0,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 1,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 1,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 1,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 1,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 2,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 2,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 2,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 2,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 3,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 3,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 3,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 3,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 4,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 5,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 5,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 5,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 5,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 6,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 6,
+      "turn": 1,
+      "result": "individual",
+      "frame": 12,
+      "missing": []
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 6,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 6,
+      "turn": 3,
+      "result": "individual",
+      "frame": 12,
+      "missing": []
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 7,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 7,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 7,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 7,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 8,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 9,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 9,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 9,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 9,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 10,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 10,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 10,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 10,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 11,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 11,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 11,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 11,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 12,
+      "turn": 1,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 12,
+      "turn": 3,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 13,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 13,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 13,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 13,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 14,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 14,
+      "turn": 1,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 14,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 14,
+      "turn": 3,
+      "result": "shared",
+      "frame": 12,
+      "missing": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 15,
+      "turn": 0,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 15,
+      "turn": 1,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 15,
+      "turn": 2,
+      "result": "collision"
+    },
+    {
+      "kind": "stack",
+      "reverse": true,
+      "mask": 15,
+      "turn": 3,
+      "result": "collision"
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "min_missing": 2
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 0,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "min_missing": 5
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "min_missing": 2
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 4,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "min_missing": 2
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "min_missing": 5
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "min_missing": 2
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 8,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 12,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "min_missing": 2
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "exchange",
+      "reverse": false,
+      "mask": 12,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 0,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 0,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 0,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 0,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_missing": 5
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 4,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 4,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 4,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 4,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 8,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 8,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 8,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 8,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_missing": 5
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 12,
+      "turn": 0,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 12,
+      "turn": 1,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "min_missing": 3
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 12,
+      "turn": 2,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          3,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "min_missing": 4
+    },
+    {
+      "kind": "swapped",
+      "reverse": false,
+      "mask": 12,
+      "turn": 3,
+      "result": "gap",
+      "frame": 12,
+      "missing": [
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_missing": 4
+    }
+  ]
+}
