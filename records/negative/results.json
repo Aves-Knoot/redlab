@@ -1,0 +1,107 @@
+{
+  "synthetic": {
+    "first_offset_only": {
+      "by_result": {
+        "pass": 1,
+        "untested": 31
+      },
+      "only_one_offset": false,
+      "status": "untested"
+    },
+    "incomplete_trace": "untested",
+    "lever": {
+      "reason": "first_support_notification_missing",
+      "weak_check": "pass"
+    },
+    "location": {
+      "by_result": {
+        "open_aperture_blocked": 31,
+        "pass": 1
+      },
+      "only_one_offset": true,
+      "status": "fail"
+    },
+    "location_without_last": {
+      "by_result": {
+        "open_aperture_blocked": 30,
+        "pass": 1,
+        "untested": 1
+      },
+      "only_one_offset": false,
+      "status": "fail"
+    },
+    "support": {
+      "actual_cells": 52,
+      "excluded": [
+        6,
+        8,
+        0
+      ],
+      "reason": "uncounted_support",
+      "reported_cells": 52,
+      "substituted": [
+        0,
+        8,
+        0
+      ]
+    }
+  },
+  "vanilla": {
+    "imported": {
+      "56": {
+        "by_result": {
+          "pass": 32
+        },
+        "only_one_offset": false,
+        "status": "pass"
+      },
+      "63": {
+        "by_result": {
+          "pass": 32
+        },
+        "only_one_offset": false,
+        "status": "pass"
+      }
+    },
+    "plain": [
+      {
+        "first_closed_tick": 460,
+        "fixture": "plain_three_20_0@r0",
+        "open_clear": 12,
+        "rear_blocked": 12,
+        "reason": "blocked_rear_sightline"
+      },
+      {
+        "first_closed_tick": 460,
+        "fixture": "plain_three_20_1@r0",
+        "open_clear": 12,
+        "rear_blocked": 12,
+        "reason": "blocked_rear_sightline"
+      },
+      {
+        "first_closed_tick": 468,
+        "fixture": "plain_three_28_0@r0",
+        "open_clear": 12,
+        "rear_blocked": 12,
+        "reason": "blocked_rear_sightline"
+      },
+      {
+        "first_closed_tick": 468,
+        "fixture": "plain_three_28_1@r0",
+        "open_clear": 12,
+        "rear_blocked": 12,
+        "reason": "blocked_rear_sightline"
+      }
+    ],
+    "three_direct": {
+      "mr0": "valid_for_test",
+      "mr180": "invalid",
+      "mr270": "invalid",
+      "mr90": "valid_for_test",
+      "r0": "invalid",
+      "r180": "valid_for_test",
+      "r270": "valid_for_test",
+      "r90": "invalid"
+    }
+  }
+}
