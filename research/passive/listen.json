@@ -1,0 +1,50 @@
+{
+  "listen_0_40": {
+    "events": 49734,
+    "late": [],
+    "opens": [
+      165,
+      418,
+      671
+    ],
+    "stages": 6,
+    "uses": 108,
+    "writes": 2955
+  },
+  "listen_0_80": {
+    "events": 49734,
+    "late": [],
+    "opens": [
+      205,
+      538,
+      871
+    ],
+    "stages": 6,
+    "uses": 108,
+    "writes": 2955
+  },
+  "listen_1_40": {
+    "events": 49734,
+    "late": [],
+    "opens": [
+      165,
+      418,
+      671
+    ],
+    "stages": 6,
+    "uses": 108,
+    "writes": 2955
+  },
+  "listen_1_80": {
+    "events": 49734,
+    "late": [],
+    "opens": [
+      205,
+      538,
+      871
+    ],
+    "stages": 6,
+    "uses": 108,
+    "writes": 2955
+  }
+}

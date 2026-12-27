@@ -721,3 +721,68 @@ class Passive(unittest.TestCase):
             )
             self.assertFalse(set(times["H"]) & set(times["F"]))
             self.assertTrue(all(tr["probe"]["walkable"][n] for n in result["opens"]))
+
+    def test_listen_replay(self):
+        import listen_search as s
+
+        saved = v.c.read(v.HERE / "listen_search.json")
+        self.assertEqual(saved["rounds"][-1]["program"], s.s.PROGRAM)
+        self.assertEqual(saved["rounds"][-1]["matched"], 0)
+        self.assertEqual(len(list(s.cuts(s.s.PROGRAM))), 154)
+        self.assertEqual(
+            s.batch([s.replay(s.s.PROGRAM, n) for n in (40, 80)]), saved["controls"]
+        )
+        self.assertTrue(all(r["checked"] == 6 for r in saved["controls"]))
+        for field, value in [("clocked", 191), ("depth", 37), ("beam_seed", 0)]:
+            d = s.route(False)
+            d["route"][field] = value
+            self.assertEqual(s.batch([d])[0]["status"], "error")
+        d = s.route(False)
+        d["route"].update(limit=10, clocked=38)
+        a, b = s.batch([d, d])
+        self.assertEqual(a, b)
+        self.assertGreater(a["dropped"], 0)
+        self.assertEqual(a["peak"], 10)
+
+    def test_two_levers(self):
+        saved = v.c.read(v.HERE / "listen.json")
+        for i in range(4):
+            f, frames, tr = self.load("listen", i)
+            result = v.score(f, frames, tr)
+            self.assertEqual(result, saved[f["name"]])
+            self.assertEqual(result["uses"], 108)
+            self.assertEqual(
+                {tuple(e["pos"]) for e in f["stimuli"]}, {(5, 6, 0), (4, 0, 0)}
+            )
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in result["opens"]))
+            edges = [
+                e["tick"]
+                for e in tr["entries"]
+                if e["kind"] == "set"
+                and e["pos"] == [0, 7, 0]
+                and "phase=active" in e["state"]
+            ]
+            start = 0
+            for end, stage, _ in frames:
+                self.assertEqual(
+                    [t - start for t in edges if start < t <= end],
+                    [8, 34, 57, 82, 104, 130] if stage == 15 else [8, 33, 55],
+                )
+                start = end
+
+    def test_stray_vibration(self):
+        saved = v.c.read(v.HERE / "stray.json")
+        for i in range(6):
+            f, _, tr = self.load("stray", i)
+            row = saved[f["name"]]
+            self.assertEqual({tuple(e["pos"]) for e in f["stimuli"]}, {(0, 7, 3)})
+            self.assertTrue(row["events_equal"] and row["masks_equal"])
+            wool = f["name"].endswith("white_wool")
+            self.assertEqual(row["java"]["door_writes"], 0 if wool else 26)
+            self.assertEqual(
+                row["java"]["sensor_activations"], [] if wool else [3, 123]
+            )
+            self.assertEqual(row["java"]["events"], len(tr["entries"]))
+            for e in row["java"]["endpoints"]:
+                self.assertEqual(e["closed_grid"], wool)
+                self.assertEqual(e["clear"], [] if wool else [[1, 5]])

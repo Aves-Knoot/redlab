@@ -23,8 +23,8 @@ def route(close):
     return d
 
 
-def cycle(program, wait=18, order="HKF"):
-    d = make([])
+def cycle(program, wait=18, order="HKF", *, single="F", layout=None):
+    d = make([]) if layout is None else layout
     steps = []
     durations = []
     checks = []
@@ -34,11 +34,16 @@ def cycle(program, wait=18, order="HKF"):
         for i, tick in enumerate(ticks):
             step = []
             for key in order:
-                if tick in (front if key == "F" else pair):
+                if tick in (front if key == single else pair):
                     step.append([POS[key], "-" if key in active else "+"])
                     active.symmetric_difference_update({key})
-            steps.append(step)
-            durations.append(ticks[i + 1] - tick if i + 1 < len(ticks) else wait)
+            remaining = ticks[i + 1] - tick if i + 1 < len(ticks) else wait
+            v.require(remaining > 0, "empty interval")
+            while remaining > 0:
+                steps.append(step)
+                durations.append(min(remaining, 40))
+                remaining -= 40
+                step = []
         v.require(active == {"K"}, "drift")
         checks.append(len(steps))
     states = [[] for _ in range(len(steps) + 1)]

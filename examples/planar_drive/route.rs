@@ -34,6 +34,8 @@ pub(super) struct Request {
     lookahead: bool,
     #[serde(default)]
     linked: bool,
+    #[serde(default)]
+    beam_seed: u64,
 }
 impl Request {
     // Constrained programs start on tick one. Include the age of the last
@@ -146,11 +148,15 @@ pub(super) fn find(
         "gaps require a clocked search and up to 16 increasing intervals in 1..40"
     );
     ensure!(
-        (r.fixed.is_empty() && r.delayed.is_none() && !r.lookahead && !r.linked)
+        (r.fixed.is_empty()
+            && r.delayed.is_none()
+            && !r.lookahead
+            && !r.linked
+            && r.beam_seed == 0)
             || (r.clocked.is_some() && !r.swap),
         "synchronized inputs require a single-direction clocked search"
     );
-    let depth_limit = if r.swap { 36 } else { 16 };
+    let depth_limit = if r.swap || r.beam_seed > 0 { 36 } else { 16 };
     ensure!(
         !r.swap || r.clocked.is_some(),
         "swap requires clocked horizon"

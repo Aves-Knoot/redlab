@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "stray":
+        import listen
+
+        yield from listen.stray_cases(lever)
+        return
+    if mode == "listen":
+        import listen
+
+        yield from listen.cases(lever)
+        return
     if mode == "tandem":
         import tandem
 
@@ -262,6 +272,8 @@ def observe(mode):
         "extract",
         "cadence",
         "tandem",
+        "listen",
+        "stray",
     ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -384,6 +396,11 @@ def analyze(root, mode):
 
             report[f["name"]] = extract.compare(f, java, sim)
             continue
+        if mode == "stray":
+            import listen
+
+            report[f["name"]] = listen.stray_score(f, java, sim)
+            continue
         if mode == "disturb":
             import disturb
 
@@ -499,6 +516,8 @@ def main():
             "extract",
             "cadence",
             "tandem",
+            "listen",
+            "stray",
         ],
         default="live",
     )

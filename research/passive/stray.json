@@ -1,0 +1,448 @@
+{
+  "stray_0_air": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "stray_0_stone": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "stray_0_white_wool": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 0,
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "sensor_activations": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 0,
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "sensor_activations": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "stray_1_air": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "stray_1_stone": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 26,
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 23,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              1,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 4,
+          "last_write": 143,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 483,
+      "full_ticks": [],
+      "sensor_activations": [
+        3,
+        123
+      ],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "stray_1_white_wool": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "door_writes": 0,
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "sensor_activations": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "door_writes": 0,
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "sensor_activations": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  }
+}
