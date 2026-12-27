@@ -273,3 +273,109 @@ class Passive(unittest.TestCase):
             self.assertFalse(row["walkable_ticks"])
             self.assertEqual(row["idle240"], i % 2 == 1)
             self.assertTrue(row["java"]["setup"])
+
+    def test_behavior_archive(self):
+        import settled as s
+
+        report = v.c.read(v.HERE / "settled.json")
+        self.assertEqual(sum(report["counts"].values()), report["rounds"] * 192)
+        self.assertEqual(report["hits"], [])
+        self.assertEqual(report["errors"], {})
+        self.assertEqual(
+            sum(report["returns"].values()),
+            sum(report["histogram"].get(f"quiet_{k}", 0) for k in range(3, 10)),
+        )
+        self.assertEqual(len(s.PADS), 17)
+        self.assertEqual(
+            len(
+                {(e["phase"], tuple(map(tuple, e["free"]))) for e in report["archive"]}
+            ),
+            len(report["archive"]),
+        )
+        for i in (0, 47, 71):
+            row = report["archive"][i]
+            a, b = s.batch([s.layout(row["gene"], reset) for reset in (False, True)])
+            phase, (free, rim, wrong) = s.metric(a)
+            self.assertEqual(
+                (phase, list(map(list, free)), rim, wrong),
+                (row["phase"], row["free"], row["frame"], row["wrong"]),
+            )
+            self.assertEqual(
+                (b["status"], len(b.get("diff", []))),
+                (row["return_status"], row["return_diff"]),
+            )
+
+    def test_one_click_return(self):
+        import returning
+
+        report = v.c.read(v.HERE / "returning.json")
+        for i in range(12):
+            f, _, tr = self.load("returning", i)
+            result = report[f["name"]]
+            measured = returning.grade(f, tr)
+            self.assertEqual(result["java"], measured)
+            self.assertTrue(result["events_equal"] and result["masks_equal"])
+            self.assertEqual(result["simulation"], measured)
+            self.assertFalse(measured["escaped"])
+            self.assertTrue(measured["setup"])
+            self.assertFalse(measured["full_ticks"])
+            self.assertFalse(result["walkable_ticks"])
+            first, last = measured["endpoints"]
+            if i % 6 < 2:
+                self.assertEqual(first["last_write"], 32)
+                self.assertEqual(len(first["clear"]), 6)
+                self.assertEqual(len(last["clear"]), 4)
+                self.assertEqual(result["idle"], [True, True])
+            self.assertEqual(last["closed_grid"], i % 6 in (2, 3))
+            f["stimuli"].pop()
+            with self.assertRaisesRegex(ValueError, "input drift"):
+                returning.grade(f, tr)
+
+    def test_side_search(self):
+        import bridge
+        import wool
+
+        report = v.c.read(v.HERE / "bridge.json")
+        self.assertEqual(sum(report["phases"].values()), 672)
+        self.assertEqual(report["returns"], {"matched": 2, "mismatch": 230})
+        self.assertFalse(report["errors"])
+        for row in report["winners"]:
+            config = row["config"]
+            opening, reset = bridge.batch(
+                [bridge.trial(config, ret) for ret in (False, True)]
+            )
+            self.assertEqual(bridge.metric(opening)[0], "quiet")
+            self.assertEqual(len(bridge.metric(opening)[1][0]), 4)
+            self.assertEqual(reset["checked"], 3)
+            self.assertEqual(reset["status"], "matched")
+            blocks = bridge.trial(config)["states"][0]
+            self.assertEqual(
+                {(x, y): b for x, y, b in blocks}, wool.grid(config[0], config[2])
+            )
+
+    def test_wool_controls(self):
+        import returning
+
+        report = v.c.read(v.HERE / "wool.json")
+        for i in range(8):
+            f, _, tr = self.load("wool", i)
+            measured = returning.grade(f, tr, 4)
+            row = report[f["name"]]
+            self.assertEqual(row["java"], measured)
+            self.assertEqual(row["simulation"], measured)
+            self.assertTrue(row["events_equal"] and row["masks_equal"])
+            self.assertTrue(measured["setup"])
+            self.assertFalse(
+                measured["escaped"] or measured["full_ticks"] or row["walkable_ticks"]
+            )
+            variant = i % 4
+            self.assertEqual(row["idle"], [variant != 3] * 4)
+            for j, e in enumerate(measured["endpoints"]):
+                self.assertEqual(e["closed_grid"], variant != 3 and j % 2 == 1)
+                if variant != 3:
+                    self.assertEqual(e["last_write"] - 120 * j, (10, 59, 39)[variant])
+                    if j % 2 == 0:
+                        cells = [[2, 5], [3, 4], [3, 5]]
+                        if variant:
+                            cells.insert(1, [3, 3])
+                        self.assertEqual(e["clear"], cells)

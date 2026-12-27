@@ -149,6 +149,16 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "wool":
+        import wool
+
+        yield from wool.cases(lever)
+        return
+    if mode == "returning":
+        import returning
+
+        yield from returning.cases(lever)
+        return
     if mode == "partial":
         import partial
 
@@ -202,7 +212,16 @@ def observe(mode):
     ]:
         require(s.count(old) == 1, "monitor drift")
         s = s.replace(old, new)
-    if mode in ("handoff", "six", "trim", "edge", "coupled", "partial"):
+    if mode in (
+        "handoff",
+        "six",
+        "trim",
+        "edge",
+        "coupled",
+        "partial",
+        "returning",
+        "wool",
+    ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
@@ -319,6 +338,16 @@ def analyze(root, mode):
             and not any(probe["entities"]),
             "invalid setup",
         )
+        if mode == "wool":
+            import wool
+
+            report[f["name"]] = wool.compare(f, java, sim)
+            continue
+        if mode == "returning":
+            import returning
+
+            report[f["name"]] = returning.compare(f, java, sim)
+            continue
         if mode == "partial":
             import partial
 
@@ -402,6 +431,8 @@ def main():
             "edge",
             "coupled",
             "partial",
+            "returning",
+            "wool",
         ],
         default="live",
     )

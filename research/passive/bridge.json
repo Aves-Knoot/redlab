@@ -1,0 +1,75 @@
+{
+  "errors": {},
+  "phases": {
+    "busy": 48,
+    "quiet": 624
+  },
+  "returns": {
+    "matched": 2,
+    "mismatch": 230
+  },
+  "winners": [
+    {
+      "config": [
+        "sculk_sensor[power=0,sculk_sensor_phase=inactive,waterlogged=false]",
+        "observer[facing=down,powered=false]",
+        "white_wool",
+        "repeater[delay=1,facing=east,locked=false,powered=false]"
+      ],
+      "first_open": [
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        7,
+        12
+      ],
+      "returns": 3
+    },
+    {
+      "config": [
+        "calibrated_sculk_sensor[facing=north,power=0,sculk_sensor_phase=inactive,waterlogged=false]",
+        "observer[facing=down,powered=false]",
+        "white_wool",
+        "repeater[delay=1,facing=east,locked=false,powered=false]"
+      ],
+      "first_open": [
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        7,
+        12
+      ],
+      "returns": 3
+    }
+  ]
+}

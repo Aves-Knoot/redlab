@@ -1,0 +1,1146 @@
+{
+  "wool_0_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 10,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 250,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 370,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 2248,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 10,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 250,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 370,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 2248,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_0_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 59,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 179,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 299,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 419,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 59,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 179,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 299,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 419,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_0_2": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 39,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 159,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 279,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 399,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 39,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 159,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 279,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 399,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_0_3": {
+    "events_equal": true,
+    "idle": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 120,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 239,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 360,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 480,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 11852,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 120,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 239,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 360,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 480,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 11852,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_1_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 10,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 250,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 370,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 2248,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 10,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 250,
+          "peak": 3
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 370,
+          "peak": 1
+        }
+      ],
+      "escaped": false,
+      "events": 2248,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_1_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 59,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 179,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 299,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 419,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 59,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 179,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 299,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 419,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_1_2": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 39,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 159,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 279,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 399,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 39,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 159,
+          "peak": 2
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 279,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 399,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 4292,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "wool_1_3": {
+    "events_equal": true,
+    "idle": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 120,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 239,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 360,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 480,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 11852,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 120,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 239,
+          "peak": 1
+        },
+        {
+          "clear": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 6,
+          "last_write": 360,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 480,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 11852,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  }
+}

@@ -1,0 +1,7669 @@
+{
+  "archive": [
+    {
+      "frame": 9,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 10
+    },
+    {
+      "frame": 9,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 10
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        5,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        4,
+        3,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        8,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        9,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        6,
+        8,
+        2,
+        0,
+        0,
+        6,
+        2,
+        4,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        9,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        8,
+        0,
+        2,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        10,
+        2,
+        0,
+        5,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        7,
+        2,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        7,
+        4,
+        6,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        6,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        5,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        6,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        9,
+        2,
+        2,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        2,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        5,
+        3,
+        0,
+        10,
+        2,
+        0,
+        5,
+        6,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 18,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        6,
+        8,
+        2,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        6,
+        4,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        4,
+        3,
+        0,
+        0,
+        2,
+        5,
+        3,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        8,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        9,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        8,
+        2,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        4,
+        2,
+        4,
+        0,
+        2,
+        7,
+        2,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 0,
+      "return_pending": 0,
+      "return_status": "matched",
+      "wrong": 18
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        8,
+        1,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        5,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        8,
+        0,
+        2,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        8,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        4,
+        6,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        8,
+        2,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        4,
+        4,
+        3,
+        0,
+        0,
+        2,
+        5,
+        3,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        8,
+        3,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 2,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 4,
+      "free": [
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 0,
+      "return_pending": 0,
+      "return_status": "matched",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ]
+      ],
+      "gene": [
+        9,
+        8,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "phase": "quiet",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        0,
+        3,
+        0,
+        0,
+        2,
+        3,
+        5,
+        0,
+        1,
+        4,
+        3,
+        0,
+        5,
+        5,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 4,
+      "free": [],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "quiet",
+      "reason": null,
+      "return_diff": 4,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 10,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        1,
+        4,
+        3,
+        0,
+        5,
+        5,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 23,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 9,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        9,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 10
+    },
+    {
+      "frame": 9,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 18,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 9,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 17,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 11
+    },
+    {
+      "frame": 9,
+      "free": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        2,
+        4,
+        0,
+        6,
+        3,
+        2,
+        4
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 21
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        5,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        2,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 7,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        6,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 7,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 12
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        6,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 20,
+      "return_pending": 6,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        5,
+        3,
+        0,
+        2,
+        2,
+        3,
+        2,
+        2,
+        0,
+        5,
+        6,
+        0,
+        5,
+        8,
+        4
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 15
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        1,
+        6,
+        8,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        5,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 18,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        5,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        6,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        5,
+        1,
+        7,
+        0,
+        5,
+        6,
+        4,
+        0,
+        2,
+        5
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 21
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        5,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        6,
+        2,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 17,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        9,
+        0,
+        7,
+        0,
+        5,
+        1,
+        0,
+        5,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        5,
+        3,
+        2,
+        3,
+        0,
+        0,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 13
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        6,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        5,
+        1,
+        0,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 15,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        2,
+        3,
+        5,
+        5,
+        2,
+        6,
+        2,
+        4,
+        4,
+        5,
+        4
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 15,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        4,
+        3,
+        0,
+        0,
+        2,
+        5,
+        3,
+        6,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        5
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 21,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 15
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        4,
+        6,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        2,
+        5,
+        0,
+        10,
+        1,
+        7,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        1,
+        0,
+        8,
+        0,
+        0,
+        0,
+        5,
+        8,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 17,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        9,
+        0,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        2,
+        2,
+        0,
+        0,
+        6,
+        3,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        5,
+        6,
+        0,
+        0,
+        4,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        6,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        6,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 7,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 5,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 14
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        9,
+        2,
+        2,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        7,
+        0,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        4,
+        0,
+        4,
+        1,
+        1,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 8,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        0,
+        2,
+        6,
+        6,
+        0,
+        2,
+        5
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        7,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        8,
+        0,
+        8,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        3,
+        0,
+        0,
+        2,
+        1,
+        5,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        7,
+        3,
+        4,
+        6,
+        0,
+        0,
+        1,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        4,
+        6,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        6,
+        2,
+        1,
+        2,
+        4,
+        0,
+        4,
+        5,
+        1,
+        7,
+        0,
+        5,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 16,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        5,
+        3,
+        4,
+        0,
+        2,
+        7,
+        5,
+        5,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        3
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 18,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 21
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        7,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 16
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 15,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 8,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        7,
+        3,
+        4,
+        6,
+        5,
+        3,
+        1,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 16,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        4,
+        0,
+        4,
+        1,
+        1,
+        7,
+        2,
+        2,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 24,
+      "return_pending": 8,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        9,
+        2,
+        3,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 7,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        3,
+        2,
+        0,
+        5,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        5,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 11,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        0,
+        5,
+        1,
+        0,
+        5,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        4,
+        0,
+        4,
+        1,
+        1,
+        5,
+        3,
+        2,
+        3,
+        0,
+        5,
+        3,
+        3,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        5,
+        1,
+        0,
+        5,
+        3,
+        2,
+        3,
+        0,
+        0,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        5,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        7,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        5,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 9,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 15
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        5,
+        0,
+        7,
+        0,
+        7,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 16
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        0,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        3
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        9,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        3,
+        0,
+        6,
+        1,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 18,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        0,
+        3,
+        0,
+        0,
+        2,
+        3,
+        5,
+        5,
+        2,
+        3,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 19
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        7,
+        3,
+        4,
+        6,
+        5,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        7,
+        5,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        8,
+        4,
+        6,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 3,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 3,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        5,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 5,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 3,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 5,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        5,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 5,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 16
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 5,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        0,
+        5,
+        1,
+        3,
+        5,
+        3,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        0,
+        3,
+        0,
+        2,
+        2,
+        3,
+        5,
+        0,
+        0,
+        5,
+        6,
+        0,
+        0,
+        8,
+        4
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 19
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        6,
+        0,
+        1,
+        7,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 7,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        5,
+        3,
+        4,
+        0,
+        2,
+        7,
+        5,
+        5,
+        2,
+        4,
+        3,
+        0,
+        3,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 21
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        4,
+        6,
+        3,
+        0,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        3,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 21
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        6,
+        9,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        7,
+        0,
+        5,
+        6,
+        6,
+        0,
+        2,
+        5
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 24
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        5,
+        0,
+        7,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        8,
+        4,
+        6,
+        0,
+        0,
+        0,
+        7,
+        2,
+        3,
+        0,
+        2,
+        3,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 24,
+      "return_pending": 5,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        0,
+        7,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        1,
+        0,
+        5,
+        2,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 16,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        1,
+        3,
+        1,
+        0,
+        2,
+        3,
+        5,
+        5,
+        2,
+        3,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        7,
+        3,
+        4,
+        6,
+        5,
+        5,
+        1,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 15,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        1,
+        2,
+        7,
+        3,
+        4,
+        6,
+        5,
+        5,
+        1,
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 19,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 21
+    },
+    {
+      "frame": 7,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        7,
+        5,
+        3,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 24
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        8,
+        0,
+        4,
+        1,
+        0,
+        5,
+        9,
+        2,
+        3,
+        0,
+        2,
+        4,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        7,
+        4,
+        9,
+        1,
+        0,
+        0,
+        3,
+        2,
+        4,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 11,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        3,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        4,
+        5,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        9,
+        2,
+        3,
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3,
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 17
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        5,
+        1,
+        4,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 18
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        9,
+        0,
+        2,
+        0,
+        6,
+        2,
+        3,
+        2,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        6,
+        8,
+        5
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 11,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        7,
+        5,
+        7,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 21
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        1,
+        4,
+        0,
+        3,
+        6,
+        0,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 22
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        2,
+        0,
+        8,
+        4,
+        6,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        8,
+        3
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 12,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 22
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        7,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 11,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 23
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        1,
+        4,
+        3,
+        0,
+        0,
+        2,
+        5,
+        3,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 23
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        1,
+        4,
+        3,
+        0,
+        0,
+        2,
+        5,
+        3,
+        6,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 16,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 25
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 3,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 18
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        7,
+        0,
+        3,
+        0,
+        0,
+        2,
+        3,
+        5,
+        0,
+        0,
+        5,
+        6,
+        0,
+        0,
+        8,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 11,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 19
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        4,
+        0,
+        3,
+        0,
+        0,
+        2,
+        3,
+        5,
+        5,
+        3,
+        3,
+        0,
+        5,
+        1,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 13,
+      "return_pending": 4,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          2,
+          5
+        ]
+      ],
+      "gene": [
+        1,
+        7,
+        0,
+        3,
+        0,
+        7,
+        5,
+        7,
+        2,
+        3,
+        2,
+        6,
+        2,
+        4,
+        4,
+        5,
+        5
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 19
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        5,
+        0,
+        7,
+        0,
+        4,
+        1,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 19
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          1,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        9,
+        0,
+        7,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 20
+    },
+    {
+      "frame": 6,
+      "free": [
+        [
+          3,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        3,
+        0,
+        7,
+        0,
+        4,
+        1,
+        1,
+        0,
+        3,
+        2,
+        1,
+        0,
+        5,
+        4,
+        7,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 14,
+      "return_pending": 3,
+      "return_status": "mismatch",
+      "wrong": 20
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          5
+        ]
+      ],
+      "gene": [
+        2,
+        5,
+        1,
+        4,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        6,
+        0,
+        3,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 20
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          1,
+          4
+        ]
+      ],
+      "gene": [
+        8,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        6,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 10,
+      "return_pending": 0,
+      "return_status": "mismatch",
+      "wrong": 22
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          3,
+          3
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        7,
+        4,
+        6,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 6,
+      "return_pending": 1,
+      "return_status": "mismatch",
+      "wrong": 22
+    },
+    {
+      "frame": 5,
+      "free": [
+        [
+          2,
+          4
+        ]
+      ],
+      "gene": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phase": "busy",
+      "reason": null,
+      "return_diff": 15,
+      "return_pending": 2,
+      "return_status": "mismatch",
+      "wrong": 22
+    },
+    {
+      "frame": 5,
+      "free": [],
+      "gene": [
+        2,
+        0,
+        0,
+        7,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        6,
+        0,
+        0,
+        3
+      ],
+      "phase": "busy",
+      "reason": "motion outside bounds",
+      "return_diff": null,
+      "return_pending": 0,
+      "return_status": "error",
+      "wrong": 22
+    }
+  ],
+  "counts": {
+    "busy": 5054,
+    "escape": 17,
+    "quiet": 4082,
+    "setup": 447
+  },
+  "errors": {},
+  "histogram": {
+    "busy_0": 129,
+    "busy_1": 737,
+    "busy_2": 1471,
+    "busy_3": 1533,
+    "busy_4": 880,
+    "busy_5": 263,
+    "busy_6": 41,
+    "quiet_0": 147,
+    "quiet_1": 707,
+    "quiet_2": 1111,
+    "quiet_3": 1119,
+    "quiet_4": 697,
+    "quiet_5": 262,
+    "quiet_6": 39
+  },
+  "hits": [],
+  "returns": {
+    "3_mismatch": 1079,
+    "3_motion outside bounds": 40,
+    "4_mismatch": 681,
+    "4_motion outside bounds": 16,
+    "5_mismatch": 262,
+    "6_mismatch": 39
+  },
+  "reversible": [],
+  "rounds": 50,
+  "seed": 931
+}
