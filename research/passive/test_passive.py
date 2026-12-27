@@ -14,6 +14,78 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_roof_inputs(self):
+        import crown
+
+        for mode, uses in (("crown", 30), ("crown7", 36)):
+            report = json.loads((v.HERE / f"{mode}.json").read_bytes())
+            for i in range(8):
+                with self.subTest(mode=mode, index=i):
+                    f, frames, tr = self.load(mode, i)
+                    row = crown.grade(f, frames, tr, v.score)
+                    self.assertEqual(row, report[f["name"]])
+                    self.assertEqual((row["uses"], row["wall_cells"]), (uses, 72))
+                    self.assertEqual(len(row["side"]), 18 if mode == "crown" else 24)
+                    if mode == "crown":
+                        indices = [
+                            j
+                            for j, e in enumerate(tr["entries"])
+                            if e["tick"] == 2
+                            and e["kind"] == "set"
+                            and e["pos"] in ([7, 6, 3], [6, 7, 3])
+                        ]
+                        a, b = indices
+                        entries = tr["entries"]
+                        entries[a], entries[b] = entries[b], entries[a]
+                        with self.assertRaisesRegex(ValueError, "first pulse order"):
+                            crown.grade(f, frames, tr, v.score)
+                    else:
+                        event = next(
+                            e
+                            for e in tr["entries"]
+                            if e["kind"] == "set" and e["pos"] == [0, 5, 3]
+                        )
+                        event["state"] = event["state"].replace(
+                            "powered=true", "powered=false"
+                        )
+                        with self.assertRaisesRegex(ValueError, "observer phase left"):
+                            crown.grade(f, frames, tr, v.score)
+
+    def test_extra_toggles(self):
+        import crown as m
+        from crown_search import trial, batch
+
+        wide, failed, narrow = batch(
+            [trial(False, m.OPEN), trial(True, m.OPEN), trial(True, m.NARROW_OPEN)]
+        )
+        self.assertEqual((wide["checked"], narrow["checked"]), (6, 6))
+        self.assertEqual(failed["status"], "mismatch")
+
+    def test_single_close_only(self):
+        import oneclose
+
+        report = json.loads((v.HERE / "oneclose.json").read_bytes())
+        for i in range(4):
+            f, frames, tr = self.load("oneclose", i)
+            row = oneclose.grade(f, frames, tr)
+            self.assertEqual(row, report[f["name"]])
+            self.assertEqual(row["closed_panels"], 9)
+            self.assertEqual(len(row["blocked_after_release"]), 3 if frames[1] else 4)
+            self.assertEqual(len(row["storage_errors"]), 0 if frames[1] else 3)
+            self.assertEqual(
+                [tr["probe"]["walkable"][t] for t in (0, 48, 134)], [True, False, False]
+            )
+            event = next(
+                e for e in tr["entries"] if e["kind"] == "set" and e["pos"] == [6, 1, 3]
+            )
+            event["tick"] += 1
+            with self.assertRaisesRegex(ValueError, "pulse timing"):
+                oneclose.grade(f, frames, tr)
+            event["tick"] -= 1
+            tr["entries"].append(dict(kind="set", tick=134, pos=[3, 4, 3], state=v.AIR))
+            with self.assertRaisesRegex(ValueError, "failed opening"):
+                oneclose.grade(f, frames, tr)
+
     def test_open_start_relay(self):
         import riser8 as m
 

@@ -235,6 +235,16 @@ def cases(mode):
 
         yield from riser8.cases(build, lever, mode)
         return
+    if mode == "oneclose":
+        import oneclose
+
+        yield from oneclose.cases(build, lever)
+        return
+    if mode in ("crown", "crown7"):
+        import crown
+
+        yield from crown.cases(build, lever, mode)
+        return
     if mode == "landing":
         import landing
 
@@ -420,11 +430,12 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
         )
-    if mode == "landing":
+    if mode in ("landing", "crown", "crown7", "oneclose"):
+        x = {"landing": 4, "crown": 3, "crown7": 2, "oneclose": 2}[mode]
         for old, new in [
             (
                 "origin.offset(2,2,-3),origin.offset(4,4,3)",
-                "origin.offset(4,3,0),origin.offset(6,5,6)",
+                f"origin.offset({x},3,0),origin.offset({x + 2},5,6)",
             ),
             ("origin.offset(x,y,0)", "origin.offset(x,y,3)"),
             ("row.add(0); row.add(mask);", "row.add(3); row.add(mask);"),
@@ -578,6 +589,10 @@ def analyze(root, mode):
         import riser8
 
         grade = bind(riser8.grade, score=score)
+    if mode in ("crown", "crown7"):
+        import crown
+
+        grade = bind(crown.grade, score=score)
     if mode == "landing":
         import landing
 
@@ -697,6 +712,20 @@ def analyze(root, mode):
             java["entries"] == sim["entries"] and probe["powers"] == sim["powers"],
             "ordered trace or power mismatch",
         )
+        if mode == "oneclose":
+            import oneclose
+
+            row = oneclose.grade(f, frames, java)
+            require(row == oneclose.grade(f, frames, sim), "oneclose score")
+            require(
+                probe["walkable"][0]
+                and all(
+                    t in probe["flips"] and not probe["walkable"][t] for t in (48, 134)
+                ),
+                "collision",
+            )
+            report[f["name"]] = row
+            continue
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
         if mode == "passage_noise":
@@ -720,7 +749,7 @@ def analyze(root, mode):
             and all(probe["walkable"][t] for t in row["opens"]),
             "unsettled or blocked",
         )
-        if mode in ("riser8", "riser8fast"):
+        if mode in ("riser8", "riser8fast", "crown", "crown7"):
             require(
                 probe["walkable"][0]
                 and all(probe["walkable"][t] == (i == 15) for t, i, _ in frames),
@@ -802,6 +831,9 @@ def main():
             "landing",
             "riser8",
             "riser8fast",
+            "crown",
+            "crown7",
+            "oneclose",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",

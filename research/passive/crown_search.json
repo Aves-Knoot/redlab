@@ -1,0 +1,68 @@
+{
+  "add": {
+    "escaped": [],
+    "matched": [
+      [
+        19,
+        29
+      ],
+      [
+        25,
+        33
+      ],
+      [
+        26,
+        33
+      ],
+      [
+        27,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        34
+      ]
+    ],
+    "mismatch": 147,
+    "trials": 153
+  },
+  "control": {
+    "escaped": [],
+    "matched": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "mismatch": 0,
+    "trials": 2
+  },
+  "double": {
+    "escaped": [],
+    "matched": [],
+    "mismatch": 111,
+    "trials": 111
+  },
+  "lower": {
+    "escaped": [],
+    "matched": [
+      [
+        20
+      ]
+    ],
+    "mismatch": 7,
+    "trials": 8
+  },
+  "remove": {
+    "escaped": [],
+    "matched": [],
+    "mismatch": 25,
+    "trials": 25
+  }
+}

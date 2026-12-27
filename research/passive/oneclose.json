@@ -1,0 +1,116 @@
+{
+  "oneclose_0_0": {
+    "blocked_after_release": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "closed_panels": 9,
+    "events": 12507,
+    "storage_errors": [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "uses": 2
+  },
+  "oneclose_0_1": {
+    "blocked_after_release": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "closed_panels": 9,
+    "events": 12501,
+    "storage_errors": [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "uses": 2
+  },
+  "oneclose_1_0": {
+    "blocked_after_release": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "closed_panels": 9,
+    "events": 12566,
+    "storage_errors": [],
+    "uses": 2
+  },
+  "oneclose_1_1": {
+    "blocked_after_release": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "closed_panels": 9,
+    "events": 12560,
+    "storage_errors": [],
+    "uses": 2
+  }
+}

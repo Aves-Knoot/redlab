@@ -92,11 +92,20 @@ def cases(build, lever, mode="riser8"):
         )
 
 
-def grade(f, frames, tr, score):
-    row = score(f, frames, tr, floor_offset=1, x_offset=1, starts_open=True)
-    clicks = [e["tick"] for e in f["stimuli"] if e["pos"] == [*A, 0]]
+def grade(f, frames, tr, score, depth=0, panel=p.STONE):
+    row = score(
+        f,
+        frames,
+        tr,
+        floor_offset=1,
+        x_offset=1,
+        starts_open=True,
+        depth=depth,
+        panel=panel,
+    )
+    clicks = [e["tick"] for e in f["stimuli"] if e["pos"] == [*A, depth]]
     require(len(clicks) == 12, "lower input count")
-    for pos, delay in (([1, 6, 0], 11), ([7, 1, 0], 17)):
+    for pos, delay in (([1, 6, depth], 11), ([7, 1, depth], 17)):
         seen = [
             (e["tick"], "powered=true" in e["state"])
             for e in tr["entries"]
