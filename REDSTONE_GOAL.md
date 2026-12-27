@@ -1,3 +1,13 @@
+# Working goal for this chat
+
+Read [GOAL_UPDATES.md](GOAL_UPDATES.md) as part of this objective on every continuation. It contains the current research priorities, experiments and verification gates. The user authorized the prior-art agent (workstream E) to amend that part of the goal based on research. Keep a dated record with sources, rationale and concrete tests. Integrate its changes into the main worktree as they arrive. The four technical workstreams below retain their responsibilities. The research agent may refine how to pursue these 25 sections while retaining the full mission and all acceptance criteria.
+
+A sixth agent named Sol uses GPT-6.2-Sol to review progress periodically during active work. Route chat questions addressed to Sol to that reviewer without interrupting technical workers. Sol has no editing role.
+
+The [original pasted brief](originals/REDSTONE_GOAL.md) is preserved verbatim below.
+
+---
+
 # Project: Autonomous Minecraft Redstone Discovery Engine
 
 ## 1. Mission
