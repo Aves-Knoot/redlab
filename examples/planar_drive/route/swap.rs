@@ -74,11 +74,11 @@ pub(super) fn search(
         (1..=2).contains(&r.controls.len())
             && r.prefix.is_empty()
             && (1..=100).contains(&horizon)
-            && t.bounds == Some([6, 9])
+            && matches!(t.bounds, Some([6, 9] | [7, 9]))
             && r.limit <= 2100
             && !r.pairs
             && r.short.is_empty(),
-        "swap expects one or two levers, 6x9, up to 100 ticks and width 2100"
+        "swap expects one or two levers, 6x9 or 7x9, up to 100 ticks and width 2100"
     );
     for &q in &r.controls {
         ensure!(
@@ -92,8 +92,9 @@ pub(super) fn search(
     if !correct(&reverse, open) {
         return Ok(json!({"status":"unstable"}));
     }
-    let key = |a: &Level, b: &Level| (clocked::signature(a, 6), clocked::signature(b, 6));
-    let mut seen = HashSet::from([key(&start, &reverse)]);
+    let width = t.bounds.unwrap()[0] as usize;
+    let key = |a: &Level, b: &Level| (clocked::signature(a, width), clocked::signature(b, width));
+    let mut seen = HashSet::from([(key(&start, &reverse), 0)]);
     let mut layer: Vec<Pair> = vec![(start, reverse, vec![])];
     let (mut depth, mut evaluations, mut escapes, mut merged, mut dropped, mut peak) =
         (0, 0, 0, 0, 0, 1);
@@ -111,6 +112,9 @@ pub(super) fn search(
                 if change > 0 && clicks.len() == r.depth {
                     continue;
                 }
+                let Some(age) = r.age(tick, clicks.last().map(|c| c[0]), change > 0) else {
+                    continue;
+                };
                 let (mut a, mut b, mut path) = (w.clone(), z.clone(), clicks.clone());
                 if change > 0 {
                     let q = r.controls[change - 1];
@@ -150,7 +154,7 @@ pub(super) fn search(
                     merged += 1;
                     continue;
                 }
-                if !seen.insert(pair) {
+                if !seen.insert((pair, age)) {
                     continue;
                 }
                 if stable(&a) && stable(&b) {

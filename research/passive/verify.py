@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "cadence":
+        import cadence
+
+        yield from cadence.cases(lever)
+        return
     if mode == "extract":
         import extract
 
@@ -250,6 +255,7 @@ def observe(mode):
         "disturb",
         "swap",
         "extract",
+        "cadence",
     ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -269,7 +275,7 @@ def score(f, frames, tr):
     require(sorted(tr["initial"]) == f["blocks"], "setup")
     grid = {tuple(p[:3]): p[3] for p in tr["initial"]}
     initial = grid.copy()
-    split = f["size"][:2] == [6, 9]
+    split = f["size"][:2] == [6, 9] or f["size"] == [7, 9, 1]
     plane = int(split and f["size"][2] == 2)
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
@@ -408,6 +414,10 @@ def analyze(root, mode):
             and all(probe["walkable"][t] for t in row["opens"]),
             "unsettled or blocked",
         )
+        if mode == "cadence":
+            import cadence
+
+            row["lower_edges"] = cadence.edges(f, java)
         report[f["name"]] = row
     return report
 
@@ -481,6 +491,7 @@ def main():
             "disturb",
             "swap",
             "extract",
+            "cadence",
         ],
         default="live",
     )

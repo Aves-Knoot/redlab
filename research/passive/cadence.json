@@ -1,0 +1,158 @@
+{
+  "cadence_binary_0_20": {
+    "events": 58953,
+    "late": [],
+    "lower_edges": 120,
+    "opens": [
+      119,
+      334,
+      549
+    ],
+    "stages": 6,
+    "uses": 174,
+    "writes": 3288
+  },
+  "cadence_binary_0_40": {
+    "events": 58953,
+    "late": [],
+    "lower_edges": 120,
+    "opens": [
+      139,
+      394,
+      649
+    ],
+    "stages": 6,
+    "uses": 174,
+    "writes": 3288
+  },
+  "cadence_binary_1_20": {
+    "events": 58953,
+    "late": [],
+    "lower_edges": 120,
+    "opens": [
+      119,
+      334,
+      549
+    ],
+    "stages": 6,
+    "uses": 174,
+    "writes": 3288
+  },
+  "cadence_binary_1_40": {
+    "events": 58953,
+    "late": [],
+    "lower_edges": 120,
+    "opens": [
+      139,
+      394,
+      649
+    ],
+    "stages": 6,
+    "uses": 174,
+    "writes": 3288
+  },
+  "cadence_shared_0_20": {
+    "events": 49665,
+    "late": [],
+    "lower_edges": 84,
+    "opens": [
+      107,
+      298,
+      489
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 2760
+  },
+  "cadence_shared_0_40": {
+    "events": 49665,
+    "late": [],
+    "lower_edges": 84,
+    "opens": [
+      127,
+      358,
+      589
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 2760
+  },
+  "cadence_shared_1_20": {
+    "events": 49665,
+    "late": [],
+    "lower_edges": 84,
+    "opens": [
+      107,
+      298,
+      489
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 2760
+  },
+  "cadence_shared_1_40": {
+    "events": 49665,
+    "late": [],
+    "lower_edges": 84,
+    "opens": [
+      127,
+      358,
+      589
+    ],
+    "stages": 6,
+    "uses": 138,
+    "writes": 2760
+  },
+  "cadence_split_0_20": {
+    "events": 35439,
+    "late": [],
+    "lower_edges": 60,
+    "opens": [
+      103,
+      262,
+      421
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2022
+  },
+  "cadence_split_0_40": {
+    "events": 35439,
+    "late": [],
+    "lower_edges": 60,
+    "opens": [
+      123,
+      322,
+      521
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2022
+  },
+  "cadence_split_1_20": {
+    "events": 35439,
+    "late": [],
+    "lower_edges": 60,
+    "opens": [
+      103,
+      262,
+      421
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2022
+  },
+  "cadence_split_1_40": {
+    "events": 35439,
+    "late": [],
+    "lower_edges": 60,
+    "opens": [
+      123,
+      322,
+      521
+    ],
+    "stages": 6,
+    "uses": 114,
+    "writes": 2022
+  }
+}

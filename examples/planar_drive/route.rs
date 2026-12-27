@@ -24,11 +24,32 @@ pub(super) struct Request {
     clocked: Option<u32>,
     #[serde(default)]
     swap: bool,
+    #[serde(default)]
+    gaps: Vec<u32>,
+}
+impl Request {
+    // Constrained programs start on tick one. Include the age of the last
+    // click in the deduplication key: it determines which actions are legal.
+    // Permit ten extra ticks of settling past the last possible next click.
+    fn age(&self, tick: u32, last: Option<u32>, toggle: bool) -> Option<u32> {
+        let Some(&max) = self.gaps.last() else {
+            return Some(0);
+        };
+        let Some(previous) = last else {
+            return toggle.then_some(1);
+        };
+        let gap = tick - previous;
+        if toggle {
+            self.gaps.contains(&gap).then_some(1)
+        } else {
+            (gap < max + 10).then_some(gap + 1)
+        }
+    }
 }
 type Action = Vec<(Point, char)>;
 type Path = Vec<(Action, u32)>;
 
-fn fingerprint(w: &Level, width: usize) -> [u32; 54] {
+fn fingerprint(w: &Level, width: usize) -> [u32; 63] {
     std::array::from_fn(|i| w.get(pos([(i % width) as i32, (i / width) as i32])).0)
 }
 fn stable(w: &Level) -> bool {
@@ -100,6 +121,14 @@ pub(super) fn find(
     face: &BTreeMap<Point, &str>,
     mut on: BTreeMap<Point, bool>,
 ) -> Result<Value> {
+    ensure!(
+        r.gaps.is_empty()
+            || (r.clocked.is_some()
+                && r.gaps.len() <= 16
+                && r.gaps.iter().all(|g| (1..=40).contains(g))
+                && r.gaps.windows(2).all(|w| w[0] < w[1])),
+        "gaps require a clocked search and up to 16 increasing intervals in 1..40"
+    );
     let depth_limit = if r.swap { 36 } else { 16 };
     ensure!(
         !r.swap || r.clocked.is_some(),
@@ -113,7 +142,7 @@ pub(super) fn find(
             && r.controls.len() <= 10
             && r.short.len() <= 8
             && r.short.iter().all(|n| *n > 0 && *n < t.delay)
-            && matches!(t.bounds, Some([7, 7] | [6, 9] | [9, 6])),
+            && matches!(t.bounds, Some([7, 7] | [6, 9] | [9, 6] | [7, 9])),
         "bad route bounds"
     );
     ensure!(

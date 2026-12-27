@@ -51,7 +51,7 @@ pub(super) fn search(
         "clocked search only uses levers"
     );
     let width = t.bounds.unwrap()[0] as usize;
-    let mut seen = HashSet::from([signature(&start, width)]);
+    let mut seen = HashSet::from([(signature(&start, width), 0)]);
     let mut layer = vec![(start, Vec::<u32>::new())];
     let mut best = Vec::new();
     let mut closest = None;
@@ -71,6 +71,9 @@ pub(super) fn search(
                 if change && clicks.len() == r.depth {
                     continue;
                 }
+                let Some(age) = r.age(tick, clicks.last().copied(), change) else {
+                    continue;
+                };
                 let mut world = w.clone();
                 let mut path = clicks.clone();
                 if change {
@@ -85,7 +88,7 @@ pub(super) fn search(
                     escapes += 1;
                     continue;
                 }
-                if !seen.insert(signature(&world, width)) {
+                if !seen.insert((signature(&world, width), age)) {
                     continue;
                 }
                 if stable(&world) {

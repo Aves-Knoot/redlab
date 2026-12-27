@@ -575,3 +575,58 @@ class Passive(unittest.TestCase):
                 )
                 ticks = ticks[len(expected) :]
             self.assertFalse(ticks)
+
+    def test_gap_constraints(self):
+        import cadence_search as s
+
+        cases = [
+            s.route("close", gaps)
+            for gaps in ([2, 4, 6, 8], [2, 2], [4, 2], [0], [41], [4])
+        ]
+        good, *bad, miss = s.batch(cases)
+        self.assertEqual(good["clicks"], s.c.CLOSE)
+        for r in bad:
+            self.assertEqual(r["status"], "error")
+            self.assertIn("gaps require", r["reason"])
+        self.assertEqual(miss["status"], "miss")
+        for key, (a, b) in s.c.PROGRAMS.items():
+            d = s.replay(a, b)
+            normal, control = s.batch([s.drive(d), s.drive(d, True)])
+            self.assertEqual(normal["checked"], 6, key)
+            self.assertEqual(control["stage"], len(a), key)
+
+    def test_repeater_edges(self):
+        import cadence
+
+        saved = v.c.read(v.HERE / "cadence.json")
+        self.assertEqual(len(saved), 12)
+        for i in range(12):
+            f, frames, tr = self.load("cadence", i)
+            score = v.score(f, frames, tr)
+            score["lower_edges"] = cadence.edges(f, tr)
+            self.assertEqual(score, saved[f["name"]])
+            self.assertEqual(score["uses"], score["lower_edges"] + 54)
+            self.assertEqual(score["late"], [])
+            self.assertTrue(all(tr["probe"]["walkable"][t] for t in score["opens"]))
+        edge = next(
+            e for e in tr["entries"] if e["kind"] == "set" and e["pos"] == [5, 1, 0]
+        )
+        edge["tick"] += 1
+        with self.assertRaisesRegex(ValueError, "repeater waveform"):
+            cadence.edges(f, tr)
+
+    def test_periodic_lower_negative_controls(self):
+        import cadence_period as s
+
+        saved = v.c.read(v.HERE / "cadence_period.json")
+        self.assertEqual(sum(saved["counts"].values()), sum(1 for _ in s.patterns()))
+        self.assertEqual(len(saved["openings"]), 3)
+        for row in saved["openings"]:
+            a = row["opening"]
+            self.assertEqual(tuple(a), s.pattern(row["gaps"], len(a) // 2))
+            self.assertFalse(row["wins"])
+            self.assertEqual(sum(row["rotations"].values()), 15 * len(row["gaps"]))
+            fail, ok = s.batch([s.drive(s.replay(a, b)) for b in (a, s.c.CLOSE)])
+            self.assertEqual((fail["status"], fail["stage"]), ("mismatch", 2 * len(a)))
+            self.assertEqual(ok, row["separate_close"])
+            self.assertEqual(ok["checked"], 6)
