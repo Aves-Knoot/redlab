@@ -1,0 +1,30 @@
+{
+  "name": "door_three_direct",
+  "inputs": [
+    [2, 3, 0]
+  ],
+  "cycles": 4,
+  "interval": 10,
+  "on": [
+    [10, [2, 0, 0], "stone"],
+    [10, [3, 0, 0], "stone"],
+    [10, [5, 0, 0], "sticky_piston[extended=true]"],
+    [10, [2, 1, 0], "honey_block"],
+    [10, [3, 1, 0], "stone"],
+    [10, [0, 1, 0], "sticky_piston[extended=true]"],
+    [10, [5, 1, 0], "sticky_piston[extended=true]"]
+  ],
+  "off": [
+    [10, [2, 0, 0], "air"],
+    [10, [1, 0, 0], "stone"],
+    [10, [3, 0, 0], "air"],
+    [10, [4, 0, 0], "stone"],
+    [10, [5, 0, 0], "sticky_piston[extended=false]"],
+    [10, [2, 1, 0], "air"],
+    [10, [1, 1, 0], "honey_block"],
+    [10, [3, 1, 0], "air"],
+    [10, [4, 1, 0], "stone"],
+    [10, [0, 1, 0], "sticky_piston[extended=false]"],
+    [10, [5, 1, 0], "sticky_piston[extended=false]"]
+  ]
+}
