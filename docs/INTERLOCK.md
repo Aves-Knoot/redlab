@@ -11,7 +11,7 @@ The stone export is a closed snapshot of the first hallway trial. The door is at
 | A, floor | 4,1,3 | On | 1, 19, 35 | 8 |
 | F, side | 10,5,3 | Off | 2, 22, 42 | 1, 5, 11 |
 
-Times are game ticks from the beginning of each transition. The harness uses the levers on the listed ticks, starting at 1. It waits until tick 96 to start the closing window and allows 40 ticks to close. Longer trials add 24 ticks to each window. The last writes inside the mechanism were at opening tick 52 and closing tick 25 in the first stone trial. The timing precision requires scripted input.
+Times are game ticks from the beginning of each transition. The harness uses the levers on the listed ticks, starting at 1. In the short trial, closing tick 1 is absolute tick 97, after 96 elapsed opening ticks. The next opening starts at tick 137, following 40 closing ticks. Longer trials add 24 ticks to each window. The last writes inside the mechanism were at opening tick 52 and closing tick 25 in the first stone trial. The timing precision requires scripted input.
 
 The extra lever at (1,4,1) sits on glass and has no electrical path to the door. The harness toggles it on tick 68 of the opening window and tick 31 of the closing window. These are disturbance tests. The two columns below show the mechanism in the stone version.
 

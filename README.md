@@ -6,6 +6,8 @@ The **primary target** is a smaller fully seamless 3×3 piston door. The [benchm
 
 The [sliding-floor door now runs on one lever](docs/SEQUENCER.md). The [downloadable version with stone walls](discoveries/three-sequencer/README.md) passed six cycles in Java 26.3. The controller occupies a 24×10×29 box with the door. In three tests, an unconnected lever dislodged a closed panel. This build is experimental and well above record size.
 
+A [narrower two-lever relay](docs/RISER8.md) fits in 8×9×1. It passed 24 cycles in Java with scripted input. The shorter schedule uses three two-tick side pulses in each direction. The pulse spacing differs between opening and closing.
+
 A [sensor-free two-lever design](docs/INTERLOCK.md) needs six clicks to open and four to close. Its 11×9×1 mechanism passed 24 Java cycles with stone and quartz hallways. Across 48 uses of an isolated test lever, the door remained unchanged during each observation window. Both the timing and size disqualify it.
 
 The [one-click perimeter circuit](docs/PERIMETER.md) clears eight panels, fills the twelve frame positions and resets from a second click in Java. It uses no vibration sensors. The center stone still blocks the opening. A [separate sliding piston with observer feedback](docs/GLIDE.md) clears the ninth stone. The [two-switch version](docs/CASCADE.md) uses torches to filter short pulses and needs 40 scripted clicks per cycle. It passed 12 Java cycles at 7×9×1. Eight ways to copy the same closing signal to both switches passed another 24 cycles. Opening still needs independent signals in the tested layouts.

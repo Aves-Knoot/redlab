@@ -230,6 +230,11 @@ def cases(mode):
 
         yield from shuttle.cases(build, lever)
         return
+    if mode in ("riser8", "riser8fast"):
+        import riser8
+
+        yield from riser8.cases(build, lever, mode)
+        return
     if mode == "landing":
         import landing
 
@@ -427,6 +432,11 @@ def observe(mode):
         ]:
             require(s.count(old) == 1, "hall monitor drift")
             s = s.replace(old, new)
+    if mode in ("riser8", "riser8fast"):
+        s = s.replace(
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+            "origin.offset(3,3,-3),origin.offset(5,5,3)",
+        )
     if mode in ("flight", "stagger"):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -455,7 +465,17 @@ def observe(mode):
     return s
 
 
-def score(f, frames, tr, *, floor_offset=None, x_offset=0, depth=0, panel=STONE):
+def score(
+    f,
+    frames,
+    tr,
+    *,
+    floor_offset=None,
+    x_offset=0,
+    depth=0,
+    panel=STONE,
+    starts_open=False,
+):
     require(
         "unsupported" not in tr
         and tr["fixture"] == f["id"]
@@ -474,6 +494,12 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0, depth=0, panel=STONE)
     if rise or x_offset:
         opening = {(x + x_offset, y + rise) for x, y in PANEL}
         rim = {(x + x_offset, y + rise) for x, y in RING}
+    if starts_open:
+        require(
+            [i for _, i, _ in frames] == [20, 15] * 3
+            and all(target == initial for _, i, target in frames if i == 15),
+            "open reset targets",
+        )
     late = []
     it = iter(frames)
     frame = next(it)
@@ -508,7 +534,7 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0, depth=0, panel=STONE)
                 opens.append(t)
             if i == (24 if split else 20):
                 require(
-                    grid == initial
+                    (grid == frames[0][2] if starts_open else grid == initial)
                     and all(grid.get((*p, plane)) == panel for p in opening),
                     "reset",
                 )
@@ -548,6 +574,10 @@ def score(f, frames, tr, *, floor_offset=None, x_offset=0, depth=0, panel=STONE)
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
+    if mode in ("riser8", "riser8fast"):
+        import riser8
+
+        grade = bind(riser8.grade, score=score)
     if mode == "landing":
         import landing
 
@@ -690,6 +720,12 @@ def analyze(root, mode):
             and all(probe["walkable"][t] for t in row["opens"]),
             "unsettled or blocked",
         )
+        if mode in ("riser8", "riser8fast"):
+            require(
+                probe["walkable"][0]
+                and all(probe["walkable"][t] == (i == 15) for t, i, _ in frames),
+                "collision phase",
+            )
         if mode == "cadence":
             import cadence
 
@@ -764,6 +800,8 @@ def main():
             "flight",
             "stagger",
             "landing",
+            "riser8",
+            "riser8fast",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",

@@ -14,6 +14,46 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_open_start_relay(self):
+        import riser8 as m
+
+        for mode, n in (("riser8", 30678), ("riser8fast", 30630)):
+            report = json.loads((v.HERE / f"{mode}.json").read_bytes())
+            for index in range(4):
+                with self.subTest(mode=mode, index=index):
+                    f, frames, tr = self.load(mode, index)
+                    row = m.grade(f, frames, tr, v.score)
+                    self.assertEqual(row, report[f["name"]])
+                    self.assertEqual((row["events"], row["uses"]), (n, 48))
+                    self.assertEqual(
+                        [tr["probe"]["walkable"][t] for t, _, _ in frames],
+                        [False, True] * 3,
+                    )
+                    frames[1][2].pop((2, 7, 0))
+                    with self.assertRaisesRegex(ValueError, "open reset targets"):
+                        m.grade(f, frames, tr, v.score)
+                    frames[1][2].update(frames[-1][2])
+                    event = next(
+                        e
+                        for e in tr["entries"]
+                        if e["kind"] == "set" and e["pos"] == [7, 1, 0]
+                    )
+                    event["state"] = event["state"].replace(
+                        "powered=true", "powered=false"
+                    )
+                    with self.assertRaisesRegex(ValueError, "relay timing"):
+                        m.grade(f, frames, tr, v.score)
+
+    def test_side_spacing(self):
+        import riser8 as m
+        from riser8_search import trial, batch
+
+        shared = sorted(m.pulses(3, 25, 47) + [(8, m.A)])
+        good, bad, closed = batch([trial(), trial(cl=shared), trial(closed_first=True)])
+        self.assertEqual(good["checked"], 6)
+        self.assertEqual(bad["status"], "mismatch")
+        self.assertEqual((closed["status"], closed["stage"]), ("mismatch", 0))
+
     def test_floor_sensor(self):
         f, frames, tr = self.load("valve")
         row = v.score(f, frames, tr, floor_offset=0)
