@@ -1,0 +1,90 @@
+{
+  "through_0_0_10": {
+    "events": 17208,
+    "opens": [
+      150,
+      390,
+      630
+    ],
+    "stages": 9,
+    "uses": 162,
+    "writes": 1029
+  },
+  "through_0_0_12": {
+    "events": 17208,
+    "opens": [
+      180,
+      468,
+      756
+    ],
+    "stages": 9,
+    "uses": 162,
+    "writes": 1029
+  },
+  "through_0_1_10": {
+    "events": 17208,
+    "opens": [
+      150,
+      390,
+      630
+    ],
+    "stages": 9,
+    "uses": 162,
+    "writes": 1029
+  },
+  "through_0_1_12": {
+    "events": 17208,
+    "opens": [
+      180,
+      468,
+      756
+    ],
+    "stages": 9,
+    "uses": 162,
+    "writes": 1029
+  },
+  "through_1_0_10": {
+    "events": 19680,
+    "opens": [
+      150,
+      390,
+      630
+    ],
+    "stages": 9,
+    "uses": 174,
+    "writes": 1185
+  },
+  "through_1_0_12": {
+    "events": 19680,
+    "opens": [
+      180,
+      468,
+      756
+    ],
+    "stages": 9,
+    "uses": 174,
+    "writes": 1185
+  },
+  "through_1_1_10": {
+    "events": 19680,
+    "opens": [
+      150,
+      390,
+      630
+    ],
+    "stages": 9,
+    "uses": 174,
+    "writes": 1185
+  },
+  "through_1_1_12": {
+    "events": 19680,
+    "opens": [
+      180,
+      468,
+      756
+    ],
+    "stages": 9,
+    "uses": 174,
+    "writes": 1185
+  }
+}
