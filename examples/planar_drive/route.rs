@@ -169,7 +169,7 @@ pub(super) fn find(
             && r.controls.len() <= 10
             && r.short.len() <= 8
             && r.short.iter().all(|n| *n > 0 && *n < t.delay)
-            && matches!(t.bounds, Some([7, 7] | [6, 9] | [9, 6] | [7, 9])),
+            && matches!(t.bounds, Some([7, 7] | [7, 8] | [6, 9] | [9, 6] | [7, 9])),
         "bad route bounds"
     );
     ensure!(

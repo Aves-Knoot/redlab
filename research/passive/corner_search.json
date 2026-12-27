@@ -1,0 +1,194 @@
+{
+  "closing": {
+    "clicks": [
+      8,
+      36,
+      39,
+      40,
+      42,
+      45,
+      50,
+      51
+    ],
+    "depth": 53,
+    "dropped": 0,
+    "escapes": 3,
+    "evaluations": 13594,
+    "peak": 388,
+    "status": "reached"
+  },
+  "controls": [
+    {
+      "checked": 6,
+      "completed": 87,
+      "status": "matched"
+    },
+    {
+      "checked": 6,
+      "completed": 87,
+      "status": "matched"
+    },
+    {
+      "checked": 6,
+      "completed": 81,
+      "status": "matched"
+    },
+    {
+      "checked": 6,
+      "completed": 81,
+      "status": "matched"
+    }
+  ],
+  "deletions": 55,
+  "fewer": {
+    "close_F": {
+      "best": [
+        8,
+        42,
+        45,
+        46,
+        47,
+        51
+      ],
+      "closest": 2,
+      "depth": 59,
+      "dropped": 0,
+      "escapes": 0,
+      "evaluations": 7371,
+      "peak": 105,
+      "status": "miss"
+    },
+    "open_A": {
+      "best": [
+        87
+      ],
+      "closest": 2,
+      "depth": 98,
+      "dropped": 0,
+      "escapes": 0,
+      "evaluations": 4473,
+      "peak": 67,
+      "status": "miss"
+    },
+    "open_C": {
+      "best": [],
+      "closest": 2,
+      "depth": 97,
+      "dropped": 0,
+      "escapes": 0,
+      "evaluations": 4981,
+      "peak": 59,
+      "status": "miss"
+    },
+    "open_E": {
+      "best": [
+        89
+      ],
+      "closest": 2,
+      "depth": 95,
+      "dropped": 0,
+      "escapes": 0,
+      "evaluations": 1944,
+      "peak": 27,
+      "status": "miss"
+    },
+    "open_F": {
+      "best": [
+        35,
+        81
+      ],
+      "closest": 2,
+      "depth": 94,
+      "dropped": 6,
+      "escapes": 6,
+      "evaluations": 19617,
+      "peak": 405,
+      "status": "miss"
+    }
+  },
+  "passes": 0,
+  "retiming": [
+    {
+      "best": null,
+      "cap": 4,
+      "distinct_ticks": 0,
+      "evaluations": 156715,
+      "passed": 0,
+      "reached": 0,
+      "settings": 174
+    },
+    {
+      "best": [
+        [
+          1,
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          2,
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          4,
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          6,
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          9,
+          [
+            5,
+            7
+          ]
+        ],
+        [
+          10,
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          11,
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          12,
+          [
+            6,
+            5
+          ]
+        ]
+      ],
+      "cap": 6,
+      "distinct_ticks": 21,
+      "evaluations": 255536,
+      "passed": 21,
+      "reached": 113,
+      "settings": 174
+    }
+  ]
+}

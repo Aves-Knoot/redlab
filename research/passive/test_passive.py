@@ -788,3 +788,68 @@ class Passive(unittest.TestCase):
             for i, e in enumerate(row["java"]["endpoints"]):
                 self.assertEqual(e["closed_grid"], wool and i == 1)
                 self.assertEqual(e["clear"], [] if wool else [[1, 5]])
+
+    def test_corner_targets(self):
+        import corner as c
+
+        closed, opened = c.grids(v.build, v.lever)
+        c.check_targets(closed, opened)
+        for x, y in v.PANEL:
+            with self.assertRaisesRegex(ValueError, "aperture"):
+                c.check_targets(closed, opened | {(x, y + 1, 0): v.STONE})
+        for x, y in v.RING:
+            with self.assertRaisesRegex(ValueError, "frame"):
+                c.check_targets(closed, opened | {(x, y + 1, 0): "minecraft:glass"})
+
+    def test_corner_replay(self):
+        import corner_search as s
+
+        report = v.c.read(v.HERE / "corner_search.json")
+        jobs = [
+            s.replay(closing=cl, extra=n)
+            for cl in (s.c.CLOSE, s.c.SHORT)
+            for n in (0, 24)
+        ]
+        self.assertEqual(s.batch(jobs), report["controls"])
+        self.assertEqual(
+            s.batch([s.shorter(9, 10, 7, 6)])[0]["clicks"], [1, 2, 4, 6, 11, 12]
+        )
+        self.assertEqual(s.batch([s.shorter(9, 10, 7, 4)])[0]["status"], "miss")
+
+    def test_corner_java(self):
+        for mode, n, close in [("corner", 28, 53), ("cornerfast", 26, 14)]:
+            report = v.c.read(v.HERE / (mode + ".json"))
+            for i in range(4):
+                f, frames, tr = self.load(mode, i)
+                row = v.score(f, frames, tr)
+                self.assertEqual(row, report[f["name"]])
+                self.assertEqual(row["uses"], n * 3)
+                self.assertEqual(len({e["tick"] for e in f["stimuli"]}), n * 3)
+                self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 5)
+                self.assertEqual(len(f["blocks"]), 47)
+                self.assertEqual([p[:3] for p in f["blocks"] if p[1] == 0], [[6, 0, 0]])
+                writes = [e for e in tr["entries"] if e["kind"] == "set"]
+                self.assertEqual(
+                    {tuple(e["pos"]) for e in writes if e["pos"][1] == 0}, {(6, 0, 0)}
+                )
+                self.assertTrue(
+                    all(
+                        e["state"].startswith("minecraft:lever[")
+                        for e in writes
+                        if e["pos"][1] == 0
+                    )
+                )
+                last = 0
+                for t, stage, _ in frames:
+                    finish = max(e["tick"] for e in writes if last < e["tick"] <= t)
+                    self.assertEqual(finish - last, 91 if stage == 15 else close)
+                    self.assertTrue(
+                        all(k in tr["probe"]["flips"] for k in range(finish, t + 1))
+                    )
+                    if stage == 15:
+                        self.assertTrue(
+                            all(
+                                tr["probe"]["walkable"][k] for k in range(finish, t + 1)
+                            )
+                        )
+                    last = t

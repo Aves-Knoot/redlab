@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode in ("corner", "cornerfast"):
+        import corner
+
+        yield from corner.cases(build, lever, mode == "cornerfast")
+        return
     if mode == "stray":
         import listen
 
@@ -279,6 +284,11 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
         )
+    if mode in ("corner", "cornerfast"):
+        s = s.replace(
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+            "origin.offset(2,3,-3),origin.offset(4,5,3)",
+        )
     return s
 
 
@@ -297,6 +307,10 @@ def score(f, frames, tr):
     plane = int(split and f["size"][2] == 2)
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
+    rise = int(f["size"] == [7, 8, 1])
+    if rise:
+        opening = {(x, y + rise) for x, y in PANEL}
+        rim = {(x, y + rise) for x, y in RING}
     late = []
     it = iter(frames)
     frame = next(it)
@@ -345,7 +359,7 @@ def score(f, frames, tr):
             writes += 1
             if e["state"].startswith("minecraft:lever["):
                 clicks.append((tick, list(p)))
-            if p == (4, 0, 0) and "powered=true" in e["state"]:
+            if p == (4, rise, 0) and "powered=true" in e["state"]:
                 observer.append(tick)
             if e["state"] == AIR:
                 grid.pop(p, None)
@@ -502,6 +516,8 @@ def main():
             "single",
             "through",
             "paired",
+            "corner",
+            "cornerfast",
             "handoff",
             "six",
             "trim",
