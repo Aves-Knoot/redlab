@@ -1,6 +1,12 @@
 # Redlab
 
-A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [original brief](REDSTONE_GOAL.md) defines the long-term objective. [Architecture](ARCHITECTURE.md) describes the milestone gates.
+A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working goal](REDSTONE_GOAL.md) includes [research updates](GOAL_UPDATES.md) alongside the [original brief](originals/REDSTONE_GOAL.md). [Architecture](ARCHITECTURE.md) describes the milestone gates.
+
+## Current experiments
+
+- [Direct comparison with a public door](docs/DOOR_COMPARISON.md) and [reload tests](docs/RELOAD.md)
+- [Logic synthesis](docs/LOGIC.md) with `./redlab logic-study .runs/logic`
+- [Bounded 3×3 column search](docs/THREE.md) with separate motion and wiring checks
 
 ## Getting started on Intel macOS
 

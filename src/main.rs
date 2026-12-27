@@ -1,5 +1,6 @@
 mod construction;
 mod door;
+mod logic;
 mod protocol;
 mod search;
 use anyhow::{Context, Result, ensure};
@@ -24,6 +25,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Compare generated circuits on four logic protocols
+    LogicStudy { out: PathBuf },
     /// Compare optimizers on the Nucleation-derived two-by-two door
     DoorStudy { out: PathBuf },
     /// Generate a bounded population from a search configuration
@@ -77,6 +80,7 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::LogicStudy { out } => logic::run(&out)?,
         Cmd::DoorStudy { out } => door::run(&out)?,
         Cmd::Search { config, out } => search::run(Some(&config), &out)?,
         Cmd::Resume { out } => search::run(None, &out)?,

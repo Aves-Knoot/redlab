@@ -4,3 +4,11 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+/Redlab.zip
+*.jar
+*.class
+.env*
+*.dmg
+launcher_accounts*.json
+*.mca
