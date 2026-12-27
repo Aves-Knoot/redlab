@@ -68,9 +68,73 @@ def source(name):
 
 
 def protocols(name):
+    if name == "three":
+        return ("interval-20.json", "interval-28.json")
     if name in ("paired-2x3","candidate"):
         return ("interval-8.json", "interval-12.json")
     return ("protocol.json",)
+
+
+def validate_stacks(fixture, protocol, imported):
+    """Audit the generated item plan without permitting direct block writes or arbitrary cleanup."""
+    warmup = protocol["warmup"]
+    require(protocol.get("scaffold") and protocol["interval"] in (20, 28)
+            and protocol["cycles"] == 12 and len(protocol["inputs"]) == 1,
+            "Expected scaffold construction and one lever for twelve cycles")
+    width, height, depth = fixture["size"]
+    floor = {(x, 0, z) for x in range(width) for z in range(depth)}
+    require(sorted(fixture["blocks"]) == sorted([*p, "minecraft:stone"] for p in floor),
+            "Unexpected preplaced components")
+    target = {(x, y+1, z): imported["palette"][symbol]
+              for y, layer in enumerate(imported["layers"]) for z, row in enumerate(layer)
+              for x, symbol in enumerate(row) if symbol != "."}
+    placed = set(floor)
+    temporary = []
+    removed = []
+    adjustments = {}
+    directions = {"up": (0, 1, 0), "east": (1, 0, 0), "west": (-1, 0, 0)}
+    clicks = []
+    for i, action in enumerate(fixture["stimuli"], 1):
+        p = tuple(action["pos"])
+        if action["tick"] > warmup:
+            clicks.append(action)
+            continue
+        require(not clicks and action["tick"] == i, "Invalid build order")
+        if action["action"] == "place":
+            require(not removed and action["face"] in directions and p in placed,
+                    "Placement lacks a support")
+            at = tuple(a+b for a, b in zip(p, directions[action["face"]]))
+            require(at not in placed and all(0 <= x < n for x, n in zip(at, (width, height, depth))),
+                    "Duplicate or out-of-bounds placement")
+            placed.add(at)
+            item = action["item"]
+            if at not in target:
+                require(item == "stone" and action["face"] == "up", "Unknown temporary item")
+                temporary.append(at)
+                continue
+            block, props = parts(target[at])
+            require(item == ("redstone" if block == "redstone_wire" else block),
+                    "Placement differs from schematic")
+            if block == "repeater":
+                delay = next(int(s[6:]) for s in props if s.startswith("delay="))
+                require(1 <= delay <= 4, "Invalid repeater setting")
+                adjustments[at] = delay - 1
+        elif action["action"] == "use":
+            require(not removed and adjustments.get(p, 0) > 0, "Unexpected setup use")
+            adjustments[p] -= 1
+        else:
+            require(action["action"] == "destroy" and p in placed and p not in target,
+                    "Illegal construction action")
+            placed.remove(p)
+            removed.append(p)
+    require(placed == set(target) and removed == temporary[::-1] + sorted(floor),
+            "Incomplete or out-of-order support cleanup")
+    require(not any(adjustments.values()), "Missing repeater adjustment")
+    x, y, z = protocol["inputs"][0]
+    lever = [x, y+1, z]
+    require(parts(target[tuple(lever)])[0] == "lever" and clicks == [
+        dict(tick=warmup + 1 + i*protocol["interval"], pos=lever, action="use")
+        for i in range(2*protocol["cycles"])], "Unexpected operating inputs")
 
 
 def simulations(tmp, binary):
@@ -100,12 +164,16 @@ def simulations(tmp, binary):
             cleanup = [s for s in fixture["stimuli"] if s["action"] not in ("place", "use")]
             supports = {(x, 0, z) for x in range(fixture["size"][0])
                         for z in range(fixture["size"][2])} if protocol.get("scaffold") else set()
-            require(len(cleanup) == len(supports) and
-                    all(s["action"] == "destroy" and s["tick"] <= protocol["warmup"] for s in cleanup)
-                    and {tuple(s["pos"]) for s in cleanup} == supports, "Invalid scaffold removal")
-            trace = read(run / "engine" / (key + ".json"))
             imported = json.loads(subprocess.check_output(
                 [binary, "import", src / "build.schem"], cwd=ROOT))["fixture"]
+            if name == "three":
+                require(protocol["interval"] == (28 if extra else 20), "Cadence differs from filename")
+                validate_stacks(fixture, protocol, imported)
+            else:
+                require(len(cleanup) == len(supports) and
+                        all(s["action"] == "destroy" and s["tick"] <= protocol["warmup"] for s in cleanup)
+                        and {tuple(s["pos"]) for s in cleanup} == supports, "Invalid scaffold removal")
+            trace = read(run / "engine" / (key + ".json"))
             protocol.setdefault("before", []).extend(
                 [protocol["warmup"], [x, y, z], "air" if symbol == "." else imported["palette"][symbol]]
                 for y, layer in enumerate(imported["layers"]) for z, row in enumerate(layer)
@@ -240,6 +308,13 @@ def check(plans, out):
         x, _, z = fixture["origin"]
         region = f"dimensions/minecraft/overworld/region/r.{x // 512}.{z // 512}.mca"
         require("level.dat" in saved_files and region in saved_files, "Missing region evidence")
+        if name == "three":
+            width, _, depth = fixture["size"]
+            regions = {f"dimensions/minecraft/overworld/region/r.{a // 512}.{b // 512}.mca"
+                       for a in (x, x+width-1) for b in (z, z+depth-1)}
+            require(regions <= saved_files.keys() and
+                    all(re.fullmatch(r"[0-9a-f]{64}", h) for h in saved_files.values()),
+                    "Missing or malformed checkpoint digests")
         observed = read(out / stage / "vanilla" / (key + ".json"))
         require(observed["source"] == "vanilla" and not observed.get("unsupported")
                 and "order" in observed["levels"] and "order" in engine["levels"]
@@ -272,6 +347,17 @@ def check(plans, out):
                "event_count": len(observed["entries"]),
                "observed_sha256": digest(out / stage / "vanilla" / (key + ".json")),
                "engine": scores[0], "vanilla": scores[1]}
+        if name == "three":
+            actions = fixture["stimuli"]
+            warmup = 0 if begin else protocol["warmup"]
+            row["lever_uses"] = sum(s["action"] == "use" and s["tick"] > warmup for s in actions)
+            row["repeater_uses"] = row["uses"] - row["lever_uses"]
+            row["removals"] = sum(s["action"] == "destroy" for s in actions)
+            for event in observed["entries"]:
+                if event["kind"] == "set":
+                    pos = event["pos"]
+                    require(all(0 <= v < n for v, n in zip(pos, fixture["size"], strict=True))
+                            and (pos[1] or event["tick"] <= warmup), "Write outside allowed box")
         row["passed"] = (row["restored"] is not False and row["initial_matches"]
                          and row["final_matches"] and row["ordered_match"]
                          and all(s["matched"] == s["total"] for s in scores))
@@ -296,27 +382,47 @@ def archive(plans, out):
     keep = ("persistent chunks", "agent patched:", "Minecraft 26.3", "captured ", "entries by ", "Redlab flushed")
     with ZipFile(out / "reload.zip", "x", compression=ZIP_DEFLATED, compresslevel=9) as bundle:
         bundle.write(out / "summary.json", "summary.json")
+        hashes = {"summary.json": digest(out / "summary.json")}
         for name in evidence_files(plans):
             data = (out / name).read_bytes()
             if name.endswith(".log"):
                 data = ("\n".join(s for s in data.decode().splitlines()
                                   if any(marker in s for marker in keep)) + "\n").encode()
             bundle.writestr(name, data)
+            hashes[name] = sha256(data).hexdigest()
+        bundle.writestr("sha256.json", json.dumps(hashes, sort_keys=True, indent=2) + "\n")
 
 
 def replay(plans, out, saved):
     # Read only known paths and never overwrite generated fixtures.
     with ZipFile(saved) as bundle:
-        for name in evidence_files(plans):
-            require(bundle.getinfo(name).file_size <= 8 << 20, "Evidence file too large")
+        names = bundle.namelist()
+        require(len(set(names)) == len(names), "Duplicate archive members")
+        expected_files = {"summary.json", *evidence_files(plans)}
+        hashes = None
+        if "sha256.json" in names:
+            require(bundle.getinfo("sha256.json").file_size <= 65536, "Digest manifest too large")
+            hashes = json.loads(bundle.read("sha256.json"))
+            require(set(hashes) == expected_files, "Incomplete digest manifest")
+            expected_files.add("sha256.json")
+        require("three" not in CASES or hashes is not None, "Missing 3×3 digest manifest")
+        require(set(names) == expected_files, "Unexpected archive files")
+
+        def checked(name):
+            require(bundle.getinfo(name).file_size <= 16 << 20, "Evidence file too large")
             data = bundle.read(name)
+            require(hashes is None or sha256(data).hexdigest() == hashes[name], f"Hash mismatch {name}")
+            return data
+
+        for name in evidence_files(plans):
+            data = checked(name)
             target = out / name
             if target.exists():
                 require(data == target.read_bytes(), f"Archived input differs for {name}")
             else:
                 target.parent.mkdir(exist_ok=True)
                 target.write_bytes(data)
-        expected = json.loads(bundle.read("summary.json"))
+        expected = json.loads(checked("summary.json"))
     check(plans, out)
     require(read(out / "summary.json") == expected, "Archived summary differs")
 
@@ -329,7 +435,13 @@ def main():
     parser.add_argument("--paired", action="store_true", help="Test the 2×3 door alongside the extender")
     parser.add_argument("--candidate", type=Path, help="Promoted paired campaign build directory")
     parser.add_argument("--solid", type=Path, help="Single-protocol solid door directory")
+    parser.add_argument("--three", type=Path, help="3×3 directory with build.schem and interval-20/28 protocols")
     args = parser.parse_args()
+    if args.three:
+        require(not args.paired and not args.candidate and not args.solid, "Select one door")
+        CASES.pop("door-2x2")
+        CASES["three"] = 1
+        SOURCES["three"] = args.three.resolve()
     if args.solid:
         require(not args.paired and not args.candidate, "Select one door")
         CASES.pop("door-2x2")
