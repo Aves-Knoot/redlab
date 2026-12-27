@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode in ("pitch", "pitchcontrol"):
+        import pitch
+
+        yield from (pitch.cases if mode == "pitch" else pitch.controls)(lever)
+        return
     if mode == "echo":
         import cascade_search
 
@@ -300,6 +305,8 @@ def observe(mode):
         "trim",
         "edge",
         "coupled",
+        "pitch",
+        "pitchcontrol",
         "partial",
         "returning",
         "wool",
@@ -429,6 +436,10 @@ def analyze(root, mode):
         import glide
 
         grade = glide.grade
+    if mode == "pitch":
+        import pitch
+
+        grade = pitch.grade
     report = {}
     for f, frames in cases(mode):
         name = f["id"] + ".json"
@@ -474,7 +485,7 @@ def analyze(root, mode):
 
             report[f["name"]] = wool.compare(f, java, sim)
             continue
-        if mode == "returning":
+        if mode in ("returning", "pitchcontrol"):
             import returning
 
             report[f["name"]] = returning.compare(f, java, sim)
@@ -490,7 +501,7 @@ def analyze(root, mode):
         )
         row = grade(f, frames, java)
         require(row == grade(f, frames, sim), "score mismatch")
-        if mode == "perimeter":
+        if mode in ("perimeter", "pitch"):
             require(
                 not any(probe["walkable"])
                 and len(probe["walkable"]) == f["ticks"] + 1
@@ -577,6 +588,8 @@ def main():
             "shuttle",
             "perimeter",
             "pocket",
+            "pitch",
+            "pitchcontrol",
             "glide",
             "cascade",
             "twin",

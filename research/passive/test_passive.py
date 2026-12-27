@@ -1147,3 +1147,60 @@ class Passive(unittest.TestCase):
             f["stimuli"].pop()
             with self.assertRaisesRegex(ValueError, "lever drift"):
                 glide.grade(f, frames, tr)
+
+    def test_pitch_search(self):
+        import pitch_search as s
+        from itertools import product
+
+        report = v.c.read(v.HERE / "pitch_search.json")
+        self.assertEqual(report["first"], dict(opening=960, reset=32, matched=32))
+        expected = list(
+            product((s.p.SCULK, s.p.TUNED), (1,), range(4), (1, 2), (s.p.WOOL,), (0, 1))
+        )
+        self.assertEqual(report["hits"], [list(k) for k in expected])
+        jobs = [s.trial(k, cycles=3, hold=120) for k in expected]
+        for d, r in zip(jobs, s.batch(jobs), strict=True):
+            self.assertEqual(s.classify(d, r), "matched")
+        self.assertEqual(report["repeated"], dict(matched=32))
+
+    def test_pitch_java(self):
+        import pitch
+
+        report = v.c.read(v.HERE / "pitch.json")
+        self.assertEqual(len(report), 12)
+        for i in range(12):
+            f, frames, tr = self.load("pitch", i)
+            row = pitch.grade(f, frames, tr)
+            self.assertEqual(report[f["name"]], row)
+            self.assertEqual(f["size"], [6, 9, 1])
+            self.assertEqual({tuple(e["pos"]) for e in f["stimuli"]}, {pitch.K})
+            self.assertEqual(row["clear"], [8, 0] * 3)
+            self.assertEqual(row["uses"], 108 if i >= 8 else 48)
+            self.assertEqual(len(row["activations"]), 6)
+            self.assertFalse(any(tr["probe"]["walkable"]))
+            self.assertTrue(all(t in tr["probe"]["flips"] for t, _, _ in frames))
+            self.assertEqual(frames[0][2][1, 4, 0], v.STONE)
+            del frames[0][2][1, 4, 0]
+            with self.assertRaisesRegex(ValueError, "grid mismatch"):
+                pitch.grade(f, frames, tr)
+
+    def test_pitch_single_action_and_stray(self):
+        import returning
+
+        report = v.c.read(v.HERE / "pitchcontrol.json")
+        self.assertEqual(len(report), 12)
+        for i in range(12):
+            f, _, tr = self.load("pitchcontrol", i)
+            row = returning.grade(f, tr)
+            result = report[f["name"]]
+            self.assertTrue(result["events_equal"] and result["masks_equal"])
+            self.assertEqual(result["java"], row)
+            self.assertEqual(result["simulation"], row)
+            self.assertTrue(row["setup"] and not row["escaped"])
+            self.assertFalse(row["full_ticks"])
+            _, mode, idx, _ = f["name"].split("_")
+            expected = dict(click=(2, 6)[int(idx)], stray=4, shield=0)[mode]
+            start, end = row["endpoints"]
+            self.assertEqual(len(start["clear"]), expected)
+            self.assertTrue(end["closed_grid"])
+            self.assertFalse(any(tr["probe"]["walkable"]))

@@ -1,0 +1,910 @@
+{
+  "pitch_click_0_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 5,
+          "last_write": 8,
+          "peak": 2
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 1288,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 5,
+          "last_write": 8,
+          "peak": 2
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 1288,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_click_0_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 5,
+          "last_write": 8,
+          "peak": 2
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 1288,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 5,
+          "last_write": 8,
+          "peak": 2
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 130,
+          "peak": 2
+        }
+      ],
+      "escaped": false,
+      "events": 1288,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_click_1_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 9,
+          "last_write": 36,
+          "peak": 6
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 158,
+          "peak": 6
+        }
+      ],
+      "escaped": false,
+      "events": 12126,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 9,
+          "last_write": 36,
+          "peak": 6
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 158,
+          "peak": 6
+        }
+      ],
+      "escaped": false,
+      "events": 12126,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_click_1_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 9,
+          "last_write": 36,
+          "peak": 6
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 158,
+          "peak": 6
+        }
+      ],
+      "escaped": false,
+      "events": 12126,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 9,
+          "last_write": 36,
+          "peak": 6
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 158,
+          "peak": 6
+        }
+      ],
+      "escaped": false,
+      "events": 12126,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_shield_0_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_shield_0_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_shield_1_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_shield_1_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [],
+          "closed_grid": false,
+          "frame": 3,
+          "last_write": 1,
+          "peak": 0
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 121,
+          "peak": 0
+        }
+      ],
+      "escaped": false,
+      "events": 50,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_stray_0_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 49,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 169,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 49,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 169,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_stray_0_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 49,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 169,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 49,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 169,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_stray_1_0": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 29,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 149,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 29,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 149,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  },
+  "pitch_stray_1_1": {
+    "events_equal": true,
+    "idle": [
+      true,
+      true
+    ],
+    "java": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 29,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 149,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "masks_equal": true,
+    "simulation": {
+      "endpoints": [
+        {
+          "clear": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "closed_grid": false,
+          "frame": 7,
+          "last_write": 29,
+          "peak": 4
+        },
+        {
+          "clear": [],
+          "closed_grid": true,
+          "frame": 3,
+          "last_write": 149,
+          "peak": 4
+        }
+      ],
+      "escaped": false,
+      "events": 10888,
+      "full_ticks": [],
+      "setup": true
+    },
+    "walkable_ticks": []
+  }
+}

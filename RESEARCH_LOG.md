@@ -141,3 +141,7 @@ The [moving piston experiment](docs/GLIDE.md) removed one side piston and used t
 ## 2026-12-27 UTC · Two controls for the sliding piston layout
 
 [Observer feedback and a two-torch ceiling input](docs/CASCADE.md) reduced the sliding piston rig from five switches to three and then two, without vibration sensors. The two-switch rig passed 12 Java cycles. Replaying a timed signal at both levers closed it in 24 additional cycles. None of the 40 bounded searches reproduced the five tested opening segments with those same delays. Across all three experiments Java and Tickwright matched on 835,869 events. The rig measures 7×9×1 and lacks a single-action controller.
+
+## 2026-12-27 UTC · Two observer outputs from a single roof sensor
+
+The [54-cell trial](docs/PITCH.md) transfers pulses from the lower mechanism to four upper pistons through a sensor and two observers. Of 1,024 simulator layouts, 32 cleared eight cells and reset. Two layouts passed 36 partial Java cycles in total. The shorter cycle uses one lever 16 times. The stone at (1,4) stays in the passage and (3,6) stays empty. A single click cleared two or six cells depending on sensor type. An unrelated lever triggered four panels. The 24 fixtures matched the simulator over 768,068 ordered events. Recovering the upper double stroke and generating the lower timing from a single action remain open.
