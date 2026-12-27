@@ -34,6 +34,22 @@ def shared_jobs(omit_short=False):
         yield delays, (f, [(t, k, closed if k == 20 else opened) for t, k, _ in frames])
 
 
+def thin_jobs():
+    import thin
+
+    f, frames = next(v.cases("thin"))
+    for delays in product(range(1, 5), range(1, 5), range(9, 13), range(3, 6)):
+        floor, upper, delay, mid = delays
+        opened, closed = thin.grids(
+            v.build, v.lever, m.p.STONE, floor=floor, upper=upper, delay=delay, mid=mid
+        )
+        fixture = f | dict(blocks=sorted([*k, b] for k, b in opened.items()))
+        yield (
+            delays,
+            (fixture, [(t, k, closed if k == 20 else opened) for t, k, _ in frames]),
+        )
+
+
 def search(stop, source=jobs):
     matched = []
     failures = Counter()
@@ -55,10 +71,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
     layout = parser.add_mutually_exclusive_group()
+    layout.add_argument("--thin", action="store_true")
     layout.add_argument("--shared", action="store_true")
     layout.add_argument("--omit-short", action="store_true")
     args = parser.parse_args()
     source = shared_jobs if args.shared else jobs
+    if args.thin:
+        source = thin_jobs
     if args.omit_short:
         from functools import partial
 

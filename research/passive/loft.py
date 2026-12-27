@@ -2,6 +2,7 @@
 
 from itertools import product
 import coupled
+from hall_faces import enclosed_faces
 import perimeter as p
 from rig import RING, require
 from triplet import GLASS, dust
@@ -115,6 +116,8 @@ def grade(f, frames, tr, score):
         {tuple(b[:3]) for b in f["blocks"] if b[2] != Z and b[3] == panel} == SHELL,
         "hallway",
     )
+    for _, stage, target in frames:
+        enclosed_faces(target, panel, f["size"][2], stage == 24, left=1)
     linked = f["name"].startswith("loft3_")
     require(
         len({tuple(e["pos"]) for e in f["stimuli"]}) == (3 if linked else 4),

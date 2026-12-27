@@ -1,0 +1,148 @@
+{
+  "description": "Java 26.3 open snapshot. Place with block updates suppressed and preserve signal states.",
+  "layers": [
+    [
+      "...CCCCCCCCCCCCCCC....",
+      "GHHHHHH..........d....",
+      "...CCd................"
+    ],
+    [
+      "..dVVVVVVVVXNNNNNJ....",
+      "FBSbHbE..........Ud...",
+      "..dVNTd..............."
+    ],
+    [
+      "..ddd.................",
+      ".Idddcc...........Td..",
+      "..ddd.Td.............."
+    ],
+    [
+      ".d...d................",
+      "ad...dc............Td.",
+      ".d...d.Td............."
+    ],
+    [
+      ".d...d....CCCCCCCC....",
+      "ad...dcCCCC.........Td",
+      ".d...d..TdC..........."
+    ],
+    [
+      ".d...d....ONVNNNNNd..d",
+      "Gd...ddVVVL..........M",
+      ".d...d...NXd.........."
+    ],
+    [
+      "..ddd...CCCCCCCCCCGCdK",
+      "B.dddZGCCCCCCCCCCCCC..",
+      "..ddd....CCSCCCCCCCCC."
+    ],
+    [
+      "........OPNNNNNVNNAVN.",
+      "GdZZZGBVRSVVVVVPVVRXdD",
+      ".........QYdYYYAYYYYN."
+    ],
+    [
+      "......................",
+      "BYNNNWN...............",
+      "......................"
+    ]
+  ],
+  "name": "three_thin",
+  "origin": [
+    0,
+    100,
+    0
+  ],
+  "palette": {
+    "A": "comparator[facing=east,mode=subtract,powered=false]",
+    "B": "dropper[facing=north,triggered=false]",
+    "C": "glass",
+    "D": "lever[face=wall,facing=east,powered=false]",
+    "E": "observer[facing=down,powered=false]",
+    "F": "observer[facing=east,powered=false]",
+    "G": "observer[facing=up,powered=false]",
+    "H": "observer[facing=west,powered=false]",
+    "I": "obsidian",
+    "J": "redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "K": "redstone_wire[east=none,north=none,power=0,south=side,west=up]",
+    "L": "redstone_wire[east=none,north=side,power=0,south=none,west=side]",
+    "M": "redstone_wire[east=none,north=up,power=0,south=none,west=side]",
+    "N": "redstone_wire[east=side,north=none,power=0,south=none,west=side]",
+    "O": "redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "P": "redstone_wire[east=side,north=none,power=0,south=side,west=side]",
+    "Q": "redstone_wire[east=side,north=side,power=0,south=none,west=none]",
+    "R": "redstone_wire[east=side,north=side,power=0,south=none,west=side]",
+    "S": "redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "T": "redstone_wire[east=up,north=none,power=0,south=none,west=side]",
+    "U": "redstone_wire[east=up,north=side,power=0,south=none,west=none]",
+    "V": "repeater[delay=1,facing=east,locked=false,powered=false]",
+    "W": "repeater[delay=2,facing=east,locked=false,powered=false]",
+    "X": "repeater[delay=3,facing=east,locked=false,powered=false]",
+    "Y": "repeater[delay=4,facing=east,locked=false,powered=false]",
+    "Z": "sticky_piston[extended=false,facing=down]",
+    "a": "sticky_piston[extended=false,facing=east]",
+    "b": "sticky_piston[extended=false,facing=up]",
+    "c": "sticky_piston[extended=false,facing=west]",
+    "d": "stone"
+  },
+  "stimuli": [
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 1
+    },
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 97
+    },
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 217
+    },
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 313
+    },
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 433
+    },
+    {
+      "action": "use",
+      "pos": [
+        21,
+        7,
+        1
+      ],
+      "tick": 529
+    }
+  ],
+  "ticks": 648,
+  "transforms": [
+    "r0"
+  ]
+}

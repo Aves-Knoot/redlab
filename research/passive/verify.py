@@ -252,10 +252,16 @@ def cases(mode):
 
         yield from riser8.cases(build, lever, mode)
         return
-    if mode in ("release", "release24", "release_feed", "shared"):
+    if mode in ("release", "release24", "release_feed", "shared", "thin", "thin_core"):
         import release
 
-        if mode == "shared":
+        if mode in ("thin", "thin_core"):
+            import thin
+
+            yield from (thin.cropped if mode == "thin_core" else thin.cases)(
+                build, lever
+            )
+        elif mode == "shared":
             import shared
 
             yield from shared.cases(build, lever)
@@ -481,13 +487,16 @@ def observe(mode):
         ]:
             require(s.count(old) == 1, "loft monitor drift")
             s = s.replace(old, new)
-    if mode in ("release", "release24", "release_feed", "shared"):
-        depth = 3 if mode == "shared" else 8 if mode == "release" else 4
-        end = 6 if mode == "shared" else depth + 8
+    if mode in ("release", "release24", "release_feed", "shared", "thin", "thin_core"):
+        depth = {"thin_core": 1, "thin": 3, "shared": 3, "release": 8}.get(mode, 4)
+        start = -2 if mode == "thin_core" else 0
+        end = (
+            4 if mode == "thin_core" else 6 if mode in ("shared", "thin") else depth + 8
+        )
         for old, new in [
             (
                 "origin.offset(2,2,-3),origin.offset(4,4,3)",
-                f"origin.offset(2,3,0),origin.offset(4,5,{end})",
+                f"origin.offset(2,3,{start}),origin.offset(4,5,{end})",
             ),
             ("origin.offset(x,y,0)", f"origin.offset(x,y,{depth})"),
             ("row.add(0); row.add(mask);", f"row.add({depth}); row.add(mask);"),
@@ -654,7 +663,7 @@ def analyze(root, mode):
         import riser8
 
         grade = bind(riser8.grade, score=score)
-    if mode in ("release", "release24", "release_feed", "shared"):
+    if mode in ("release", "release24", "release_feed", "shared", "thin", "thin_core"):
         import release
 
         grade = bind(release.grade, score=score)
@@ -852,6 +861,8 @@ def analyze(root, mode):
             "release24",
             "release_feed",
             "shared",
+            "thin",
+            "thin_core",
         ):
             require(
                 probe["walkable"][0]
@@ -900,7 +911,8 @@ def restore(root, mode, path):
         # The release controller records about 11 MB per Java trace.
         trace_limit = (
             13_000_000
-            if mode in ("release", "release24", "release_feed", "shared")
+            if mode
+            in ("release", "release24", "release_feed", "shared", "thin", "thin_core")
             else limit
         )
         require(
@@ -954,6 +966,8 @@ def main():
             "release24",
             "release_feed",
             "shared",
+            "thin",
+            "thin_core",
             "shuttle",
             "crossfeed",
             "crossfeedsolid",

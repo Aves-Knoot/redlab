@@ -4,11 +4,13 @@ A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working go
 
 The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
 
+The [three-layer controller](docs/THIN.md) runs a full 3×3 with **one click to close and one to open**. The [22×9×3 export](discoveries/three-thin/README.md) passed 24 Java cycles. Extended hallway versions passed another 36, including repeater and disturbance tests. Its 594 cells remain well above both targets.
+
 The [overhead storage experiment](docs/LOFT.md) clears all nine panels in 6×9×1 with a stone or quartz hallway. The three-switch version needs 46 scripted clicks per cycle. A side observer detects the moving pistons, but the floor still needs its own input.
 
 The [side piston relay](docs/FERRY.md) moves seven panels from one click in 6×9×1 without vibration sensors. The related four-stone floor clears all nine in Java 26.3 with six scripted controls. One lever and its support extend the test box to 6×9×2.
 
-The [shared timer](docs/SHARED.md) cuts the single-lever door from 24×9×13 to **24×9×7**. The [new schematic](discoveries/three-shared/README.md) passed 36 cycles in Java 26.3, including repeater input through the original lever face. Its 1,512-cell box remains far above the size target.
+The [shared timer](docs/SHARED.md) cuts the single-lever door from 24×9×13 to **24×9×7**. The [seven-layer schematic](discoveries/three-shared/README.md) passed 36 cycles in Java 26.3, including repeater input through the original lever face. Its 1,512-cell box remains far above the size target.
 
 The [sensor-free 3×3 door](docs/RELEASE.md) opens and closes with a single lever. Its [downloadable build](discoveries/three-release/README.md) passed 36 Java cycles across direct, disturbance and repeater trials. The 24×9×13 controller and door remain well above the size target.
 

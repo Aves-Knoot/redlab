@@ -309,13 +309,19 @@ def remote(f, frames, lever):
 def grade(f, frames, tr, score):
     panel = p.QUARTZ if "quartz" in f["name"] else p.STONE
     feed = f["name"].endswith("_rep")
-    shared_board = f["name"].startswith("shared_")
+    thin = f["name"].startswith("thin_")
+    cropped = f["name"].startswith("thin_core_")
+    shared_board = thin or f["name"].startswith("shared_")
     if shared_board:
         import shared
 
         depth = shared.DEPTH
         shell = shared.SHELL
-        switch = [24 if feed else 23, 7, depth]
+        if cropped:
+            depth = 1
+            shell = {(x, y, z - 2) for x, y, z in shell if 2 <= z <= 4}
+        lever_x = 21 if thin else 23
+        switch = [lever_x + int(feed), 7, depth]
     else:
         small = f["size"][0] in (24, 25)
         depth = 4 if small else 8
@@ -345,7 +351,23 @@ def grade(f, frames, tr, score):
         ),
         "extra input",
     )
-    if shared_board:
+    if thin:
+        from hall_faces import enclosed_faces
+
+        for _, stage, target in frames:
+            enclosed_faces(target, panel, f["size"][2], stage == 20)
+        signals = {
+            (7, 7, 3): ([8, 12, 22], [22, 46, 68]),
+            (7, 5, 3): ([14, 16], []),
+            (3, 1, 2): ([22], [22]),
+            (3, 1, 4): ([], [44, 66]),
+            (6, 1, 3): ([40, 42], [40, 42, 62, 64, 84, 86]),
+            (18, 7, 2): ([4, 8], []),
+            (15, 7, 4): ([], [12, 34]),
+        }
+        if cropped:
+            signals = {(x, y, z - 2): phases for (x, y, z), phases in signals.items()}
+    elif shared_board:
         signals = {
             (7, 7, 3): ([10, 14, 28], [28, 52, 56, 62, 84]),
             (7, 5, 3): ([16, 18], []),
@@ -366,7 +388,7 @@ def grade(f, frames, tr, score):
             q: tuple([t + 2 for t in times] for times in phases)
             for q, phases in signals.items()
         }
-        signals[23, 7, depth] = ([2], [2])
+        signals[21 if thin else 23, 7, depth] = ([2], [2])
     require(all(g.get(q) == panel for _, _, g in frames for q in shell), "wall target")
     writes = {q: [] for q in signals}
     last = [0] * 6
@@ -376,6 +398,8 @@ def grade(f, frames, tr, score):
             continue
         q = tuple(e["pos"])
         require(q not in shell, "hallway write")
+        if thin and not (noise and q == NOISE):
+            require(abs(q[2] - depth) <= 1, "write outside three layers")
         tick = e["tick"]
         while tick > frames[i][0]:
             i += 1

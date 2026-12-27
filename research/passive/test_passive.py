@@ -135,6 +135,12 @@ class Passive(unittest.TestCase):
             ("shared", 0),
             ("shared", 4),
             ("shared", 11),
+            ("thin", 0),
+            ("thin", 4),
+            ("thin", 11),
+            ("thin_core", 0),
+            ("thin_core", 3),
+            ("thin_core", 7),
         ]:
             with self.subTest(mode=mode, index=index):
                 f, frames, tr = self.load(mode, index)
@@ -148,7 +154,9 @@ class Passive(unittest.TestCase):
                     [False, True] * 3,
                 )
                 # Corrupt a transient edge. All endpoint states still agree.
-                depth = 3 if mode == "shared" else 8 if mode == "release" else 4
+                depth = {"thin": 3, "thin_core": 1, "shared": 3, "release": 8}.get(
+                    mode, 4
+                )
                 pos = [10, 7, 6] if mode == "shared" else [7, 5, depth]
                 event = next(
                     e for e in tr["entries"] if e["kind"] == "set" and e["pos"] == pos
@@ -183,6 +191,70 @@ class Passive(unittest.TestCase):
         self.assertEqual(original, dict(status="matched", checked=6))
         self.assertEqual(simpler, original)
         self.assertEqual((early["status"], early["tick"]), ("mismatch", 216))
+
+    def test_hall_faces(self):
+        from hall_faces import enclosed_faces
+
+        for mode, expected in (("thin", (90, 84)), ("thin_core", (42, 36))):
+            f, frames = next(v.cases(mode))
+            depth = f["size"][2]
+            for (_, stage, grid), count in zip(frames[:2], expected, strict=True):
+                closed = stage == 20
+                self.assertEqual(enclosed_faces(grid, v.STONE, depth, closed), count)
+                for point in [(1, 4, 0), (3, 6, depth - 1), (3, 4, depth // 2)]:
+                    wrong = grid | {point: "minecraft:glass"}
+                    with self.assertRaisesRegex(ValueError, "exposed|obstructed"):
+                        enclosed_faces(wrong, v.STONE, depth, closed)
+                with self.assertRaisesRegex(ValueError, "opacity"):
+                    enclosed_faces(grid, "minecraft:glass", depth, closed)
+
+    def test_three_layer_controller(self):
+        import release_search as search
+        import thin
+        from export_sequencer import source
+
+        full, _ = next(v.cases("thin"))
+        core, targets = next(v.cases("thin_core"))
+        self.assertEqual(core["size"], [22, 9, 3])
+        self.assertEqual(len(core["blocks"]), 240)
+        self.assertEqual(len(full["blocks"]) - len(core["blocks"]), 48)
+        self.assertTrue(
+            all(
+                tuple(b[:3]) in thin.SHELL
+                for b in full["blocks"]
+                if b[2] not in (2, 3, 4)
+            )
+        )
+        layout = source(core)
+        export = v.HERE.parents[1] / "discoveries" / "three-thin" / "layers.json"
+        stored = json.loads(export.read_bytes())
+        for field in ("layers", "palette", "stimuli", "ticks"):
+            self.assertEqual(layout[field], stored[field])
+        # Confirm the two passing settings, then move each branch one tick early.
+        trials = {
+            (3, 4, 12, 3),
+            (3, 4, 12, 4),
+            (2, 4, 12, 3),
+            (3, 3, 12, 3),
+            (3, 4, 11, 3),
+            (3, 4, 12, 5),
+        }
+        jobs = {key: job for key, job in search.thin_jobs() if key in trials}
+        rows = search.batch(list(jobs.values()))
+        report = json.loads((v.HERE / "thin_search.json").read_bytes())
+        self.assertEqual(set(jobs), trials)
+        for key, row in zip(jobs, rows, strict=True):
+            if list(key) in report["matched"]:
+                self.assertEqual(row, dict(status="matched", checked=6))
+            else:
+                self.assertEqual(row["status"], "mismatch")
+        self.assertEqual(report["matched"], [[3, 4, 12, 3], [3, 4, 12, 4]])
+        # Run the compact door from the powered snapshot as a separate simulator control.
+        closed = core | dict(blocks=sorted([*k, b] for k, b in targets[0][2].items()))
+        swapped = [(t, k, targets[int(k == 20)][2]) for t, k, g in targets]
+        self.assertEqual(
+            search.batch([(closed, swapped)]), [dict(status="matched", checked=6)]
+        )
 
     def test_roof_inputs(self):
         import crown

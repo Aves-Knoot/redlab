@@ -7,7 +7,13 @@ import verify as v
 from export_sequencer import export_fixture
 
 
-def export(out, shared=False):
+def export(out, shared=False, thin=False):
+    if thin:
+        f, _ = next(v.cases("thin_core"))
+        v.require(f["name"] == "thin_core_stone_0_direct", "thin export fixture")
+        out.mkdir(exist_ok=True, parents=True)
+        export_fixture(out, f, "three_thin", opened=True)
+        return
     mode = "shared" if shared else "release24"
     f, _ = next(v.cases(mode))
     v.require(
@@ -21,6 +27,8 @@ def export(out, shared=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--shared", action="store_true")
+    layout = parser.add_mutually_exclusive_group()
+    layout.add_argument("--shared", action="store_true")
+    layout.add_argument("--thin", action="store_true")
     args = parser.parse_args()
-    export(args.out, args.shared)
+    export(args.out, args.shared, args.thin)
