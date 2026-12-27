@@ -44,3 +44,25 @@ REDLAB_BIN="$PWD/target/release/redlab" python3 -B -m unittest discover -s recor
 ```
 
 The converter accepts only this flat-file subset, verifies the source hashes and regenerates both JSON files per design. The optional executable test reads the six bundled exports, generates six fresh copies in temporary storage and compares every block coordinate and exact property set. The import tests cover file fidelity. They leave in-game behavior to the independent simulation and server runs.
+
+## Negative controls and independent trace checks
+
+Run the same record tests above for the [seven deliberate faults](../records/redstonepedia/negatives/cases.json). The [test harness](../records/redstonepedia/test_audit.py) first checks the unmodified [26.3 capture](../records/redstonepedia/negatives/pilot56.json.gz) by hash and verdict. This is the actual three-cycle pilot for e78k at offset zero, byte-identical after decompression to the corresponding final capture. Each test changes a fresh copy in memory. The injected faults test the checker. They do not describe failures observed in Minecraft.
+
+| Mutation | Required outcome |
+|---|---|
+| Add stone on the front or rear approach | `blocked_sightline` |
+| Keep the lever's supporting piston in the world but omit it from the counted cells | `uncounted_support` |
+| Delete the input notification at the support or one block beyond it | `skipped_support_update` |
+| Report a collision at the end of opening despite an air aperture | `open_collision` |
+| Pass at offset zero and obstruct the open aperture at every other location | One pass and 31 `open_aperture_blocked` failures. A partial run retains one failure with 30 untested |
+
+To audit a fresh set of captures, point the [checker](../records/redstonepedia/audit.py) at the directory containing `ctrl56_00@r0.json` through `ctrl63_31@r0.json`.
+
+```sh
+python3 -B records/redstonepedia/audit.py path/to/run/vanilla
+```
+
+The command checks names and origins against the 32 offsets for each design. It exits with 0 for a complete pass, 1 for a detected fault, or 2 for incomplete coverage without an observed fault. A copied trace carrying the wrong offset identity counts as untested. A demonstrated failure still counts if other positions are missing.
+
+All 64 unrotated captures passed these limited checks. The replay requires air along the nine axial lines three blocks in front and behind at initialization and after each half-cycle. It checks the nine panel states when closed, air and the server's collision probe when open, and notifications after all six lever changes. A neighbor event at the support and one directly beyond it provides evidence for both broadcasts without proving causality. These checks do not score the surrounding frame, visibility from oblique angles, moving phases, timing, exact reset, survival placement or full seamlessness.
