@@ -853,3 +853,73 @@ class Passive(unittest.TestCase):
                             )
                         )
                     last = t
+
+    def test_shuttle_java(self):
+        report = v.c.read(v.HERE / "shuttle.json")
+        for i in range(4):
+            f, frames, tr = self.load("shuttle", i)
+            self.assertEqual(f["size"], [7, 7, 1])
+            self.assertEqual(len(f["blocks"]), 46)
+            self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 5)
+            self.assertEqual(len({e["tick"] for e in f["stimuli"]}), 84)
+            self.assertEqual(v.score(f, frames, tr), report[f["name"]])
+            last = 0
+            for t, stage, target in frames:
+                opened = stage == 15
+                writes = [
+                    e
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and last < e["tick"] <= t
+                ]
+                self.assertEqual(len(target), 39 if opened else 46)
+                self.assertEqual(
+                    [
+                        e["tick"] - last
+                        for e in writes
+                        if "sensor_phase=active" in e["state"]
+                    ],
+                    [7, 36, 77, 106] if opened else [4],
+                )
+                self.assertEqual(
+                    max(e["tick"] for e in writes) - last, 126 if opened else 24
+                )
+                end = max(e["tick"] for e in writes if e["pos"] != [6, 0, 0])
+                self.assertEqual(end - last, 111 if opened else 14)
+                self.assertIn(t, tr["probe"]["flips"])
+                if opened:
+                    self.assertTrue(
+                        all(tr["probe"]["walkable"][k] for k in range(end, t + 1))
+                    )
+                last = t
+
+    def test_shuttle_controls(self):
+        import shuttle_search as s
+
+        report = v.c.read(v.HERE / "shuttle_search.json")
+        self.assertEqual(
+            s.batch([s.replay(extra=n) for n in (0, 24)]), report["controls"]
+        )
+        self.assertEqual(len(list(s.cuts())), 46)
+        self.assertFalse(report["cuts"]["matched"])
+        self.assertEqual(len(list(s.vary())), 219)
+        self.assertEqual(len(report["timing"]["matched"]), 101)
+        no_sensor = s.replay()
+        for g in no_sensor["states"]:
+            for e in g:
+                if e[:2] == [6, 0]:
+                    e[2] = v.STONE
+        row = s.batch([no_sensor])[0]
+        self.assertEqual(row["status"], "mismatch")
+        self.assertEqual(row["stage"], no_sensor["checkpoints"][0])
+
+    def test_shuttle_linked(self):
+        import shuttle_search as s
+
+        report = v.c.read(v.HERE / "shuttle_search.json")["routes"]
+        op, cl = report["BE_open"]["clicks"], report["BE_close"]["clicks"]
+        self.assertEqual((op, cl), ([34, 92, 97], [22]))
+        trials = [s.linked(order, op, cl, n) for order in ("BE", "EB") for n in (0, 24)]
+        self.assertEqual(s.batch(trials), report["replays"])
+        self.assertTrue(all(row["checked"] == 6 for row in report["replays"]))
+        with self.assertRaisesRegex(ValueError, "coincident"):
+            s.linked("BE", [33, 92, 97], cl)

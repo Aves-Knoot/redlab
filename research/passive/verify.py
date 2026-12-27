@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "shuttle":
+        import shuttle
+
+        yield from shuttle.cases(build, lever)
+        return
     if mode in ("corner", "cornerfast"):
         import corner
 
@@ -518,6 +523,7 @@ def main():
             "paired",
             "corner",
             "cornerfast",
+            "shuttle",
             "handoff",
             "six",
             "trim",

@@ -125,3 +125,7 @@ A [synchronized search](docs/TANDEM.md) lets H and K switch together with opposi
 ## 2026-12-27 UTC · Two-cart pressure plate
 
 The [gold plate experiment](docs/PLATE.md) establishes automatic stepped output from one action, followed by a second action for reset. Java produced strength 1 after seven ticks and strength 2 after seventeen in 56 five-cycle trials. The other 48 controls exposed timing, alignment and feedback failures. Tickwright could reproduce the operation after substituting seated carts for the curved-rail placement sequence. Direct setup was unsupported in 96 fixtures and disagreed in four others. The core needs 3×4×2 clearance including the carts. Reloads and integration into a single layer remain open.
+
+## 2026-12-27 UTC · Opposing floor pistons
+
+The [7×7×1 rig](docs/SHUTTLE.md) moves three floor stones sideways with ordinary pistons. An obsidian stop keeps the lower lever in place. The [Java trials](evidence/exchange-shuttle.zip) cleared all nine cells and returned to the initial grid in 12 cycles with 75,720 matching events. None of the 46 same-lever pair deletions passed simulation. Two ceiling controls can share timing in simulation. Physical routing, external vibration rejection and one-action operation remain open. The rig requires five levers.
