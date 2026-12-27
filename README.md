@@ -2,6 +2,8 @@
 
 A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [working goal](REDSTONE_GOAL.md) includes [research updates](GOAL_UPDATES.md) alongside the [original brief](originals/REDSTONE_GOAL.md). [Architecture](ARCHITECTURE.md) describes the milestone gates.
 
+The **primary target** is a smaller fully seamless 3×3 piston door. The [benchmark register](docs/RECORDS.md) tracks two separate comparisons. We are searching for volume 55 or less without auxiliary entities and 54 or less with entities allowed. Both thresholds are provisional.
+
 The [one-lever 3×3 prototype](docs/PLAIN_AUDIT.md) completed 384 cycles on Java 26.3. Its 7×9×4 box and exposed adhesive backing leave the compact, seamless challenge open. Read [how the search narrows candidates](docs/THREE_GENERATOR.md#which-selection-method-finds-a-working-timing).
 
 The [downward double piston extender](docs/EXTENDERS.md) returned its payload in 384 Minecraft cycles. The [solid 2×2 comparison](docs/SOLID.md) matched a published 24-volume design and measured the cost of a permanent floor.

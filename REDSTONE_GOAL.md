@@ -1,5 +1,16 @@
 # Working goal for this chat
 
+## Primary objective · 2026-12-27
+
+Following the user's clarification, pursue a **size world record for a fully seamless 3×3 piston door in vanilla Java Edition**. A qualifying improvement in either of two categories meets the competitive objective. Track them separately.
+
+- **Entityless.** Aim for at most 55 blocks of bounding volume against the historical 56. Retain the original strict ban on auxiliary operating entities and document any differences from community restrictions.
+- **Entities allowed.** Aim for at most 54 against the [listed 55](https://redstonesquid.com/builds/9241). Track the type, count, placement, motion, persistence and version requirements of every entity. A smaller entityless design can also qualify here if it meets all the rules.
+
+These are provisional search cutoffs. Recheck the [category evidence](docs/RECORDS.md), exact rules and current leaders before comparison. Count the operating envelope and report input, supports, moving parts and required clearances explicitly. Record both the project and category measurements when they differ. A tie, an unwired layout or a reproduced benchmark does not establish a new record.
+
+Prioritize compact 3×3 mechanics, routing and vanilla verification when allocating search time. Keep other tasks as test cases for the reusable engine and secondary research. This priority supersedes the suggested initial split in section 6. Section 7's entity restriction applies to the entityless track. Preserve the other requirements and milestone gates, including independent verification. No record submission or announcement is authorized.
+
 Read [GOAL_UPDATES.md](GOAL_UPDATES.md) as part of this objective on every continuation. It contains the current research priorities, experiments and verification gates. The user authorized the prior-art agent (workstream E) to amend that part of the goal based on research. Keep a dated record with sources, rationale and concrete tests. Integrate its changes into the main worktree as they arrive. The four technical workstreams below retain their responsibilities. The research agent may refine how to pursue these 25 sections while retaining the full mission and all acceptance criteria.
 
 A sixth agent named Sol uses GPT-6.2-Sol to review progress periodically during active work. Route chat questions addressed to Sol to that reviewer without interrupting technical workers. Sol has no editing role.
