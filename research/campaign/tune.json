@@ -1,0 +1,92 @@
+{
+  "batches": 599,
+  "config": {
+    "batch": 128,
+    "evaluations": 80000,
+    "memory_mib": 256,
+    "promotions": 2,
+    "seconds": 1800,
+    "seed": 20261227,
+    "strategy": "guided",
+    "verify_every": 0,
+    "weights": {
+      "rp56": 1,
+      "rp63": 1
+    },
+    "workers": 1
+  },
+  "cpu_seconds": 134.87,
+  "identity": "58d8e10bbb4a82d77b9a3cad66d2263da14afaaf4dd64b52586ed61ca50ab67c",
+  "last_target": "rp63",
+  "peak_mib": 29,
+  "promotions": {},
+  "reason": "exhausted",
+  "seconds": 157.94160014999943,
+  "started": 1798349570,
+  "targets": {
+    "rp56": {
+      "attempts": 0,
+      "bonus": 1.0,
+      "cursor": 49063,
+      "duplicates": 0,
+      "front": {
+        "3dc7ae2690131908ecdfd64b020b3930f72faefb885686bd3c5d5521b31089a9": [
+          63,
+          41,
+          36,
+          19,
+          2
+        ]
+      },
+      "new": 1,
+      "novelty": 14,
+      "origin": "import derivative",
+      "per_second": 573.95,
+      "record_status": "unconfirmed",
+      "seconds": 40.80669327997748,
+      "skipped": 25642,
+      "statuses": {
+        "frame": 543,
+        "invalid": 14352,
+        "outside": 1,
+        "reset": 10,
+        "screened": 44,
+        "setup": 8471
+      },
+      "unique": 23421
+    },
+    "rp63": {
+      "attempts": 0,
+      "bonus": 1.0,
+      "cursor": 109908,
+      "duplicates": 9,
+      "front": {
+        "6218d4828ccaed7294a7f0d912c965685251f19ed29aac21fb1afd2e836ac1d3": [
+          72,
+          49,
+          15,
+          15,
+          0
+        ]
+      },
+      "new": 1,
+      "novelty": 29,
+      "origin": "import derivative",
+      "per_second": 516.33,
+      "record_status": "unconfirmed",
+      "seconds": 102.90756174299167,
+      "skipped": 56765,
+      "statuses": {
+        "frame": 891,
+        "invalid": 20080,
+        "reset": 1,
+        "screened": 244,
+        "setup": 31918
+      },
+      "unique": 53134
+    }
+  },
+  "unique": 76555,
+  "verified_at": 0,
+  "version": 1
+}

@@ -4,6 +4,7 @@ mod build;
 mod comparison;
 pub use comparison::run as compare;
 mod mechanics;
+pub mod worker;
 use crate::{MC, write_json};
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};

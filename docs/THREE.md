@@ -149,3 +149,21 @@ python3 -B -m unittest discover -s research/three -p test_recover.py
 python3 -B research/three/recover.py .runs/restore63
 cmp research/three/recovery.json .runs/restore63/recovery.json
 ```
+
+## Independent Java replay
+
+The follow-up [Minecraft 26.3 experiment](../scripts/check_recovery.py) ran each alternative at all 32 original offsets. Every **edited** layout matched its own simulator prediction for block writes, complete event order, piston power and reset across three cycles per position. Each preserved the original's piston power history and 15/15 stable timing. The intermediate events differ from the original. Matching power masks alone cannot establish trace equivalence.
+
+| East repeater delays by increasing x | Offset checks | Ordered events per backend |
+|---|---:|---:|
+| [1 and 4](../evidence/recovery/delay-1.zip) | 32/32 | 620,733 |
+| [2 and 3](../evidence/recovery/delay-2.zip) | 32/32 | 620,733 |
+| [3 and 2](../evidence/recovery/delay-3.zip) | 32/32 | 620,925 |
+
+[Summary](../evidence/recovery/summary.json) · [Original control and protocol](CONTROLS.md). Offline restoration reproduced all 96 comparisons. These are imported variants in one orientation with initialized extended pistons. Placement and reload remain open.
+
+```sh
+cargo build --release --locked -j 1 --bin redlab --example control_trace
+python3 scripts/check_recovery.py .runs/recovery-audit --replay evidence/recovery
+python3 scripts/check_recovery.py .runs/recovery-live
+```

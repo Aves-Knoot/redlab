@@ -1,0 +1,12 @@
+{
+  "weights": {"rp56": 1, "rp63": 1},
+  "strategy": "guided",
+  "workers": 1,
+  "batch": 128,
+  "seed": 20261227,
+  "evaluations": 80000,
+  "seconds": 1800,
+  "memory_mib": 256,
+  "verify_every": 0,
+  "promotions": 2
+}

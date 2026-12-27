@@ -1,0 +1,18 @@
+{
+  "weights": {
+    "2x2": 20,
+    "2x3": 40,
+    "rp56": 15,
+    "rp63": 15,
+    "2x4": 10
+  },
+  "strategy": "random",
+  "workers": 2,
+  "batch": 64,
+  "seed": 20261227,
+  "evaluations": 16000,
+  "seconds": 900,
+  "memory_mib": 3072,
+  "verify_every": 0,
+  "promotions": 1
+}

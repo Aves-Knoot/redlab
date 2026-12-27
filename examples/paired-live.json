@@ -1,0 +1,12 @@
+{
+  "weights": {"2x3": 1},
+  "strategy": "guided",
+  "workers": 1,
+  "batch": 64,
+  "seed": 20261227,
+  "evaluations": 256,
+  "seconds": 1800,
+  "memory_mib": 3072,
+  "verify_every": 128,
+  "promotions": 1
+}

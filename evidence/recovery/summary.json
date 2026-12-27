@@ -1,0 +1,35 @@
+[
+  {
+    "cases": 32,
+    "delays": [
+      1,
+      4
+    ],
+    "events": 620733,
+    "passed": 32,
+    "same_power_as_original": 32,
+    "status": "java_raw_match"
+  },
+  {
+    "cases": 32,
+    "delays": [
+      2,
+      3
+    ],
+    "events": 620733,
+    "passed": 32,
+    "same_power_as_original": 32,
+    "status": "java_raw_match"
+  },
+  {
+    "cases": 32,
+    "delays": [
+      3,
+      2
+    ],
+    "events": 620925,
+    "passed": 32,
+    "same_power_as_original": 32,
+    "status": "java_raw_match"
+  }
+]

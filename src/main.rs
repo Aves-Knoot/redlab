@@ -26,6 +26,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Cmd {
+    /// Persistent evaluator used by scripts/campaign.py
+    BatchWorker,
     /// Compare how search policies compose working three-block columns
     PairedComparison { out: PathBuf },
     /// Derive, wire, construct and screen two-column doors
@@ -85,6 +87,7 @@ fn simulate(t: &Trial) -> Result<Trace> {
 }
 fn main() -> Result<()> {
     match Cli::parse().cmd {
+        Cmd::BatchWorker => synthesis::worker::serve()?,
         Cmd::PairedComparison { out } => synthesis::compare(&out)?,
         Cmd::Synthesize { config, out } => synthesis::run(&config, &out)?,
         Cmd::LogicStudy { out } => logic::run(&out)?,

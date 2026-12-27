@@ -1,0 +1,116 @@
+{
+  "duplicates": 13755,
+  "frontiers": {
+    "2x2": {
+      "b150534937e743e9752e9eb47a5cb6b0bb636e7abdc77038111915537909d021": [
+        24,
+        18,
+        1,
+        3,
+        0
+      ]
+    },
+    "2x3": {
+      "2738081db21b0b7e8bde6ae8d7d6d7c01e56183a3e0ed766ec722a4aba99e6b4": [
+        30,
+        22,
+        1,
+        3,
+        0
+      ]
+    },
+    "2x4": {
+      "9e7097817c2b7fd2d8fc242b2c1104cfb3f4adb977225c01e974fd8e56ccb21a": [
+        36,
+        26,
+        1,
+        3,
+        0
+      ]
+    },
+    "rp56": {
+      "3dc7ae2690131908ecdfd64b020b3930f72faefb885686bd3c5d5521b31089a9": [
+        63,
+        41,
+        36,
+        19,
+        2
+      ]
+    },
+    "rp63": {
+      "6218d4828ccaed7294a7f0d912c965685251f19ed29aac21fb1afd2e836ac1d3": [
+        72,
+        49,
+        15,
+        15,
+        0
+      ]
+    }
+  },
+  "sources": [
+    {
+      "config": {
+        "batch": 64,
+        "evaluations": 16000,
+        "memory_mib": 3072,
+        "promotions": 1,
+        "seconds": 900,
+        "seed": 20261227,
+        "strategy": "guided",
+        "verify_every": 0,
+        "weights": {
+          "2x2": 20,
+          "2x3": 40,
+          "2x4": 10,
+          "rp56": 15,
+          "rp63": 15
+        },
+        "workers": 2
+      },
+      "identity": "eb846f52920b7abfed3af3eab4678c7a7dc0598f8770c097a99df8a0b443fe02",
+      "unique": 16000
+    },
+    {
+      "config": {
+        "batch": 64,
+        "evaluations": 16000,
+        "memory_mib": 3072,
+        "promotions": 1,
+        "seconds": 900,
+        "seed": 20261227,
+        "strategy": "random",
+        "verify_every": 0,
+        "weights": {
+          "2x2": 20,
+          "2x3": 40,
+          "2x4": 10,
+          "rp56": 15,
+          "rp63": 15
+        },
+        "workers": 2
+      },
+      "identity": "090d09b212c820a739a18c5cc978d98bbfa073c652e5ef66f53c7155e2d312cd",
+      "unique": 16000
+    },
+    {
+      "config": {
+        "batch": 128,
+        "evaluations": 80000,
+        "memory_mib": 256,
+        "promotions": 2,
+        "seconds": 1800,
+        "seed": 20261227,
+        "strategy": "guided",
+        "verify_every": 0,
+        "weights": {
+          "rp56": 1,
+          "rp63": 1
+        },
+        "workers": 1
+      },
+      "identity": "58d8e10bbb4a82d77b9a3cad66d2263da14afaaf4dd64b52586ed61ca50ab67c",
+      "unique": 76555
+    }
+  ],
+  "unique": 94800
+}

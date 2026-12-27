@@ -60,15 +60,22 @@ def driver(tmp):
     return agent, os.pathsep.join([str(tmp), cp])
 
 
+SOURCES = {}
+
+
+def source(name):
+    return SOURCES.get(name, ROOT / "discoveries" / name)
+
+
 def protocols(name):
-    if name == "paired-2x3":
+    if name in ("paired-2x3","candidate"):
         return ("interval-8.json", "interval-12.json")
     return ("protocol.json",)
 
 
 def simulations(tmp, binary):
     for name, index in CASES.items():
-        src = ROOT / "discoveries" / name
+        src = source(name)
         # Include the chunk edge in the door trial without relocating an existing trace.
         for extra in (0, 4):
             names = protocols(name)
@@ -85,13 +92,17 @@ def simulations(tmp, binary):
             key = f"{protocol['name']}_{index}@r0"
             result = next(r for r in read(run / "results.json") if r["fixture"] == key)
             score = result["engine"]
-            require(score["matched"] == score["total"] > 0, f"Simulation failed for {key}")
+            require(score["first_failure"] is None and score["matched"] == score["total"] > 0, f"Simulation failed for {key}")
             fixture = read(run / "fixtures" / (key + ".json"))
             allowed = {"format", "id", "name", "transform", "ticks", "levels", "origin",
                        "size", "margin", "blocks", "stimuli"}
             require(fixture.keys() <= allowed and fixture["transform"] == "r0", "Unsupported fixture")
-            require(all(s["action"] in ("place", "use") for s in fixture["stimuli"]),
-                    "Only ordinary placement and clicks allowed")
+            cleanup = [s for s in fixture["stimuli"] if s["action"] not in ("place", "use")]
+            supports = {(x, 0, z) for x in range(fixture["size"][0])
+                        for z in range(fixture["size"][2])} if protocol.get("scaffold") else set()
+            require(len(cleanup) == len(supports) and
+                    all(s["action"] == "destroy" and s["tick"] <= protocol["warmup"] for s in cleanup)
+                    and {tuple(s["pos"]) for s in cleanup} == supports, "Invalid scaffold removal")
             trace = read(run / "engine" / (key + ".json"))
             imported = json.loads(subprocess.check_output(
                 [binary, "import", src / "build.schem"], cwd=ROOT))["fixture"]
@@ -99,6 +110,12 @@ def simulations(tmp, binary):
                 [protocol["warmup"], [x, y, z], "air" if symbol == "." else imported["palette"][symbol]]
                 for y, layer in enumerate(imported["layers"]) for z, row in enumerate(layer)
                 for x, symbol in enumerate(row))
+            if supports:
+                for group in ("before", "on", "off"):
+                    for _, pos, _ in protocol[group]:
+                        pos[1] += 1
+                protocol["before"].extend([protocol["warmup"], list(pos), "air"]
+                                          for pos in sorted(supports))
             yield name, extra, fixture, protocol, trace
 
 
@@ -202,7 +219,7 @@ def checks_for(protocol, begin, end):
 
 def check(plans, out):
     summary = {"game": "26.3", "server_sha256": vanilla.DIGEST, "driver_source_sha256": DRIVER,
-               "designs": {name: {f: digest(ROOT / "discoveries" / name / f)
+               "designs": {name: {f: digest(source(name) / f)
                                    for f in ("build.schem", *protocols(name))} for name in CASES},
                "captures": [], "passed": False}
     previous = {}
@@ -310,7 +327,13 @@ def main():
     parser.add_argument("--binary", type=Path, default=ROOT / "target/release/redlab")
     parser.add_argument("--replay", type=Path, help="Check a reload.zip offline against fresh simulations")
     parser.add_argument("--paired", action="store_true", help="Test the 2×3 door alongside the extender")
+    parser.add_argument("--candidate", type=Path, help="Promoted paired campaign build directory")
     args = parser.parse_args()
+    if args.candidate:
+        require(not args.paired, "Select one door")
+        CASES.pop("door-2x2")
+        CASES["candidate"] = 1
+        SOURCES["candidate"] = args.candidate.resolve()
     if args.paired:
         CASES.pop("door-2x2")
         CASES["paired-2x3"] = 1

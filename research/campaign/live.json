@@ -1,0 +1,65 @@
+{
+  "batches": 4,
+  "config": {
+    "batch": 64,
+    "evaluations": 256,
+    "memory_mib": 3072,
+    "promotions": 1,
+    "seconds": 1800,
+    "seed": 20261227,
+    "strategy": "guided",
+    "verify_every": 128,
+    "weights": {
+      "2x3": 1
+    },
+    "workers": 1
+  },
+  "cpu_seconds": 5.13,
+  "identity": "1747c680d279640f66d58f219f489ec32ec956da54e32097a833469a1ed4150f",
+  "last_target": "2x3",
+  "peak_mib": 52,
+  "promotions": {
+    "2738081db21b0b7e8bde6ae8d7d6d7c01e56183a3e0ed766ec722a4aba99e6b4": {
+      "cases": 32,
+      "events": 934336,
+      "passed": 32,
+      "status": "java_matrix_match"
+    }
+  },
+  "reason": "budget",
+  "seconds": 81.00926537499981,
+  "started": 1798349666,
+  "targets": {
+    "2x3": {
+      "attempts": 1,
+      "bonus": 1.0,
+      "cursor": 256,
+      "duplicates": 0,
+      "front": {
+        "2738081db21b0b7e8bde6ae8d7d6d7c01e56183a3e0ed766ec722a4aba99e6b4": [
+          30,
+          22,
+          1,
+          3,
+          0
+        ]
+      },
+      "new": 1,
+      "novelty": 7,
+      "origin": "generated",
+      "per_second": 831.69,
+      "record_status": "unconfirmed",
+      "seconds": 0.3078085189954436,
+      "skipped": 0,
+      "statuses": {
+        "invalid": 41,
+        "screened": 8,
+        "structural": 207
+      },
+      "unique": 256
+    }
+  },
+  "unique": 256,
+  "verified_at": 256,
+  "version": 1
+}

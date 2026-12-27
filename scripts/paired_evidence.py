@@ -29,7 +29,7 @@ def position(x, y, transform):
             "r270": (0, y, 5-x)}[transform.removeprefix("m")]
 
 
-def audit(trace, transform, interval, height):
+def audit(trace, transform, interval, height, air_build=False):
     """Measure the start of the final uninterrupted hold at every half-cycle."""
     grid = {tuple(b[:3]): b[3] for b in trace["initial"]}
     changes = iter(e for e in trace["entries"] if e["kind"] == "set")
@@ -50,7 +50,7 @@ def audit(trace, transform, interval, height):
             change = next(changes, None)
         if tick == 44:
             baseline = grid.copy()
-            require(len(baseline) == OCCUPIED[height] and not baseline.keys() & closed.keys(), "Bad initial state")
+            require(len(baseline) == (22 if air_build else OCCUPIED[height]) and not baseline.keys() & closed.keys(), "Bad initial state")
         if tick <= 44:
             continue
         half, offset = divmod(tick - 45, interval)
@@ -71,11 +71,15 @@ def audit(trace, transform, interval, height):
     return latencies
 
 
-def check(interval, height):
+def check(interval, height, air_build=False):
+    require(not air_build or height == 3, "Use --air only for height three")
+    prefix = "air" if air_build else "paired"
     build = ROOT / "discoveries" / f"paired-2x{height}"
+    if air_build:
+        build = build / "air"
     close, opening = Counter(), Counter()
     events = checks = 0
-    with ZipFile(ROOT / "evidence" / f"paired-2x{height}-{interval}.zip") as bundle:
+    with ZipFile(ROOT / "evidence" / f"{prefix}-2x{height}-{interval}.zip") as bundle:
         for name, digest in json.loads(bundle.read("sha256.json")).items():
             require(sha256(bundle.read(name)).hexdigest() == digest, f"Hash mismatch for {name}")
         require(bundle.read("build.schem") == (build / "build.schem").read_bytes(), "Different build")
@@ -97,8 +101,8 @@ def check(interval, height):
             require(sorted(real["initial"]) == sorted(sim["initial"])
                     and real["entries"] == sim["entries"], name)
             require(row["engine"] == row["vanilla"]
-                    and row["vanilla"]["matched"] == row["vanilla"]["total"] == CHECKS[height], name)
-            c, o = audit(real, transform, interval, height)
+                    and row["vanilla"]["matched"] == row["vanilla"]["total"] == (1074 if air_build else CHECKS[height]), name)
+            c, o = audit(real, transform, interval, height, air_build)
             close.update(c)
             opening.update(o)
             events += len(real["entries"])
@@ -112,5 +116,6 @@ def check(interval, height):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--height", type=int, default=3, choices=tuple(PANELS))
-    height = parser.parse_args().height
-    print(json.dumps([check(i, height) for i in (8, 12)], indent=2))
+    parser.add_argument("--air", action="store_true", help="Check the 22-block free-air door")
+    args = parser.parse_args()
+    print(json.dumps([check(i, args.height, args.air) for i in (8, 12)], indent=2))
