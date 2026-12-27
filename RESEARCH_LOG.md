@@ -23,3 +23,9 @@ A second experiment placed the five active components onto the existing foundati
 The primary simulator passed all checked-in conformance tests. Explicitly running Nucleation's skipped tests reproduced a tick-5 slime discrepancy. Treat its results on similar mechanisms cautiously. See [comparison and rerun steps](docs/SIMULATORS.md).
 
 **Next experiments.** Validate reloads and changes in cadence on more than one circuit. Confirm the exact community category before comparing dimensions. Test whether the wiring heuristic generalizes to mechanically generated two- and three-piston layouts, including neighboring floor blocks. The current door search fixes the piston topology. The solver probes establish endpoint storage feasibility under restricted assumptions only. They do not synthesize 3×3 motion or wiring. No continuous record-hunting process is running.
+
+## 2026-12-27 UTC · Comparison, persistence and generation
+
+The [published benchmark replay](docs/DOOR_COMPARISON.md) confirmed the 30-volume door meets the same timing samples as the original 40-volume control. Both exercised 100-tick holds. The [20-block variant](discoveries/door-2x2/scaffold/README.md) ran with the supports removed, under a shorter protocol. The placed stepped-dust probe still disagreed with the requested initial wire shape, and the delayed three-piston layout needs an additional placement support. Keep pasted and placed evidence separate.
+
+The [restart experiment](docs/RELOAD.md) restored the original extender and 30-volume door in both settled phases. The [logic study](docs/LOGIC.md) passed all four targets under 16 transforms and positions per build. The [mechanical column model](docs/THREE.md) produced 652 abstract cycles, none qualified as a wired 3×3 discovery. The [research amendments](GOAL_UPDATES.md) prioritize the paired-door test and two external 3×3 controls. Imported controls stay separate from generated candidates.

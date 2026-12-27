@@ -3,7 +3,7 @@
 | Component | Revision | Integration and terms |
 |---|---|---|
 | [Tickwright](https://github.com/httptim/tickwright/tree/5ad71da4b5449da3605185c91049beb7459fe28a) | 5ad71da4b5449da3605185c91049beb7459fe28a | Rust engine, trace, materials and schematic libraries plus Java capture harness. MIT option, [notice](licenses/Tickwright-MIT.txt). |
-| [Nucleation](https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d) | 0454f251749661b679aa2c515d502dea580cdd4d | Schem-at piston switch imported unchanged, [MIT notice](fixtures/nucleation/LICENSE) and [provenance](fixtures/nucleation/README.md). |
+| [Nucleation](https://github.com/Schem-at/Nucleation/tree/0454f251749661b679aa2c515d502dea580cdd4d) | 0454f251749661b679aa2c515d502dea580cdd4d | Schem-at piston switch and 2×2 door imported unchanged, [MIT notice](fixtures/nucleation/LICENSE) and [provenance](fixtures/nucleation/README.md). |
 | [Minecraft Java server](https://www.minecraft.net/en-us/download/server) | 26.3 | Proprietary, subject to [Minecraft terms](https://www.minecraft.net/en-us/eula). Downloaded locally for GameTest only. Never commit, bundle or publish the jar or extracted libraries. |
 | [Temurin](https://adoptium.net/) | 25.0.5.1+2 | Local test JDK, separate installation. |
 
