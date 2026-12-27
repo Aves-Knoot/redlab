@@ -23,7 +23,13 @@ def inspect(path):
             prefix, match, filename = name.rpartition("vanilla/")
             if not match or not filename.endswith(".json"):
                 continue
-            fixture = json.loads(z.read(prefix + "fixtures/" + filename))
+            if path.name == "controls.zip":
+                # Raw 3×3 controls have no fixture in their deduplicated
+                # archive. Count the lever as part of the operating box.
+                size = {"ctrl56": [7, 9, 1], "ctrl63": [8, 9, 1]}[filename.split("_")[0]]
+                fixture = {"size": size, "id": filename.removesuffix(".json")}
+            else:
+                fixture = json.loads(z.read(prefix + "fixtures/" + filename))
             protocol = prefix + "protocol.json"
             p = json.loads(z.read(protocol)) if protocol in z.namelist() else {}
             trace = json.loads(z.read(name))
