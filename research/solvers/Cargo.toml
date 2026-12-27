@@ -1,0 +1,11 @@
+[package]
+name = "door-solver-probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+varisat = "=0.2.2"
+z3 = "=0.25.2"
