@@ -156,7 +156,7 @@ def power(state):
     return int(state.split("power=")[1].split(",")[0].rstrip("]"))
 
 
-def score(f, trace, mode, rotation, hold, shaped=False):
+def score(f, trace, mode, rotation, hold, shaped=False, *, centered=(), seat_tick=26):
     require(trace["mc_version"] == "26.3" and trace["fixture"] == f["id"] and
             trace["ticks"] == f["ticks"] and trace["origin"] == f["origin"] and
             trace["levels"] == f["levels"] and sorted(trace["initial"]) == sorted(f["blocks"]),
@@ -176,9 +176,9 @@ def score(f, trace, mode, rotation, hold, shaped=False):
     carts = [s for s in f["stimuli"] if s.get("item") == "minecart"]
     count = len(carts)
     expected = []
-    for click in carts:
+    for index, click in enumerate(carts):
         x, _, z = click["pos"]
-        cx, _, cz = p(1, y, 1)
+        cx, _, cz = p(1, y, 0 if index in centered else 1)
         delta = 0 if mode == "straight" else 0.25
         expected.append([x+0.5+delta*(cx-x), y, z+0.5+delta*(cz-z)])
     rows = trace.get("entities", [])
@@ -194,7 +194,7 @@ def score(f, trace, mode, rotation, hold, shaped=False):
                   and all(row["type"] == "minecraft:minecart" for row in rows))
     grounded = [xyz+[0, 0, 0] for xyz in expected]
     raised = [[x, h+1, z, 0, 0, 0] for x, h, z in expected]
-    seated = positions.get(26, []) == grounded and positions.get(FIRST-1, []) == raised
+    seated = positions.get(seat_tick, []) == grounded and positions.get(FIRST-1, []) == raised
     cart_down = [positions.get(t, []) == grounded for t in down]
     cart_reset = [positions.get(t, []) == raised for t in rest]
     grid = {tuple(b[:3]): b[3] for b in trace["initial"]}
@@ -348,18 +348,18 @@ def evidence():
             yield folder+"/"+name
 
 
-def pack(run, path):
+def pack(run, path, members=evidence):
     hashes = {}
     with ZipFile(path, "x", compression=ZIP_DEFLATED, compresslevel=6) as z:
-        for name in evidence():
+        for name in members():
             data = (run/name).read_bytes()
             hashes[name] = sha256(data).hexdigest()
             z.writestr(name, data)
         z.writestr("sha256.json", json.dumps(hashes, sort_keys=True, indent=2)+"\n")
 
 
-def restore(run, archive, rerun):
-    names = set(evidence())
+def restore(run, archive, rerun, members=evidence):
+    names = set(members())
     with ZipFile(archive) as z:
         hashes = json.loads(z.read("sha256.json"))
         require(set(z.namelist()) == names | {"sha256.json"} and len(z.namelist()) == len(names)+1
