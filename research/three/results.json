@@ -1,0 +1,580 @@
+{
+  "config": {
+    "boxes": [
+      [
+        5,
+        11,
+        1
+      ],
+      [
+        6,
+        9,
+        1
+      ],
+      [
+        4,
+        13,
+        1
+      ],
+      [
+        5,
+        10,
+        1
+      ],
+      [
+        5,
+        5,
+        2
+      ],
+      [
+        7,
+        7,
+        1
+      ]
+    ],
+    "double_stage_masks": [
+      1,
+      2,
+      4
+    ],
+    "max_states_per_layout": 4096,
+    "max_strokes": 12,
+    "replays": 4,
+    "rows": [
+      "SSS",
+      "SLS",
+      "SHS",
+      "LSL",
+      "HSH",
+      "LLL",
+      "HHH"
+    ],
+    "single_stage_masks": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  "grammar": "vertical-sticky-trains-v1",
+  "lane_search": {
+    "counts": {
+      "all_stone_cycles": 0,
+      "capped": 0,
+      "cycles": 652,
+      "exhausted_within_bound": 7580,
+      "layouts": 8232,
+      "states_stored": 701732,
+      "stone_frame_cycles": 12
+    },
+    "fewest_pistons": {
+      "aperture_y": 2,
+      "initial_rows": [
+        ".^.",
+        "SLS",
+        "...",
+        "...",
+        "...",
+        "SHS",
+        "SHS",
+        ".v.",
+        ".v."
+      ],
+      "occupied_open": 12,
+      "pistons": 3,
+      "replayed_cycles": 4,
+      "steps": [
+        {
+          "base_xy": [
+            1,
+            0
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            ".U.",
+            ".*.",
+            "SLS",
+            "...",
+            "...",
+            "SHS",
+            "SHS",
+            ".v.",
+            ".v."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            8
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            ".U.",
+            ".*.",
+            "SLS",
+            "...",
+            "SHS",
+            "SHS",
+            ".v.",
+            ".*.",
+            ".D."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            6
+          ],
+          "closed": true,
+          "extend": true,
+          "rows": [
+            ".U.",
+            ".*.",
+            "SLS",
+            "SHS",
+            "SHS",
+            ".*.",
+            ".D.",
+            ".*.",
+            ".D."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            0
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            ".^.",
+            "SLS",
+            "...",
+            "SHS",
+            "SHS",
+            ".*.",
+            ".D.",
+            ".*.",
+            ".D."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            6
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            ".^.",
+            "SLS",
+            "...",
+            "...",
+            "SHS",
+            "SHS",
+            ".v.",
+            ".*.",
+            ".D."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            8
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            ".^.",
+            "SLS",
+            "...",
+            "...",
+            "SHS",
+            "SHS",
+            "...",
+            ".v.",
+            ".v."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            7
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            ".^.",
+            "SLS",
+            "...",
+            "...",
+            "SHS",
+            "SHS",
+            ".*.",
+            ".D.",
+            ".v."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            7
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            ".^.",
+            "SLS",
+            "...",
+            "...",
+            "...",
+            "SHS",
+            "SHS",
+            ".v.",
+            ".v."
+          ]
+        }
+      ],
+      "sticky_at_open_frame": 2,
+      "sticky_payload": 3,
+      "strokes": 8
+    },
+    "least_exposed_glue": {
+      "aperture_y": 2,
+      "initial_rows": [
+        "^^^",
+        "SSS",
+        "...",
+        "...",
+        "...",
+        "SSS",
+        "LLL",
+        "v..",
+        "v.."
+      ],
+      "occupied_open": 14,
+      "pistons": 5,
+      "replayed_cycles": 4,
+      "steps": [
+        {
+          "base_xy": [
+            0,
+            0
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            "U^^",
+            "*SS",
+            "S..",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "v.."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            0
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            "UU^",
+            "**S",
+            "SS.",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "v.."
+          ]
+        },
+        {
+          "base_xy": [
+            2,
+            0
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            "UUU",
+            "***",
+            "SSS",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "v.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            8
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            "UUU",
+            "***",
+            "SSS",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            6
+          ],
+          "closed": true,
+          "extend": true,
+          "rows": [
+            "UUU",
+            "***",
+            "SSS",
+            "SSS",
+            "LLL",
+            "*..",
+            "D..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            0
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^UU",
+            "S**",
+            ".SS",
+            "SSS",
+            "LLL",
+            "*..",
+            "D..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            1,
+            0
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^^U",
+            "SS*",
+            "..S",
+            "SSS",
+            "LLL",
+            "*..",
+            "D..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            2,
+            0
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^^^",
+            "SSS",
+            "...",
+            "SSS",
+            "LLL",
+            "*..",
+            "D..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            6
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^^^",
+            "SSS",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "*..",
+            "D.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            8
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^^^",
+            "SSS",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "...",
+            "v..",
+            "v.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            7
+          ],
+          "closed": false,
+          "extend": true,
+          "rows": [
+            "^^^",
+            "SSS",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "*..",
+            "D..",
+            "v.."
+          ]
+        },
+        {
+          "base_xy": [
+            0,
+            7
+          ],
+          "closed": false,
+          "extend": false,
+          "rows": [
+            "^^^",
+            "SSS",
+            "...",
+            "...",
+            "...",
+            "SSS",
+            "LLL",
+            "v..",
+            "v.."
+          ]
+        }
+      ],
+      "sticky_at_open_frame": 0,
+      "sticky_payload": 3,
+      "strokes": 12
+    }
+  },
+  "targets": [
+    {
+      "box": [
+        5,
+        11,
+        1
+      ],
+      "lane_origin": [
+        1,
+        1,
+        0
+      ],
+      "outside_lane_cells": 28,
+      "room_for_both_side_walls": true,
+      "status": "see_lane_search",
+      "volume": 55
+    },
+    {
+      "box": [
+        6,
+        9,
+        1
+      ],
+      "lane_origin": [
+        1,
+        0,
+        0
+      ],
+      "outside_lane_cells": 27,
+      "room_for_both_side_walls": true,
+      "status": "see_lane_search",
+      "volume": 54
+    },
+    {
+      "box": [
+        4,
+        13,
+        1
+      ],
+      "lane_origin": [
+        0,
+        2,
+        0
+      ],
+      "outside_lane_cells": 25,
+      "room_for_both_side_walls": false,
+      "status": "see_lane_search",
+      "volume": 52
+    },
+    {
+      "box": [
+        5,
+        10,
+        1
+      ],
+      "lane_origin": [
+        1,
+        0,
+        0
+      ],
+      "outside_lane_cells": 23,
+      "room_for_both_side_walls": true,
+      "status": "see_lane_search",
+      "volume": 50
+    },
+    {
+      "box": [
+        5,
+        5,
+        2
+      ],
+      "status": "no_vertical_lane",
+      "volume": 50
+    },
+    {
+      "box": [
+        7,
+        7,
+        1
+      ],
+      "status": "no_vertical_lane",
+      "volume": 49
+    }
+  ],
+  "verification": "abstract_only_unverified"
+}
