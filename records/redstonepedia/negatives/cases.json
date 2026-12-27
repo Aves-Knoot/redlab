@@ -1,0 +1,9 @@
+[
+  {"name":"blocked_front", "add_at_rest":[2, 3, -3, "minecraft:stone"], "expect":"blocked_sightline"},
+  {"name":"blocked_back", "add_at_rest":[4, 5, 2, "minecraft:stone"], "expect":"blocked_sightline"},
+  {"name":"omitted_lever_support", "omit_from_count":[3, 7, 0], "expect":"uncounted_support"},
+  {"name":"missing_support_notification", "drop_neighbors":[1, 3, 7, 0], "expect":"skipped_support_update"},
+  {"name":"missing_attached_broadcast", "drop_neighbors":[1, 3, 6, 0], "expect":"skipped_support_update"},
+  {"name":"collision_despite_air", "collision_at_open":true, "expect":"open_collision"},
+  {"name":"offset_dependent", "offset_index":1, "obstruct_after_open":[3, 4, 0], "expect":"open_aperture_blocked"}
+]
