@@ -1,0 +1,6 @@
+LICENSE -text
+*/source.txt -text
+*.json text eol=lf
+*.schem binary
+*.litematic binary
+*.nbt binary
