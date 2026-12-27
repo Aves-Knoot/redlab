@@ -185,6 +185,21 @@ def cases(mode):
 
         yield from crossfeed.cases(build, lever, mode)
         return
+    if mode in ("outline", "burst"):
+        import outline
+
+        yield from outline.cases(build, lever, mode)
+        return
+    if mode == "riser":
+        import riser
+
+        yield from riser.cases(build, lever)
+        return
+    if mode == "valve":
+        import valve
+
+        yield from valve.cases(build, lever)
+        return
     if mode == "shuttle":
         import shuttle
 
@@ -329,15 +344,20 @@ def observe(mode):
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(1,3,-3),origin.offset(3,5,3)",
         )
-    if mode in ("corner", "cornerfast", "glide", "cascade", "twin", "echo"):
+    if mode in ("corner", "cornerfast", "glide", "cascade", "twin", "echo", "riser"):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
             "origin.offset(2,3,-3),origin.offset(4,5,3)",
         )
+    if mode in ("outline", "burst"):
+        s = s.replace(
+            "origin.offset(2,2,-3),origin.offset(4,4,3)",
+            "origin.offset(4,4,-3),origin.offset(6,6,3)",
+        )
     return s
 
 
-def score(f, frames, tr, *, floor_offset=None):
+def score(f, frames, tr, *, floor_offset=None, x_offset=0):
     require(
         "unsupported" not in tr
         and tr["fixture"] == f["id"]
@@ -353,9 +373,9 @@ def score(f, frames, tr, *, floor_offset=None):
     opening = opposed.HOLE if split else PANEL
     rim = {(x - 1, y + 1) for x, y in RING} if split else RING
     rise = int(f["size"] == [7, 8, 1]) if floor_offset is None else floor_offset
-    if rise:
-        opening = {(x, y + rise) for x, y in PANEL}
-        rim = {(x, y + rise) for x, y in RING}
+    if rise or x_offset:
+        opening = {(x + x_offset, y + rise) for x, y in PANEL}
+        rim = {(x + x_offset, y + rise) for x, y in RING}
     late = []
     it = iter(frames)
     frame = next(it)
@@ -404,7 +424,7 @@ def score(f, frames, tr, *, floor_offset=None):
             writes += 1
             if e["state"].startswith("minecraft:lever["):
                 clicks.append((tick, list(p)))
-            if p == (4, rise, 0) and "powered=true" in e["state"]:
+            if p == (4 + x_offset, rise, 0) and "powered=true" in e["state"]:
                 observer.append(tick)
             if e["state"] == AIR:
                 grid.pop(p, None)
@@ -430,7 +450,7 @@ def score(f, frames, tr, *, floor_offset=None):
 
 def analyze(root, mode):
     grade = through_tests().score if mode == "through" else score
-    if mode in ("crossfeed", "crossfeedsolid", "floorcopy", "roofcopy"):
+    if mode in ("crossfeed", "crossfeedsolid", "floorcopy", "roofcopy", "valve"):
         grade = bind(score, floor_offset=0)
     if mode == "perimeter":
         import perimeter
@@ -444,6 +464,14 @@ def analyze(root, mode):
         import glide
 
         grade = glide.grade
+    if mode in ("outline", "burst"):
+        import outline
+
+        grade = bind(outline.grade, score=score)
+    if mode == "riser":
+        import riser
+
+        grade = bind(riser.grade, score=score)
     if mode == "pitch":
         import pitch
 
@@ -598,6 +626,10 @@ def main():
             "crossfeedsolid",
             "floorcopy",
             "roofcopy",
+            "valve",
+            "riser",
+            "outline",
+            "burst",
             "perimeter",
             "pocket",
             "pitch",

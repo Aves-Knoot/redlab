@@ -59,7 +59,7 @@ impl Request {
 type Action = Vec<(Point, char)>;
 type Path = Vec<(Action, u32)>;
 
-fn fingerprint(w: &Level, width: usize) -> [u32; 63] {
+fn fingerprint(w: &Level, width: usize) -> [u32; 90] {
     std::array::from_fn(|i| w.get(pos([(i % width) as i32, (i / width) as i32])).0)
 }
 fn stable(w: &Level) -> bool {
@@ -169,7 +169,10 @@ pub(super) fn find(
             && r.controls.len() <= 10
             && r.short.len() <= 8
             && r.short.iter().all(|n| *n > 0 && *n < t.delay)
-            && matches!(t.bounds, Some([7, 7] | [7, 8] | [6, 9] | [9, 6] | [7, 9])),
+            && matches!(
+                t.bounds,
+                Some([7, 7] | [7, 8] | [6, 9] | [9, 6] | [7, 9] | [9, 10])
+            ),
         "bad route bounds"
     );
     ensure!(

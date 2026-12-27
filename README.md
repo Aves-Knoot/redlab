@@ -6,6 +6,8 @@ The **primary target** is a smaller fully seamless 3×3 piston door. The [benchm
 
 The [one-click perimeter circuit](docs/PERIMETER.md) clears eight panels, fills the twelve frame positions and resets from a second click in Java. It uses no vibration sensors. The center stone still blocks the opening. A [separate sliding piston with observer feedback](docs/GLIDE.md) clears the ninth stone. The [two-switch version](docs/CASCADE.md) uses torches to filter short pulses and needs 40 scripted clicks per cycle. It passed 12 Java cycles at 7×9×1. Eight ways to copy the same closing signal to both switches passed another 24 cycles. Opening still needs independent signals in the tested layouts.
 
+The [single-layer delay line](docs/VALVE.md) carries a floor signal to the ceiling and a sensor controls the left floor pistons. In a 9×10×1 test box the two remaining levers take 15 clicks to open and seven to close. Three pulses on the right are identical in both directions. The four related experiments passed 96 cycles in Java. Generating the remaining timing from one action is still open.
+
 The [combined ceiling and floor mechanism](docs/CROSSFEED.md) clears all nine cells. Three levers can follow the same sequence with delays of two and ten game ticks, reversing order to close. The fourth lever needs separate timing. The 7×8×1 rig still relies on scripted clicks. All three layouts and the timing experiments passed 84 Java cycles in total.
 
 The [7×7×1 test rig](docs/SHUTTLE.md) fits the entire mechanism and all five test levers in 49 cells. It cleared the passage and reset in 12 Java cycles. Its 18 opening clicks and 10 closing clicks disqualify it under the [single-input rule](docs/THREE_RECORDS.md).

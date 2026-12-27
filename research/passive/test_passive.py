@@ -14,6 +14,63 @@ class Passive(unittest.TestCase):
             t = json.loads(z.read(f"vanilla/{f['id']}.json"))
         return f, frames, t
 
+    def test_floor_sensor(self):
+        f, frames, tr = self.load("valve")
+        row = v.score(f, frames, tr, floor_offset=0)
+        self.assertEqual(
+            row, json.loads((v.HERE / "valve.json").read_bytes())[f["name"]]
+        )
+        self.assertEqual(row["uses"], 72)
+        self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 3)
+        hits = [
+            e["tick"]
+            for e in tr["entries"]
+            if e["kind"] == "set"
+            and e["pos"] == [0, 1, 0]
+            and "phase=active" in e["state"]
+        ]
+        self.assertEqual(hits[:5], [6, 53, 116, 159, 223])
+
+    def test_delay_line(self):
+        import riser
+        import outline
+
+        for mode, layout in (
+            ("riser", riser),
+            ("outline", outline),
+            ("burst", outline),
+        ):
+            with self.subTest(mode=mode):
+                f, frames, tr = self.load(mode, 7)
+                row = layout.grade(f, frames, tr, v.score)
+                self.assertEqual(
+                    row, json.loads((v.HERE / f"{mode}.json").read_bytes())[f["name"]]
+                )
+                self.assertEqual((row["uses"], len(row["ceiling"])), (66, 18))
+                # Invert an intermediate write. The next write restores the
+                # expected state before any endpoint can detect the fault.
+                event = next(
+                    e
+                    for e in tr["entries"]
+                    if e["kind"] == "set" and tuple(e["pos"]) == layout.LAST
+                )
+                event["state"] = event["state"].replace("powered=false", "powered=true")
+                with self.assertRaisesRegex(ValueError, "ceiling signal"):
+                    layout.grade(f, frames, tr, v.score)
+
+    def test_one_layer_timing(self):
+        import outline
+        import outline_search as search
+
+        op, cl = outline.pulse(175)
+        self.assertEqual(op[outline.F][:6], cl[outline.F])
+        self.assertTrue(all(t % 2 == 1 for ts in op.values() for t in ts))
+        good, early = search.batch([search.rig(op, cl), search.rig(dropper=True)])
+        self.assertEqual(good.get("checked"), 6)
+        self.assertEqual(good["status"], "matched")
+        self.assertEqual(early["status"], "mismatch")
+        self.assertEqual(early["diff"][0], [[4, 4], v.STONE, v.AIR])
+
     def test_routes(self):
         d, r = routes.solve()
         saved = json.loads((routes.HERE / "routes.json").read_bytes())
