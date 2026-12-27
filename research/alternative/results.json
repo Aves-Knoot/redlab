@@ -1,0 +1,1524 @@
+{
+  "patterns": [
+    "FFFFF",
+    "FFFFP",
+    "FFFPF",
+    "FFFPP",
+    "FFFPR",
+    "FFPFF",
+    "FFPFP",
+    "FFPFR",
+    "FFPPF",
+    "FFPPP",
+    "FFPPR",
+    "FFPRF",
+    "FFPRP",
+    "FFPRR",
+    "FFPRS",
+    "FPFFF",
+    "FPFFP",
+    "FPFFR",
+    "FPFPF",
+    "FPFPP",
+    "FPFPR",
+    "FPFRF",
+    "FPFRP",
+    "FPFRR",
+    "FPFRS",
+    "FPPFF",
+    "FPPFP",
+    "FPPFR",
+    "FPPPF",
+    "FPPPP",
+    "FPPPR",
+    "FPPRF",
+    "FPPRP",
+    "FPPRR",
+    "FPPRS",
+    "FPRFF",
+    "FPRFP",
+    "FPRFR",
+    "FPRFS",
+    "FPRPF",
+    "FPRPP",
+    "FPRPR",
+    "FPRPS",
+    "FPRRF",
+    "FPRRP",
+    "FPRRR",
+    "FPRRS",
+    "FPRSF",
+    "FPRSP",
+    "FPRSR",
+    "FPRSS",
+    "FPRSB"
+  ],
+  "mechanical": [
+    "FPRFS",
+    "FPRSB"
+  ],
+  "turns": [
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 0,
+        "reverse": true
+      },
+      "status": "matched",
+      "events": 6923,
+      "checks": 24,
+      "uses": 92
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 0,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 1,
+        "reverse": true
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 1,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 2,
+        "reverse": true
+      },
+      "status": "setup"
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 2,
+        "reverse": false
+      },
+      "status": "setup"
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 3,
+        "reverse": true
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "turn": 3,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 0,
+        "reverse": true
+      },
+      "status": "matched",
+      "events": 5869,
+      "checks": 24,
+      "uses": 70
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 0,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 1,
+        "reverse": true
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 1,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 2,
+        "reverse": true
+      },
+      "status": "setup"
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 2,
+        "reverse": false
+      },
+      "status": "setup"
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 3,
+        "reverse": true
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "turn": 3,
+        "reverse": false
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "omissions": [
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": []
+      },
+      "status": "matched",
+      "events": 6923,
+      "checks": 24,
+      "uses": 92
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            2,
+            7
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            2,
+            6
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            2,
+            8
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "status": "matched",
+      "events": 6811,
+      "checks": 24,
+      "uses": 88
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "status": "matched",
+      "events": 6815,
+      "checks": 24,
+      "uses": 88
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": []
+      },
+      "status": "matched",
+      "events": 5869,
+      "checks": 24,
+      "uses": 70
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            2,
+            7
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            2,
+            6
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            2,
+            8
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "status": "matched",
+      "events": 5757,
+      "checks": 24,
+      "uses": 66
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "status": "matched",
+      "events": 5761,
+      "checks": 24,
+      "uses": 66
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRSB",
+        "omit": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "status": "mismatch",
+      "stages": [
+        14,
+        15
+      ]
+    }
+  ],
+  "matrix": [
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 4,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 4,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "mismatch",
+      "stages": [
+        16,
+        17,
+        40,
+        41,
+        64,
+        65
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 6,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 6,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 8,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          0,
+          100,
+          0
+        ],
+        "delay": 8,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 4,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 4,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "mismatch",
+      "stages": [
+        16,
+        17,
+        40,
+        41,
+        64,
+        65
+      ]
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 6,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 6,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 8,
+        "pulse": 1,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    },
+    {
+      "config": {
+        "key": "FPRFS",
+        "omit": [
+          [
+            5,
+            3
+          ]
+        ],
+        "origin": [
+          15,
+          100,
+          -1
+        ],
+        "delay": 8,
+        "pulse": 2,
+        "cycles": 3
+      },
+      "status": "matched",
+      "events": 20433,
+      "checks": 72,
+      "uses": 264
+    }
+  ]
+}
