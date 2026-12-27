@@ -1,0 +1,928 @@
+[
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 0,
+    "result": {
+      "best": [
+        1,
+        8,
+        11,
+        12,
+        16,
+        17,
+        19,
+        21,
+        23,
+        24
+      ],
+      "closest": 3,
+      "depth": 56,
+      "dropped": 18666,
+      "escapes": 86,
+      "evaluations": 70126,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 0,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        23,
+        25,
+        31,
+        35,
+        37,
+        38,
+        40,
+        44,
+        47
+      ],
+      "closest": 6,
+      "depth": 56,
+      "dropped": 24161,
+      "escapes": 392,
+      "evaluations": 74847,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 1,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 1,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        22,
+        24,
+        28,
+        29,
+        31
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 25537,
+      "escapes": 388,
+      "evaluations": 76867,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 2,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 2,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        22,
+        24,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 24861,
+      "escapes": 301,
+      "evaluations": 75119,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 3,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 3,
+    "result": {
+      "best": [
+        1,
+        11,
+        16,
+        19
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 21105,
+      "escapes": 356,
+      "evaluations": 73961,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 4,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 4,
+    "result": {
+      "best": [
+        1,
+        6,
+        11,
+        14
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 20638,
+      "escapes": 433,
+      "evaluations": 73738,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 5,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 5,
+    "result": {
+      "best": [
+        1,
+        11,
+        17,
+        20,
+        22,
+        26,
+        32,
+        33,
+        34,
+        35,
+        38,
+        41
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 22374,
+      "escapes": 314,
+      "evaluations": 75553,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "F",
+    "lag": 6,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "F",
+    "lag": 6,
+    "result": {
+      "best": [
+        1,
+        11,
+        17,
+        22,
+        26,
+        29
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 26438,
+      "escapes": 497,
+      "evaluations": 77506,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 0,
+    "result": {
+      "best": [],
+      "closest": null,
+      "depth": 1,
+      "dropped": 0,
+      "escapes": 1,
+      "evaluations": 2,
+      "peak": 1,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 0,
+    "result": {
+      "best": [
+        1,
+        11,
+        16,
+        19
+      ],
+      "closest": 9,
+      "depth": 56,
+      "dropped": 26292,
+      "escapes": 390,
+      "evaluations": 76887,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 1,
+    "result": {
+      "best": [
+        1,
+        9,
+        12,
+        14,
+        23,
+        26,
+        28,
+        30
+      ],
+      "closest": 2,
+      "depth": 56,
+      "dropped": 26642,
+      "escapes": 132,
+      "evaluations": 75892,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 1,
+    "result": {
+      "best": [
+        1,
+        11,
+        20,
+        24,
+        27,
+        30,
+        37,
+        39,
+        41,
+        43
+      ],
+      "closest": 8,
+      "depth": 56,
+      "dropped": 26159,
+      "escapes": 974,
+      "evaluations": 76203,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 2,
+    "result": {
+      "best": [
+        1,
+        10,
+        12,
+        16,
+        20,
+        23,
+        32,
+        33,
+        34,
+        35
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 27056,
+      "escapes": 447,
+      "evaluations": 75724,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 2,
+    "result": {
+      "best": [
+        1,
+        11,
+        16,
+        19
+      ],
+      "closest": 9,
+      "depth": 56,
+      "dropped": 26694,
+      "escapes": 1995,
+      "evaluations": 77219,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 3,
+    "result": {
+      "best": [
+        1,
+        11,
+        13,
+        17,
+        28,
+        34,
+        38,
+        41,
+        44,
+        45,
+        46,
+        47
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 29697,
+      "escapes": 116,
+      "evaluations": 77330,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 3,
+    "result": {
+      "best": [
+        1,
+        11,
+        22,
+        23,
+        27,
+        35,
+        40,
+        44
+      ],
+      "closest": 9,
+      "depth": 56,
+      "dropped": 28706,
+      "escapes": 1346,
+      "evaluations": 77456,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 4,
+    "result": {
+      "best": [
+        1,
+        3
+      ],
+      "closest": 9,
+      "depth": 56,
+      "dropped": 28815,
+      "escapes": 160,
+      "evaluations": 76944,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 4,
+    "result": {
+      "best": [
+        1,
+        12,
+        15,
+        16,
+        19,
+        20,
+        22,
+        31,
+        34,
+        38
+      ],
+      "closest": 11,
+      "depth": 56,
+      "dropped": 25640,
+      "escapes": 1317,
+      "evaluations": 75131,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 5,
+    "result": {
+      "best": [
+        1,
+        13,
+        15,
+        17,
+        22,
+        28,
+        35,
+        37
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 31385,
+      "escapes": 288,
+      "evaluations": 77829,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 5,
+    "result": {
+      "best": [
+        1,
+        4
+      ],
+      "closest": 12,
+      "depth": 56,
+      "dropped": 26329,
+      "escapes": 2065,
+      "evaluations": 76063,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "H",
+    "lag": 6,
+    "result": {
+      "best": [
+        1
+      ],
+      "closest": 19,
+      "depth": 56,
+      "dropped": 32542,
+      "escapes": 358,
+      "evaluations": 77499,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "H",
+    "lag": 6,
+    "result": {
+      "best": [
+        1,
+        13,
+        15,
+        17,
+        18,
+        30,
+        32,
+        34,
+        39,
+        40
+      ],
+      "closest": 12,
+      "depth": 56,
+      "dropped": 27771,
+      "escapes": 1751,
+      "evaluations": 75660,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 0,
+    "result": {
+      "best": [
+        1,
+        8,
+        11,
+        12,
+        16,
+        17,
+        19,
+        21,
+        23,
+        24
+      ],
+      "closest": 3,
+      "depth": 56,
+      "dropped": 18639,
+      "escapes": 93,
+      "evaluations": 70140,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 0,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        23,
+        25,
+        31,
+        35,
+        37,
+        38,
+        40,
+        44,
+        47
+      ],
+      "closest": 6,
+      "depth": 56,
+      "dropped": 24154,
+      "escapes": 397,
+      "evaluations": 74846,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 1,
+    "result": {
+      "best": [
+        1,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "closest": 2,
+      "depth": 56,
+      "dropped": 20562,
+      "escapes": 26,
+      "evaluations": 72130,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 1,
+    "result": {
+      "best": [
+        1,
+        11,
+        16,
+        19
+      ],
+      "closest": 9,
+      "depth": 56,
+      "dropped": 25379,
+      "escapes": 539,
+      "evaluations": 74488,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 2,
+    "result": {
+      "best": [
+        1,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "closest": 2,
+      "depth": 56,
+      "dropped": 26039,
+      "escapes": 89,
+      "evaluations": 76818,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 2,
+    "result": {
+      "best": [
+        1,
+        4
+      ],
+      "closest": 11,
+      "depth": 56,
+      "dropped": 27479,
+      "escapes": 480,
+      "evaluations": 76933,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 3,
+    "result": {
+      "best": [
+        1,
+        8,
+        9,
+        12,
+        14,
+        22,
+        30,
+        32
+      ],
+      "closest": 10,
+      "depth": 56,
+      "dropped": 28052,
+      "escapes": 79,
+      "evaluations": 77121,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 3,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        23,
+        31,
+        35,
+        39,
+        42
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 27138,
+      "escapes": 697,
+      "evaluations": 77516,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 4,
+    "result": {
+      "best": [
+        1,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "closest": 6,
+      "depth": 56,
+      "dropped": 27073,
+      "escapes": 122,
+      "evaluations": 76762,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 4,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        23,
+        34,
+        38,
+        42,
+        45
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 28104,
+      "escapes": 720,
+      "evaluations": 77731,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 5,
+    "result": {
+      "best": [
+        1,
+        8,
+        11,
+        12,
+        22,
+        23,
+        25,
+        31,
+        37,
+        40,
+        41,
+        44
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 25914,
+      "escapes": 66,
+      "evaluations": 74760,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 5,
+    "result": {
+      "best": [
+        1,
+        11,
+        19,
+        23,
+        33,
+        37,
+        41,
+        44
+      ],
+      "closest": 7,
+      "depth": 56,
+      "dropped": 27757,
+      "escapes": 499,
+      "evaluations": 77796,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": true,
+    "delayed": "K",
+    "lag": 6,
+    "result": {
+      "best": [
+        1,
+        8,
+        11,
+        12,
+        19,
+        21,
+        28,
+        30
+      ],
+      "closest": 5,
+      "depth": 56,
+      "dropped": 27906,
+      "escapes": 9,
+      "evaluations": 76448,
+      "peak": 850,
+      "status": "miss"
+    }
+  },
+  {
+    "close": false,
+    "delayed": "K",
+    "lag": 6,
+    "result": {
+      "best": [
+        1,
+        11,
+        20,
+        21,
+        22,
+        26,
+        29,
+        38
+      ],
+      "closest": 11,
+      "depth": 56,
+      "dropped": 30317,
+      "escapes": 764,
+      "evaluations": 77511,
+      "peak": 850,
+      "status": "miss"
+    }
+  }
+]

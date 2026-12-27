@@ -1,0 +1,98 @@
+{
+  "tandem_0_HKF_10": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      48,
+      136,
+      224
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_0_HKF_24": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      62,
+      178,
+      294
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_0_KHF_10": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      48,
+      136,
+      224
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_0_KHF_24": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      62,
+      178,
+      294
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_1_HKF_10": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      48,
+      136,
+      224
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_1_HKF_24": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      62,
+      178,
+      294
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_1_KHF_10": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      48,
+      136,
+      224
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  },
+  "tandem_1_KHF_24": {
+    "events": 37383,
+    "late": [],
+    "opens": [
+      62,
+      178,
+      294
+    ],
+    "stages": 6,
+    "uses": 156,
+    "writes": 2145
+  }
+}

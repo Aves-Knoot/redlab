@@ -117,3 +117,11 @@ The [paired search](docs/SWAP.md) found one 18-toggle sequence that exchanges th
 ## 2026-12-27 UTC · Lower programs on a repeater
 
 The [repeater trials](docs/CADENCE.md) drove the lower section entirely on whole redstone tick intervals. The full rig completed 36 Java cycles with 576,228 matching events. The simplest gap set uses two and four game ticks. All three programs failed their first simulated opening with a lever substituted for the repeater. A further 4,551 periodic programs gave three lower openings and no same-pattern resets. Changing starting phase and duration failed all 195 reset attempts. All three openings worked with a separate closing program in simulation. The test input adds a seventh column and all three switches remain scripted. Do not treat it as a size improvement.
+
+## 2026-12-27 UTC · Two simultaneous levers and a delayed piston event
+
+A [synchronized search](docs/TANDEM.md) lets H and K switch together with opposite starting polarities. Retiming F removed all same-tick conflicts with those switches. The unchanged 6×9×1 rig passed 24 complete Java cycles with 299,064 matching events. At the shorter interval the open and reset deadlines moved from 80 and 123 to 48 and 88. The program still needs 52 lever clicks per cycle. No one-signal solution emerged from 42 fixed-delay searches. A lower-only transient at tick 28 led to a new check that advances a copy before accepting a target. Motion resumed on the following tick despite an empty scheduled block tick list.
+
+## 2026-12-27 UTC · Two-cart pressure plate
+
+The [gold plate experiment](docs/PLATE.md) establishes automatic stepped output from one action, followed by a second action for reset. Java produced strength 1 after seven ticks and strength 2 after seventeen in 56 five-cycle trials. The other 48 controls exposed timing, alignment and feedback failures. Tickwright could reproduce the operation after substituting seated carts for the curved-rail placement sequence. Direct setup was unsupported in 96 fixtures and disagreed in four others. The core needs 3×4×2 clearance including the carts. Reloads and integration into a single layer remain open.

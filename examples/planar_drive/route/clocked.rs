@@ -34,6 +34,62 @@ pub(super) fn signature(w: &Level, width: usize) -> u64 {
     hash.finish()
 }
 
+// A moving block can finish in the block-entity phase and enqueue a piston
+// event after the event phase. The Level API does not expose this queue.
+// Sample one idle tick on a clone to detect a further observable change.
+fn stamp(w: &Level, width: usize, peek: bool) -> Result<(u64, u64)> {
+    let now = signature(w, width);
+    if !peek || !stable(w) {
+        return Ok((now, now));
+    }
+    let mut future = w.clone();
+    future.tick();
+    ensure!(future.unsupported.is_none(), "{:?}", future.unsupported);
+    Ok((now, signature(&future, width)))
+}
+
+fn flip(w: &mut Level, q: Point) -> Result<()> {
+    let on = w.flag(w.get(pos(q)), "powered");
+    switch(w, q, !on)
+}
+
+fn validate(w: &Level, r: &Request, horizon: u32) -> Result<()> {
+    ensure!(
+        (r.controls.len() == 1 || (r.linked && (2..=3).contains(&r.controls.len())))
+            && r.prefix.is_empty()
+            && (1..=100).contains(&horizon),
+        "clocked search requires one lever or explicitly linked levers (up to three) and 1-100 ticks"
+    );
+    let mut linked = HashSet::new();
+    for &p in &r.controls {
+        ensure!(
+            linked.insert(p) && w.kind_at(pos(p)) == Kind::Lever,
+            "distinct linked levers required"
+        );
+    }
+    if let Some((p, lag)) = r.delayed {
+        ensure!(
+            lag <= 32 && linked.insert(p) && w.kind_at(pos(p)) == Kind::Lever,
+            "invalid delayed lever"
+        );
+    }
+    ensure!(
+        r.fixed.len() <= 128 && r.fixed.windows(2).all(|s| s[0].0 <= s[1].0),
+        "fixed clicks must be ordered"
+    );
+    let mut unique = HashSet::new();
+    for &(at, p) in &r.fixed {
+        ensure!(
+            (1..=horizon).contains(&at)
+                && !linked.contains(&p)
+                && unique.insert((at, p))
+                && w.kind_at(pos(p)) == Kind::Lever,
+            "invalid fixed click"
+        );
+    }
+    Ok(())
+}
+
 pub(super) fn search(
     start: Level,
     goal: &Grid,
@@ -41,17 +97,17 @@ pub(super) fn search(
     t: &Trial,
     horizon: u32,
 ) -> Result<Value> {
-    ensure!(
-        r.controls.len() == 1 && r.prefix.is_empty() && (1..=100).contains(&horizon),
-        "clocked search requires one lever and 1-100 ticks"
-    );
-    let q = r.controls[0];
-    ensure!(
-        start.kind_at(pos(q)) == Kind::Lever,
-        "clocked search only uses levers"
-    );
+    validate(&start, r, horizon)?;
+    let levers: Vec<_> = t
+        .ports
+        .iter()
+        .map(|(q, _, _)| pos(*q))
+        .filter(|&p| start.kind_at(p) == Kind::Lever)
+        .collect();
     let width = t.bounds.unwrap()[0] as usize;
-    let mut seen = HashSet::from([(signature(&start, width), 0)]);
+    let last = r.fixed.last().map_or(0, |s| s.0);
+    let peek = r.lookahead || last > 0 || r.delayed.is_some() || r.controls.len() > 1;
+    let mut seen = HashSet::from([(stamp(&start, width, peek)?, 0, 0, 0u64)]);
     let mut layer = vec![(start, Vec::<u32>::new())];
     let mut best = Vec::new();
     let mut closest = None;
@@ -67,6 +123,11 @@ pub(super) fn search(
         depth = tick;
         let mut next = vec![];
         for (w, clicks) in layer {
+            // Replay fixed actions before the delayed and linked inputs.
+            let mut w = w;
+            for &(_, p) in r.fixed.iter().filter(|s| s.0 == tick) {
+                flip(&mut w, p)?;
+            }
             for change in [false, true] {
                 if change && clicks.len() == r.depth {
                     continue;
@@ -77,9 +138,23 @@ pub(super) fn search(
                 let mut world = w.clone();
                 let mut path = clicks.clone();
                 if change {
-                    let active = world.flag(world.get(pos(q)), "powered");
-                    switch(&mut world, q, !active)?;
                     path.push(tick);
+                }
+                let mut queued = 0u64;
+                if let Some((p, lag)) = r.delayed {
+                    if tick >= lag && path.contains(&(tick - lag)) {
+                        flip(&mut world, p)?;
+                    }
+                    // One bit per outstanding copy, indexed by the age of
+                    // the original toggle. A pending copy precludes a hit.
+                    for &time in path.iter().rev().take_while(|&&t| tick - t < lag) {
+                        queued |= 1u64 << (tick - time);
+                    }
+                }
+                if change {
+                    for &p in &r.controls {
+                        flip(&mut world, p)?;
+                    }
                 }
                 evaluations += 1;
                 let result = advance(&mut world, t.bounds);
@@ -88,10 +163,21 @@ pub(super) fn search(
                     escapes += 1;
                     continue;
                 }
-                if !seen.insert((signature(&world, width), age)) {
+                if levers.iter().any(|&p| {
+                    world.kind_at(p) != Kind::Lever
+                        || !tickwright_engine::blocks::placement::state_can_survive(
+                            &world,
+                            p,
+                            world.get(p),
+                        )
+                }) {
                     continue;
                 }
-                if stable(&world) {
+                let id = stamp(&world, width, peek)?;
+                if !seen.insert((id, age, tick.min(last), queued)) {
+                    continue;
+                }
+                if tick >= last && queued == 0 && stable(&world) && id.0 == id.1 {
                     let diff = goal
                         .iter()
                         .filter(|&(&p, &s)| world.get(pos(p)) != s)
@@ -100,7 +186,7 @@ pub(super) fn search(
                             .non_air()
                             .filter(|(p, _)| !goal.contains_key(&[p.x, p.y]))
                             .count();
-                    if diff == 0 {
+                    if diff == 0 && persists(&world, goal)? {
                         return Ok(
                             json!({"status":"reached","clicks":path,"depth":tick,"evaluations":evaluations,"escapes":escapes,"peak":peak,"dropped":dropped}),
                         );

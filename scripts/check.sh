@@ -17,6 +17,7 @@ python3 -B -m unittest discover -s research/reach
 python3 -B scripts/three_hall_test.py
 python3 -B research/cart/test_cart.py
 python3 -B research/cart_return/test_return.py
+python3 -B research/plate/test_plate.py
 python3 -B -m unittest discover -s research/drives
 cargo test --release --locked --example pulse_timing
 python3 -B -m unittest discover -s research/pulses

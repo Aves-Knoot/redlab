@@ -159,7 +159,7 @@ pub(super) fn search(
                 }
                 if stable(&a) && stable(&b) {
                     let diff = difference(&a, open) + difference(&b, closed);
-                    if diff == 0 {
+                    if diff == 0 && persists(&a, open)? && persists(&b, closed)? {
                         return Ok(
                             json!({"status":"reached","clicks":path,"depth":tick,"evaluations":evaluations,"escapes":escapes,"merged":merged,"detached":detached,"peak":peak,"dropped":dropped}),
                         );

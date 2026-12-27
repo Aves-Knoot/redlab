@@ -149,6 +149,11 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "tandem":
+        import tandem
+
+        yield from tandem.cases(lever)
+        return
     if mode == "cadence":
         import cadence
 
@@ -256,6 +261,7 @@ def observe(mode):
         "swap",
         "extract",
         "cadence",
+        "tandem",
     ):
         s = s.replace(
             "origin.offset(2,2,-3),origin.offset(4,4,3)",
@@ -492,6 +498,7 @@ def main():
             "swap",
             "extract",
             "cadence",
+            "tandem",
         ],
         default="live",
     )

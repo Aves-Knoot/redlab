@@ -1,0 +1,145 @@
+{
+  "adjustments": [
+    {
+      "chosen": [
+        2,
+        3,
+        5,
+        8,
+        13,
+        16,
+        31,
+        33,
+        35,
+        37,
+        38,
+        39
+      ],
+      "passes": 1,
+      "tried": 5
+    },
+    {
+      "chosen": [
+        8,
+        13,
+        18,
+        19,
+        21,
+        27,
+        30,
+        31
+      ],
+      "passes": 2,
+      "tried": 92
+    }
+  ],
+  "closing": {
+    "clicks": [
+      8,
+      16,
+      19,
+      20,
+      22,
+      27,
+      30,
+      31
+    ],
+    "depth": 33,
+    "dropped": 0,
+    "escapes": 4,
+    "evaluations": 6815,
+    "peak": 310,
+    "status": "reached"
+  },
+  "cuts": 154,
+  "initial_orders": {
+    "FHK": "mismatch",
+    "FKH": "mismatch",
+    "HFK": "matched",
+    "HKF": "matched",
+    "KFH": "mismatch",
+    "KHF": "matched"
+  },
+  "opening": {
+    "clicks": [
+      2,
+      3,
+      5,
+      10,
+      13,
+      16,
+      31,
+      33,
+      35,
+      37,
+      38,
+      39
+    ],
+    "depth": 41,
+    "dropped": 0,
+    "escapes": 8,
+    "evaluations": 6949,
+    "peak": 381,
+    "status": "reached"
+  },
+  "orders": {
+    "FHK": "matched",
+    "FKH": "matched",
+    "HFK": "matched",
+    "HKF": "matched",
+    "KFH": "matched",
+    "KHF": "matched"
+  },
+  "successful_cuts": 0,
+  "transient": [
+    {
+      "checked": 2,
+      "completed": 16,
+      "status": "matched"
+    },
+    {
+      "completed": 9,
+      "cycle": 1,
+      "diff": [
+        [
+          [
+            3,
+            2
+          ],
+          "minecraft:stone",
+          "minecraft:moving_piston[facing=west,type=sticky]"
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          "minecraft:sticky_piston[extended=false,facing=west]",
+          "minecraft:sticky_piston[extended=true,facing=west]"
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          "air",
+          "minecraft:moving_piston[facing=west,type=normal]"
+        ]
+      ],
+      "pending": 0,
+      "stage": 10,
+      "status": "mismatch"
+    },
+    {
+      "best": [],
+      "closest": null,
+      "depth": 28,
+      "dropped": 0,
+      "escapes": 0,
+      "evaluations": 134,
+      "peak": 4,
+      "status": "miss"
+    }
+  ]
+}

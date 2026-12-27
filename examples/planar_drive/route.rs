@@ -26,6 +26,14 @@ pub(super) struct Request {
     swap: bool,
     #[serde(default)]
     gaps: Vec<u32>,
+    #[serde(default)]
+    fixed: Vec<(u32, Point)>,
+    #[serde(default)]
+    delayed: Option<(Point, u32)>,
+    #[serde(default)]
+    lookahead: bool,
+    #[serde(default)]
+    linked: bool,
 }
 impl Request {
     // Constrained programs start on tick one. Include the age of the last
@@ -57,6 +65,14 @@ fn stable(w: &Level) -> bool {
 }
 fn correct(w: &Level, goal: &Grid) -> bool {
     stable(w) && w.non_air().count() == goal.len() && goal.iter().all(|(&p, &s)| w.get(pos(p)) == s)
+}
+// Recheck the exact grid after a tick without inputs. A piston event
+// queued after the event phase is invisible to pending_block_ticks().
+fn persists(w: &Level, goal: &Grid) -> Result<bool> {
+    let mut future = w.clone();
+    future.tick();
+    ensure!(future.unsupported.is_none(), "{:?}", future.unsupported);
+    Ok(correct(&future, goal))
 }
 fn apply(w: &mut Level, actions: &Action, dur: u32, t: &Trial) -> Result<()> {
     for &(p, op) in actions {
@@ -129,6 +145,11 @@ pub(super) fn find(
                 && r.gaps.windows(2).all(|w| w[0] < w[1])),
         "gaps require a clocked search and up to 16 increasing intervals in 1..40"
     );
+    ensure!(
+        (r.fixed.is_empty() && r.delayed.is_none() && !r.lookahead && !r.linked)
+            || (r.clocked.is_some() && !r.swap),
+        "synchronized inputs require a single-direction clocked search"
+    );
     let depth_limit = if r.swap { 36 } else { 16 };
     ensure!(
         !r.swap || r.clocked.is_some(),
@@ -200,7 +221,7 @@ pub(super) fn find(
             let mut path = history.clone();
             path.push((changes, duration));
             let settled = stable(&next);
-            if settled && correct(&next, &grids[r.to]) {
+            if settled && correct(&next, &grids[r.to]) && persists(&next, &grids[r.to])? {
                 return Ok(
                     json!({"status":"reached","path":path,"evaluations":evaluations,"expanded":expanded,"rejected":rejected}),
                 );

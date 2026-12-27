@@ -630,3 +630,94 @@ class Passive(unittest.TestCase):
             self.assertEqual((fail["status"], fail["stage"]), ("mismatch", 2 * len(a)))
             self.assertEqual(ok, row["separate_close"])
             self.assertEqual(ok["checked"], 6)
+
+    def test_synchronized_inputs(self):
+        import tandem_search as s
+        from lag_search import trial
+        from copy import deepcopy
+
+        saved = v.c.read(v.HERE / "tandem_search.json")
+        r = s.batch([s.route(False), s.route(True)])
+        self.assertEqual(r, [saved["opening"], saved["closing"]])
+        self.assertEqual(
+            s.batch([s.queued(4), s.queued(5), s.transient()]), saved["transient"]
+        )
+        self.assertEqual(
+            [d["status"] for d in saved["transient"]], ["matched", "mismatch", "miss"]
+        )
+        self.assertEqual(set(saved["orders"].values()), {"matched"})
+        original = [
+            saved["opening"]["clicks"],
+            s.t.PAIR_OPEN,
+            saved["closing"]["clicks"],
+            s.t.PAIR_CLOSE,
+        ]
+        orders = list(saved["initial_orders"])
+        for plan, field in [(original, "initial_orders"), (s.t.PROGRAM, "orders")]:
+            self.assertEqual(
+                [
+                    r["status"]
+                    for r in s.batch([s.cycle(plan, order=o) for o in orders])
+                ],
+                [saved[field][o] for o in orders],
+            )
+        self.assertEqual(s.batch([s.cycle(s.t.PROGRAM)])[0]["checked"], 6)
+        baseline = trial("F", 1, True)
+        invalid = []
+        for change in [
+            {"controls": [s.POS["H"]] * 2},
+            {"delayed": [s.POS["F"], 33]},
+            {"fixed": [[1, s.POS["H"]]]},
+            {"fixed": [[1, s.POS["F"]]]},
+            {"delayed": None, "fixed": [[2, s.POS["F"]], [1, s.POS["F"]]]},
+        ]:
+            d = deepcopy(baseline)
+            d["route"].update(change)
+            invalid.append(d)
+        self.assertTrue(all(r["status"] == "error" for r in s.batch(invalid)))
+
+    def test_delayed_click_queue(self):
+        import tandem_search as s
+        from lag_search import trial
+
+        d = trial("F", 4, False)
+        # Two linked toggles and a delayed copy, all on isolated stone pads.
+        positions = [[0, 0], [2, 0], [4, 0]]
+        d.update(
+            ports=[[p, [p[0], 1], False] for p in positions],
+            checkpoints=[1],
+            durations=[5],
+            levers={f"{x},0": "ceiling" for x, _ in positions},
+            states=[[[p[0], 1, "minecraft:stone"] for p in positions]] * 2,
+            steps=[[[p, "+"] for p in positions]],
+        )
+        d["route"].update(
+            to=1, controls=positions[:2], delayed=[positions[2], 4], clocked=5
+        )
+        hit = s.batch([d])[0]
+        self.assertEqual(hit["clicks"], [1])
+        self.assertEqual(hit["depth"], 5)
+        d["route"]["clocked"] = 4
+        self.assertEqual(s.batch([d])[0]["status"], "miss")
+
+    def test_tandem_uses(self):
+        import tandem as t
+        from reduce_coupled import POS
+
+        saved = v.c.read(v.HERE / "tandem.json")
+        for i in range(8):
+            f, frames, tr = self.load("tandem", i)
+            result = v.score(f, frames, tr)
+            self.assertEqual(result, saved[f["name"]])
+            self.assertEqual(result["uses"], 156)
+            self.assertFalse(result["late"])
+            times = {
+                k: [e["tick"] for e in f["stimuli"] if tuple(e["pos"][:2]) == p]
+                for k, p in POS.items()
+            }
+            self.assertEqual(times["H"], times["K"])
+            self.assertEqual(
+                len(times["H"]), 3 * (len(t.PAIR_OPEN) + len(t.PAIR_CLOSE))
+            )
+            self.assertFalse(set(times["H"]) & set(times["F"]))
+            self.assertTrue(all(tr["probe"]["walkable"][n] for n in result["opens"]))
