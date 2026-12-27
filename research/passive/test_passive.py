@@ -22,6 +22,9 @@ class Passive(unittest.TestCase):
             ("release24", 0),
             ("release24", 7),
             ("release_feed", 1),
+            ("shared", 0),
+            ("shared", 4),
+            ("shared", 11),
         ]:
             with self.subTest(mode=mode, index=index):
                 f, frames, tr = self.load(mode, index)
@@ -35,11 +38,10 @@ class Passive(unittest.TestCase):
                     [False, True] * 3,
                 )
                 # Corrupt a transient edge. All endpoint states still agree.
-                depth = 8 if mode == "release" else 4
+                depth = 3 if mode == "shared" else 8 if mode == "release" else 4
+                pos = [10, 7, 6] if mode == "shared" else [7, 5, depth]
                 event = next(
-                    e
-                    for e in tr["entries"]
-                    if e["kind"] == "set" and e["pos"] == [7, 5, depth]
+                    e for e in tr["entries"] if e["kind"] == "set" and e["pos"] == pos
                 )
                 event["state"] = event["state"].replace("powered=true", "powered=false")
                 with self.assertRaisesRegex(ValueError, "driver"):
@@ -53,6 +55,24 @@ class Passive(unittest.TestCase):
         bad, good = search.batch([cases[key] for key in sorted(cases)])
         self.assertEqual((bad["status"], bad["tick"]), ("mismatch", 216))
         self.assertEqual(good, dict(status="matched", checked=6))
+
+    def test_shared_delays(self):
+        import release_search as search
+        import shared
+
+        selected = [shared.DEFAULT_DELAYS, (None, 2, 1, 2), (None, 2, 1, 1)]
+        cases = {
+            key: d
+            for omit in (False, True)
+            for key, d in search.shared_jobs(omit)
+            if key in selected
+        }
+        self.assertEqual(len(cases[selected[0]][0]["blocks"]), 366)
+        self.assertEqual(len(cases[selected[1]][0]["blocks"]), 358)
+        original, simpler, early = search.batch([cases[key] for key in selected])
+        self.assertEqual(original, dict(status="matched", checked=6))
+        self.assertEqual(simpler, original)
+        self.assertEqual((early["status"], early["tick"]), ("mismatch", 216))
 
     def test_roof_inputs(self):
         import crown

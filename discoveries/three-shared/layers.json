@@ -1,0 +1,188 @@
+{
+  "description": "Java 26.3 open snapshot. Place with block updates suppressed and preserve signal states.",
+  "layers": [
+    [
+      "........................",
+      "........................",
+      "........................",
+      "GHHHHHH.................",
+      "..C.....................",
+      "..C.CCCCCCCCCCCCCCCCCCCh",
+      "..CCCh.................."
+    ],
+    [
+      "........................",
+      "........................",
+      "........................",
+      "FBhfHfE.................",
+      "..Y....................h",
+      "..M.QWWWWWWWWWWWWWPPPPPN",
+      "..SPTVh................."
+    ],
+    [
+      "..hhh...................",
+      "..hhh...................",
+      "..hhh...................",
+      ".Ihhhgg................h",
+      "..hhh..................O",
+      "..hhh...................",
+      "..hhh.Vh................"
+    ],
+    [
+      ".h...h..................",
+      ".h...h..................",
+      ".h...h.................h",
+      "eh...hg................O",
+      ".h...h..................",
+      ".h...h..................",
+      ".h...h.Vh..............."
+    ],
+    [
+      ".h...h..CCCC............",
+      ".h...h..C..............h",
+      ".h...h..C..............O",
+      "eh...hgCC...............",
+      ".h...h..................",
+      ".h...h..................",
+      ".h...h..Vh.............."
+    ],
+    [
+      ".h...h..QWWWh..........h",
+      ".h...h..M..............O",
+      ".h...h..M...............",
+      "Gh...hhWL...............",
+      ".h...h..................",
+      ".h...h..................",
+      ".h...h...PC............."
+    ],
+    [
+      "..hhh...CCCCGCCCCCCCCChK",
+      "..hhh...C...C.........C.",
+      "..hhh...C...CCCCCCCCCCC.",
+      "B.hhhdGCCCCCCCCCCCCCCC..",
+      "..hhh...C..C.CCCCCCCCCC.",
+      "..hhh...C..C.C........C.",
+      "..hhh...ChZhCCCCCCCCCCC."
+    ],
+    [
+      "........QPPWAWWPPPPPPPR.",
+      "........M...Y.........M.",
+      "........M...SWWWPPPPPPL.",
+      "GhdddGBWUPPRWWWWWWWWWbhD",
+      "........M..c.QWWWWabbbJ.",
+      "........M..c.X........M.",
+      "........SZFSWAabbbbbbbL."
+    ],
+    [
+      "........................",
+      "........................",
+      "........................",
+      "BbPPPZP.................",
+      "........................",
+      "........................",
+      "........................"
+    ]
+  ],
+  "name": "three_shared",
+  "origin": [
+    0,
+    100,
+    0
+  ],
+  "palette": {
+    "A": "comparator[facing=east,mode=subtract,powered=false]",
+    "B": "dropper[facing=north,triggered=false]",
+    "C": "glass",
+    "D": "lever[face=wall,facing=east,powered=false]",
+    "E": "observer[facing=down,powered=false]",
+    "F": "observer[facing=east,powered=false]",
+    "G": "observer[facing=up,powered=false]",
+    "H": "observer[facing=west,powered=false]",
+    "I": "obsidian",
+    "J": "redstone_wire[east=none,north=none,power=0,south=side,west=side]",
+    "K": "redstone_wire[east=none,north=none,power=0,south=side,west=up]",
+    "L": "redstone_wire[east=none,north=side,power=0,south=none,west=side]",
+    "M": "redstone_wire[east=none,north=side,power=0,south=side,west=none]",
+    "N": "redstone_wire[east=none,north=up,power=0,south=none,west=side]",
+    "O": "redstone_wire[east=none,north=up,power=0,south=side,west=none]",
+    "P": "redstone_wire[east=side,north=none,power=0,south=none,west=side]",
+    "Q": "redstone_wire[east=side,north=none,power=0,south=side,west=none]",
+    "R": "redstone_wire[east=side,north=none,power=0,south=side,west=side]",
+    "S": "redstone_wire[east=side,north=side,power=0,south=none,west=none]",
+    "T": "redstone_wire[east=side,north=side,power=0,south=none,west=side]",
+    "U": "redstone_wire[east=side,north=side,power=0,south=side,west=side]",
+    "V": "redstone_wire[east=up,north=none,power=0,south=none,west=side]",
+    "W": "repeater[delay=1,facing=east,locked=false,powered=false]",
+    "X": "repeater[delay=1,facing=north,locked=false,powered=false]",
+    "Y": "repeater[delay=1,facing=south,locked=false,powered=false]",
+    "Z": "repeater[delay=2,facing=east,locked=false,powered=false]",
+    "a": "repeater[delay=3,facing=east,locked=false,powered=false]",
+    "b": "repeater[delay=4,facing=east,locked=false,powered=false]",
+    "c": "repeater[delay=4,facing=south,locked=false,powered=false]",
+    "d": "sticky_piston[extended=false,facing=down]",
+    "e": "sticky_piston[extended=false,facing=east]",
+    "f": "sticky_piston[extended=false,facing=up]",
+    "g": "sticky_piston[extended=false,facing=west]",
+    "h": "stone"
+  },
+  "stimuli": [
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 1
+    },
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 97
+    },
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 217
+    },
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 313
+    },
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 433
+    },
+    {
+      "action": "use",
+      "pos": [
+        23,
+        7,
+        3
+      ],
+      "tick": 529
+    }
+  ],
+  "ticks": 648,
+  "transforms": [
+    "r0"
+  ]
+}

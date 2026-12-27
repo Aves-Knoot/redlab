@@ -23,10 +23,21 @@ def jobs():
         yield key, (f, [(t, k, closed if k == 20 else opened) for t, k, _ in frames])
 
 
-def search(stop):
+def shared_jobs(omit_short=False):
+    import shared
+
+    fixture, frames = next(v.cases("shared"))
+    first = (None,) if omit_short else range(1, 5)
+    for delays in product(first, range(1, 5), range(1, 5), range(1, 5)):
+        opened, closed = shared.grids(v.build, v.lever, m.p.STONE, delays)
+        f = fixture | dict(blocks=sorted([*q, s] for q, s in opened.items()))
+        yield delays, (f, [(t, k, closed if k == 20 else opened) for t, k, _ in frames])
+
+
+def search(stop, source=jobs):
     matched = []
     failures = Counter()
-    for group in batched(jobs(), 12):
+    for group in batched(source(), 12):
         v.require(not stop.exists(), "stopped")
         for (key, _), r in zip(group, batch([d for _, d in group]), strict=True):
             if r["status"] == "matched":
@@ -43,5 +54,13 @@ def search(stop):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    path = parser.parse_args().out
-    v.c.dump(path, search(path.parent / "STOP"))
+    layout = parser.add_mutually_exclusive_group()
+    layout.add_argument("--shared", action="store_true")
+    layout.add_argument("--omit-short", action="store_true")
+    args = parser.parse_args()
+    source = shared_jobs if args.shared else jobs
+    if args.omit_short:
+        from functools import partial
+
+        source = partial(shared_jobs, True)
+    v.c.dump(args.out, search(args.out.parent / "STOP", source))

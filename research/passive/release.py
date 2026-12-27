@@ -309,13 +309,19 @@ def remote(f, frames, lever):
 def grade(f, frames, tr, score):
     panel = p.QUARTZ if "quartz" in f["name"] else p.STONE
     feed = f["name"].endswith("_rep")
-    small = f["size"][0] in (24, 25)
-    depth = 4 if small else 8
-    shell = wall(depth)
+    shared_board = f["name"].startswith("shared_")
+    if shared_board:
+        import shared
+
+        depth = shared.DEPTH
+        shell = shared.SHELL
+        switch = [24 if feed else 23, 7, depth]
+    else:
+        small = f["size"][0] in (24, 25)
+        depth = 4 if small else 8
+        shell = wall(depth)
+        switch = [24, 7, 4] if feed else [22 if small else 23, 8, depth]
     noise = f["name"].endswith("_noise")
-    switch = [22 if small else 23, 8, depth]
-    if feed:
-        switch = [24, 7, 4]
     row = score(
         f, frames, tr, depth=depth, panel=panel, floor_offset=1, starts_open=True
     )
@@ -334,23 +340,33 @@ def grade(f, frames, tr, score):
             [list(NOISE), switch]
             if noise
             else [[22, 8, 4], switch]
-            if feed
+            if feed and not shared_board
             else [switch]
         ),
         "extra input",
     )
-    signals = {
-        (7, 7, depth): ([16, 20, 34], [34, 58, 62, 68, 88]),
-        (7, 5, depth): ([22, 24], []),
-        (2, 1, depth + (1 if small else -1)): ([34], [34, 56, 78]),
-        (6, 1, depth): ([52, 54], [52, 54, 74, 76, 96, 98]),
-    }
+    if shared_board:
+        signals = {
+            (7, 7, 3): ([10, 14, 28], [28, 52, 56, 62, 84]),
+            (7, 5, 3): ([16, 18], []),
+            (2, 1, 4): ([28], [28, 50, 72]),
+            (6, 1, 3): ([46, 48], [46, 48, 68, 70, 90, 92]),
+            (12, 7, 6): ([], [44, 66]),
+            (10, 7, 6): ([], [46, 48, 68, 70]),
+        }
+    else:
+        signals = {
+            (7, 7, depth): ([16, 20, 34], [34, 58, 62, 68, 88]),
+            (7, 5, depth): ([22, 24], []),
+            (2, 1, depth + (1 if small else -1)): ([34], [34, 56, 78]),
+            (6, 1, depth): ([52, 54], [52, 54, 74, 76, 96, 98]),
+        }
     if feed:
         signals = {
             q: tuple([t + 2 for t in times] for times in phases)
             for q, phases in signals.items()
         }
-        signals[23, 7, 4] = ([2], [2])
+        signals[23, 7, depth] = ([2], [2])
     require(all(g.get(q) == panel for _, _, g in frames for q in shell), "wall target")
     writes = {q: [] for q in signals}
     last = [0] * 6
