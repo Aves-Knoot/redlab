@@ -1,4 +1,4 @@
-"""Capture or replay two external-control experiments on the 7×7 exchange."""
+"""Capture or replay external-control experiments on the exchange and opposed stacks."""
 
 import argparse
 from itertools import product
@@ -11,8 +11,19 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "drives"))
+import single  # noqa: E402
+import linked  # noqa: E402
 import opposed  # noqa: E402
 from rig import c, ORIGINS, BINARY, monitor, require, PANEL, RING  # noqa: E402
+
+sys.path.insert(0, str(HERE.parent / "through"))
+
+
+def through_tests():
+    import through
+
+    return through
+
 
 DRIVE = json.loads((HERE / "drive.json").read_bytes())
 REAR = {
@@ -135,6 +146,21 @@ def build(site, h, late=None):
 
 
 def cases(mode):
+    if mode == "paired":
+        for f, frames in cases("single"):
+            yield single.pair(f, frames, 1)
+        return
+    if mode == "through":
+        yield from through_tests().cases()
+        return
+    if mode == "single":
+        for site, h in product(range(2), (7, 8, 11)):
+            yield single.single(build, lever, site, h)
+        return
+    if mode == "linked":
+        for site, h, delay in product(range(2), (7, 8, 11), (0, 1)):
+            yield linked.link(build, site, h, delay)
+        return
     if mode == "opposed":
         yield from opposed.cases()
         return
@@ -144,6 +170,8 @@ def cases(mode):
 
 
 def observe(mode):
+    if mode == "through":
+        return through_tests().observe()
     if mode == "opposed":
         return opposed.observe()
     s = monitor()
@@ -248,6 +276,7 @@ def score(f, frames, tr):
 
 
 def analyze(root, mode):
+    grade = through_tests().score if mode == "through" else score
     report = {}
     for f, frames in cases(mode):
         name = f["id"] + ".json"
@@ -272,8 +301,8 @@ def analyze(root, mode):
             java["entries"] == sim["entries"] and probe["powers"] == sim["powers"],
             "ordered trace or power mismatch",
         )
-        row = score(f, frames, java)
-        require(row == score(f, frames, sim), "score mismatch")
+        row = grade(f, frames, java)
+        require(row == grade(f, frames, sim), "score mismatch")
         require(
             all(t in probe["flips"] or t in row.get("late", []) for t, _, _ in frames)
             and all(probe["walkable"][t] for t in row["opens"]),
@@ -330,7 +359,11 @@ def restore(root, mode, path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--mode", choices=["live", "bank", "opposed"], default="live")
+    parser.add_argument(
+        "--mode",
+        choices=["live", "bank", "opposed", "linked", "single", "through", "paired"],
+        default="live",
+    )
     g = parser.add_mutually_exclusive_group()
     g.add_argument("--replay", type=Path)
     g.add_argument("--archive", type=Path)

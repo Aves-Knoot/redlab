@@ -21,7 +21,9 @@ Read the [mechanical diagram](ALTERNATIVE.md) with horizontal coordinates increa
 
 A [timing sweep](../research/through/sweep.json) varied the front activation offset from zero to four ticks after the upper rear first turns on, the recovery offset from zero to five ticks after release, and the presence of the final pulse. It tested 60 schedules with one physical switch layout, one cycle each in the six-panel rig. Nine passed the three full-grid checks. Offsets 0–2 and 3–5 respectively passed together with the final pulse. Forty-two first missed opening and nine first missed reset. The two additional controls were the eastward layout and the idle rear switch.
 
-The selected offsets were 1 and 3. Each rig ran three continuous cycles at each combination of two origins and two stage durations (10 and 12 game ticks). All 72 full-grid checks passed across the two rigs. Each cycle checks first storage, opening and complete reset at stages 4, 15 and 24. The shorter schedule therefore checks opening at tick 150 and reset at tick 240. The shared switch changes intermediate panel timing, so matching the old 24-stage trajectory is not required. The scorer checks initialization, uses, write bounds and all occupied cells at the three deadlines. The tests use raw initial states, one settling tick and ordinary lever interactions. They do not establish construction, survival reach, hallway visibility, persistence or vanilla equivalence.
+The selected offsets were 1 and 3. Each rig ran three continuous cycles at each combination of two origins and two stage durations (10 and 12 game ticks). All 72 full-grid checks passed across the two rigs. Each cycle checks first storage, opening and complete reset at stages 4, 15 and 24. The shorter schedule therefore checks opening at tick 150 and reset at tick 240. The shared switch changes intermediate panel timing, so matching the old 24-stage trajectory is not required. The scorer checks initialization, uses, write bounds and all occupied cells at the three deadlines. The tests use raw initial states, one settling tick and ordinary lever interactions. They do not establish construction, survival reach, hallway visibility, persistence or universal vanilla equivalence.
+
+The [server capture](../evidence/exchange-through.zip) confirmed all 12 six-panel and 12 nine-panel cycles in Java 26.3, including the 72 settled grids, collision checks at opening and exact resets. Tickwright matched all 147,552 ordered events and the piston power masks. The 60 timing variations remain simulator-only.
 
 ## Reproduce
 
@@ -32,4 +34,6 @@ cargo build --release --locked -j 1 --example control_trace
 python3 -B research/through/through.py .runs/through
 python3 -B research/through/sweep.py .runs/through-sweep
 python3 -B -m unittest discover -s research/through
+python3 -B research/passive/verify.py .runs/through-java --mode through --replay evidence/exchange-through.zip
+cmp .runs/through-java/report.json research/through/report.json
 ```

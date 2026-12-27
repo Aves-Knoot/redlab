@@ -1,6 +1,8 @@
 # A passive observer and a shared switch on the 7×7 exchange
 
-**The latest rig operates five pistons from one switch.** Six separate levers still need timed inputs. The 7×7 mechanism uses a second layer for wiring and tests, giving **7×7×2 = 98**. The independent [6×9 mechanism](ALTERNATIVE.md) also needs a second layer. Neither qualifies for a size record.
+[Follow-up experiments](SINGLE.md) move all nine panels in a single layer and test a larger shared bank.
+
+**The shared-switch rig below operates five pistons from one switch.** Six separate levers still need timed inputs. The 7×7 mechanism uses a second layer for wiring and tests, giving **7×7×2 = 98**. The independent [6×9 mechanism](ALTERNATIVE.md) also needs a second layer. Neither qualifies for a size record.
 
 | Test rig | Box | Occupied when closed, including heads | Levers | Clicks per cycle | Java cycles with correct endpoints | Ordered events |
 |---|---|---:|---:|---:|---:|---:|

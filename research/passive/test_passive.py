@@ -65,3 +65,42 @@ class Passive(unittest.TestCase):
         r = v.score(f, frames, t)
         self.assertEqual(r["late"], [64, 68, 160, 164, 256, 260])
         self.assertEqual(r["opens"], [60, 156, 252])
+
+    def test_linked_bank(self):
+        f, frames, tr = self.load("linked", 2)
+        self.assertEqual(len(f["blocks"]), 52)
+        self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), 5)
+        self.assertEqual(
+            [
+                e["tick"]
+                for e in f["stimuli"]
+                if e["pos"] == [3, 6, 1] and e["tick"] <= 136
+            ],
+            [25, 105],
+        )
+        self.assertEqual(v.score(f, frames, tr)["uses"], 84)
+
+    def test_full_plane(self):
+        for mode, count, clicks in (("single", 8, 34), ("paired", 6, 30)):
+            with self.subTest(mode=mode):
+                f, frames, tr = self.load(mode, 1)
+                self.assertEqual(f["size"], [8, 7, 1])
+                self.assertEqual(len({tuple(e["pos"]) for e in f["stimuli"]}), count)
+                self.assertTrue(all(b[2] == 0 for b in f["blocks"]))
+                self.assertEqual(v.score(f, frames, tr)["uses"], 3 * clicks)
+                self.assertEqual(v.score(f, frames, tr)["opens"], [96, 232, 368])
+
+    def test_early_close_is_detected(self):
+        f, frames, tr = self.load("single", 1)
+        at17 = next(g for _, i, g in frames if i == 17)
+        at17[3, 3, 0] = at17.pop((5, 3, 0))
+        with self.assertRaisesRegex(ValueError, "stage 17 differs"):
+            v.score(f, frames, tr)
+
+    def test_opposed_across_chunk(self):
+        for index in (6, 7):
+            f, frames, tr = self.load("through", index)
+            self.assertEqual(f["size"][0], 1 + index % 2)
+            r = v.through_tests().score(f, frames, tr)
+            self.assertEqual(r["opens"], [180, 468, 756])
+            self.assertEqual(r["uses"], 174 if index % 2 else 162)
