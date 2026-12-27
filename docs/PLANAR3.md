@@ -10,7 +10,7 @@ The [preceding experiment](PLANAR2.md) needed a second source beyond the right e
 
 The test starts from the 18-stage exchange. Remove (7,3), redirect its commands to (6,4), then vary five parameters. Up to three bank changes can be delayed from stage 1 to stage 8, yielding eight masks. Stage 5 runs for 2–8 game ticks, stage 6 for 1, 2, 3, 4, 5 or 8, and stage 7 for 1–8. An optional extra pulse at (6,5) runs during stage 6. Other stages last eight ticks.
 
-Of **5,376 trials**, 5,304 failed at the first open deadline. The remaining 72 reached the full open grid after stage 13 and exact closed reset after stage 18 for three cycles. Every pass used a two-tick stage 5. Half succeeded without the extra pulse. The reference leaves the banks unchanged and uses 2, 2 and 5 ticks without the extra pulse. The opening deadline is tick 89 and the cycle ends at tick 129. Earlier completion is possible.
+Of **5,376 trials**, 5,304 failed at the first open deadline. The remaining 72 reached the full open grid after stage 13 and exact closed reset after stage 18 for three cycles. Every pass used a two-tick stage 5. Half succeeded without the extra pulse. The reference keeps all four initial bank changes at stage 1 and uses 2, 2 and 5 ticks without the extra pulse. The opening deadline is tick 89 and the cycle ends at tick 129. Earlier completion is possible.
 
 ## What still needs wiring
 
