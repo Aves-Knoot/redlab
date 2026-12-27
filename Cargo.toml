@@ -1,0 +1,15 @@
+[package]
+name = "redlab"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+clap = { version = "4", features = ["derive"] }
+tickwright-engine = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }
+tickwright-trace = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }
+tickwright-schematic = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }
+tickwright-materials = { git = "https://github.com/httptim/tickwright", rev = "5ad71da4b5449da3605185c91049beb7459fe28a" }

@@ -1,0 +1,20 @@
+{
+  "name": "piston_switch",
+  "inputs": [[2,1,1]],
+  "cycles": 4,
+  "interval": 10,
+  "on": [
+    [2,[4,1,0],"redstone_wire[power=0]"],
+    [2,[5,1,2],"redstone_wire[power=0]"],
+    [3,[5,1,2],"redstone_wire[power=15]"],
+    [10,[4,1,0],"redstone_wire[power=0]"],
+    [10,[5,1,2],"redstone_wire[power=15]"],
+    [10,[5,1,1],"redstone_block"]
+  ],
+  "off": [
+    [10,[4,1,0],"redstone_wire[power=15]"],
+    [10,[5,1,2],"redstone_wire[power=0]"],
+    [10,[4,1,1],"redstone_block"],
+    [10,[5,1,1],"air"]
+  ]
+}

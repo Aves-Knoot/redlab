@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Prefer this workspace's private toolchain. A normal PATH also works.
+set -euo pipefail
+cd "$(dirname "$0")"
+if [[ -x ../work/cargo/bin/cargo ]]; then
+    source ../work/env.sh
+fi
+if [[ -x ../work/java/Contents/Home/bin/java ]]; then
+    export JAVA_HOME="$PWD/../work/java/Contents/Home"
+    export PATH="$JAVA_HOME/bin:$PATH"
+fi
+exec cargo run --locked --release -j 2 --quiet -- "$@"

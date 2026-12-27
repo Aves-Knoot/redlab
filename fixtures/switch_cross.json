@@ -1,0 +1,72 @@
+{
+  "comparators": [],
+  "containers": [
+    {
+      "items": [
+        {
+          "count": 1,
+          "id": "written_book",
+          "slot": 0
+        },
+        {
+          "count": 1,
+          "id": "written_book",
+          "slot": 1
+        },
+        {
+          "count": 1,
+          "id": "written_book",
+          "slot": 2
+        },
+        {
+          "count": 1,
+          "id": "written_book",
+          "slot": 3
+        }
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "day_time": null,
+  "description": "Nucleation MIT changeover switch, B starts in the cross pattern as placed. Port books reduced to item IDs.",
+  "entities": false,
+  "experiments": [],
+  "layers": [
+    [
+      "#.A.A.",
+      "..AAAA",
+      ".....A"
+    ],
+    [
+      "....B.",
+      "..CDE.",
+      ".....F"
+    ]
+  ],
+  "lecterns": [],
+  "levels": [
+    "state",
+    "phase",
+    "order"
+  ],
+  "max_chained_updates": null,
+  "name": "piston_switch_cross",
+  "origin": null,
+  "palette": {
+    "#": "chest[facing=south,type=single,waterlogged=false]",
+    "A": "smooth_stone",
+    "B": "redstone_wire[east=none,north=side,power=15,south=side,west=none]",
+    "C": "lever[face=floor,facing=north,powered=false]",
+    "D": "sticky_piston[extended=false,facing=east]",
+    "E": "redstone_block",
+    "F": "redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+  },
+  "stimuli": [],
+  "tags": [],
+  "ticks": 1,
+  "transforms": null
+}

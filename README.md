@@ -1,0 +1,31 @@
+# Redlab
+
+A Rust command-line laboratory for Minecraft Java 26.3 redstone. The [original brief](REDSTONE_GOAL.md) defines the long-term objective. [Architecture](ARCHITECTURE.md) describes the milestone gates.
+
+## Getting started on Intel macOS
+
+Run commands in this directory. The launcher uses the private Rust and Java installations under the adjacent work directory if present. For a fresh checkout install the Xcode command line tools, stable Rust with Cargo (tested on 1.101.0), Python 3.12 or later, curl and a Java 25 JDK. Put java, javac and jar on PATH. The first build downloads pinned dependencies. Check [third-party terms](THIRD_PARTY.md) before running GameTest. The server jar is fetched from Mojang into an ignored local cache. No Minecraft client or network listener is needed.
+
+```sh
+./redlab --help
+input=fixtures/nucleation/piston_switch.schem
+./redlab import "$input"
+./redlab validate "$input" fixtures/switch.json .runs/simulation
+./redlab verify "$input" fixtures/switch.json .runs/server --matrix
+./redlab export "$input" .runs/switch.litematic
+./redlab bench "$input" fixtures/switch.json 100
+```
+
+Choose a fresh output directory for every experiment. The default trial runs at (0,100,0). The matrix repeats all eight orientations including reflections there and at (15,100,−1), spanning a chunk boundary. Review results.json, the fixture, both trace directories and capture.log. A command exits unsuccessfully on a failed check or disagreement. Build exports accept .schem, .litematic and .nbt. Retain the JSON protocol separately.
+
+## Writing a behavioral test
+
+See [switch.json](fixtures/switch.json). Coordinates use zero-based file indices in x,y,z order. Inputs are initially unpowered levers, clicked together at the start of each half-cycle. Checks are triples of elapsed game ticks, position and expected block state. Only listed properties are compared. Tick 1 is the end of the tick containing the click. The optional warmup interval and before checks run once. A test passing says only that its listed samples matched. Unobserved ticks and other operating conditions need additional tests. The 26.3 engine does not reproduce the historical version of an imported schematic.
+
+## Independent checks
+
+- [Research log](RESEARCH_LOG.md), [benchmarks](BENCHMARKS.md), [record evidence](docs/RECORDS.md), [solver experiments](docs/SOLVERS.md) and [search dependencies](docs/SEARCH.md).
+- Run `python3 records/catalog.py check` and `python3 -B -m unittest discover -s records` to check the editable benchmark database.
+- Run `cargo test --locked --release`, `cargo fmt --check` and `cargo clippy --locked --release --all-targets -- -D warnings` with Rust on PATH. To use the adjacent private toolchain in Bash, run `source ../work/env.sh`.
+- Run `./redlab verify fixtures/switch_cross.json fixtures/switch_build.json .runs/rebuild --matrix` for construction. This uses item placements on the supplied stone base, tests each initial cell against all supplied properties, then performs normal lever clicks. The optional metadata chest is present throughout. A genuine survival build and world reload remain separate tests.
+- Use `python3 scripts/archive.py .runs/rebuild .runs/rebuild.zip` to package successful verification logs, build, protocol, resolved fixtures, both traces and checksums. The archive script packages local evidence and assumes trusted input. It does not authenticate a record.
